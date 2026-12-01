@@ -13,7 +13,7 @@
   <div class="pay-option">
     <p class="pay-option__label">{{ cond $isDA "Kort, Apple Pay eller Google Pay" "Card, Apple Pay or Google Pay" }}</p>
     <p class="pay-option__hint">{{ cond $isDA "Sikker betaling via Stripe. Du vælger selv beløbet." "Secure payment via Stripe. You choose the amount." }}</p>
-    <p class="cta-buttons"><a class="button button-primary" href="{{ . | safeURL }}" rel="noopener">{{ cond $isDA "Betal med kort" "Pay by card" }}</a></p>
+    <p class="cta-buttons"><a class="button button-primary" href="{{ . }}" rel="noopener">{{ cond $isDA "Betal med kort" "Pay by card" }}</a></p>
   </div>
   {{- end }}
   {{- with $p.mobilepayNumber }}
@@ -41,6 +41,13 @@
       navigator.clipboard.writeText(btn.dataset.value).then(function () {
         btn.textContent = '✓';
         setTimeout(function () { btn.textContent = btn.dataset.label; }, 1500);
+      }, function () {
+        // Clipboard denied (some in-app browsers): select the number so it can be copied by hand.
+        var range = document.createRange();
+        range.selectNodeContents(btn.previousElementSibling);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
       });
     });
   });
