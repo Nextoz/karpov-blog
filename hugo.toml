@@ -65,7 +65,7 @@ ethAddress = "0x2d6DfA2A84374E2996383a821cB6628E84444465"
 # `payoptions` shortcode; an empty value hides that option.
 mobilepayNumber = "25 50 00 24"   # as people should type it
 revolutUsername = "evgenyy2og"    # the part after revolut.me/
-stripePaymentLink = ""   # https://buy.stripe.com/... (Payment Link, customer chooses amount)
+stripePaymentLink = "https://buy.stripe.com/aFa00k1gE7aa45HdVK14400"   # Stripe Payment Link, customer chooses amount (DKK, min 10 kr.)
 
 [[params.socialIcons]]
 name = "linkedin"
