@@ -37,11 +37,13 @@
   {{- range $coins }}
   {{- $qr := images.QR .uri (dict "level" "medium" "scale" 4) }}
   <div class="crypto-tip__row">
+    {{- /* The QR doubles as a wallet link, for visitors already on their phone. */}}
+    <a class="crypto-tip__wallet" href="{{ printf "%s:%s" (lower .name) .addr | safeURL }}">
     <img class="crypto-tip__qr"
          src="{{ $qr.RelPermalink }}"
          width="{{ $qr.Width }}" height="{{ $qr.Height }}"
          alt="{{ printf "QR: %s (%s)" .name .ticker }}"
-         loading="lazy" decoding="async">
+         loading="lazy" decoding="async"></a>
     <div class="crypto-tip__body">
       <p class="crypto-tip__label">{{ .name }} <span class="crypto-tip__ticker">{{ .ticker }}</span></p>
       <code class="crypto-tip__addr">{{ .addr }}</code>

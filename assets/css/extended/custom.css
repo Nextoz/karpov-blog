@@ -1334,13 +1334,14 @@ summary:focus-visible {
   border-radius: 8px;
 }
 
-.pay-option__label {
+/* Scoped under .post-content to beat PaperMod's .md-content p and .post-content code rules. */
+.post-content .pay-option p.pay-option__label {
   margin: 0 0 0.25rem;
   font-weight: 600;
   color: var(--primary);
 }
 
-.pay-option__hint {
+.post-content .pay-option p.pay-option__hint {
   margin: 0 0 0.75rem;
   color: var(--secondary);
 }
@@ -1349,8 +1350,9 @@ summary:focus-visible {
   margin: 0;
 }
 
-.pay-option__value {
+.post-content .pay-option__value {
   display: inline-block;
+  vertical-align: middle;
   padding: 0.45rem 0.7rem;
   font-family: var(--code-font);
   font-size: 1rem;
@@ -1363,8 +1365,11 @@ summary:focus-visible {
 }
 
 .pay-option__copy {
+  min-height: 44px;
+  min-width: 72px;
   margin-left: 0.6rem;
-  padding: 0.35rem 0.75rem;
+  vertical-align: middle;
+  padding: 0.35rem 0.9rem;
   font-family: var(--font-sans);
   font-size: 0.8rem;
   color: var(--accent-strong);

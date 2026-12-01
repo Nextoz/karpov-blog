@@ -3,6 +3,8 @@ title: "Betal"
 seoTitle: "Betal Evgeny Karpov"
 url: "/pay/"
 translationKey: "pay"
+summary: "Betal Evgeny Karpov med MobilePay, Revolut, Bitcoin eller Ethereum."
+searchHidden: true
 robotsNoIndex: true
 hidemeta: true
 ShowReadingTime: false
