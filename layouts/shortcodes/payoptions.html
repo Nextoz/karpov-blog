@@ -1,0 +1,49 @@
+{{- /*
+  Payment options for the /pay/ page: MobilePay, Revolut and card via Stripe.
+  Values come from site params (hugo.toml); an empty value hides that option,
+  so nothing half-configured reaches the live page. Crypto is rendered by the
+  separate `cryptotip` shortcode.
+*/ -}}
+{{- $isDA := eq .Page.Lang "da" -}}
+{{- $copy := cond $isDA "Kopiér" "Copy" -}}
+{{- $p := site.Params -}}
+{{- if or $p.mobilepayNumber $p.revolutUsername $p.stripePaymentLink -}}
+<div class="pay-options">
+  {{- with $p.stripePaymentLink }}
+  <div class="pay-option">
+    <p class="pay-option__label">{{ cond $isDA "Kort, Apple Pay eller Google Pay" "Card, Apple Pay or Google Pay" }}</p>
+    <p class="pay-option__hint">{{ cond $isDA "Sikker betaling via Stripe. Du vælger selv beløbet." "Secure payment via Stripe. You choose the amount." }}</p>
+    <p class="cta-buttons"><a class="button button-primary" href="{{ . | safeURL }}" rel="noopener">{{ cond $isDA "Betal med kort" "Pay by card" }}</a></p>
+  </div>
+  {{- end }}
+  {{- with $p.mobilepayNumber }}
+  <div class="pay-option">
+    <p class="pay-option__label">MobilePay</p>
+    <p class="pay-option__hint">{{ cond $isDA "Send til nummeret:" "Send to the number:" }}</p>
+    <code class="pay-option__value">{{ . }}</code>
+    <button class="pay-option__copy" type="button" hidden data-value="{{ replace . " " "" }}" data-label="{{ $copy }}">{{ $copy }}</button>
+  </div>
+  {{- end }}
+  {{- with $p.revolutUsername }}
+  <div class="pay-option">
+    <p class="pay-option__label">Revolut</p>
+    <p class="pay-option__hint">{{ cond $isDA "Med Revolut, kort eller Apple Pay. Du behøver ikke en Revolut-konto." "With Revolut, card or Apple Pay. No Revolut account needed." }}</p>
+    <p class="cta-buttons"><a class="button button-secondary" href="https://revolut.me/{{ . }}" rel="noopener">{{ cond $isDA "Betal med Revolut" "Pay with Revolut" }}</a></p>
+  </div>
+  {{- end }}
+</div>
+<script>
+(function () {
+  if (!navigator.clipboard) return;
+  document.querySelectorAll('.pay-option__copy').forEach(function (btn) {
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      navigator.clipboard.writeText(btn.dataset.value).then(function () {
+        btn.textContent = '✓';
+        setTimeout(function () { btn.textContent = btn.dataset.label; }, 1500);
+      });
+    });
+  });
+})();
+</script>
+{{- end -}}

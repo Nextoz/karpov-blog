@@ -1316,3 +1316,60 @@ summary:focus-visible {
     order: -2;
   }
 }
+
+/* Payment options on /pay/ (payoptions shortcode). Same card look as .crypto-tip. */
+
+.pay-options {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.pay-option {
+  padding: 1.1rem;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  background: var(--entry);
+  border-radius: 8px;
+}
+
+.pay-option__label {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.pay-option__hint {
+  margin: 0 0 0.75rem;
+  color: var(--secondary);
+}
+
+.post-content .pay-option .cta-buttons {
+  margin: 0;
+}
+
+.pay-option__value {
+  display: inline-block;
+  padding: 0.45rem 0.7rem;
+  font-family: var(--code-font);
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  user-select: all;
+}
+
+.pay-option__copy {
+  margin-left: 0.6rem;
+  padding: 0.35rem 0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}

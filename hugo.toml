@@ -61,6 +61,12 @@ showtoc = true
 btcAddress = "bc1qm85t4nc0r20dguupqfp0w3gfhvekrsneh9z7rq"
 ethAddress = "0x2d6DfA2A84374E2996383a821cB6628E84444465"
 
+# Payment page (/pay/, the keyring NFC tag points here). Rendered by the
+# `payoptions` shortcode; an empty value hides that option.
+mobilepayNumber = "25 50 00 24"   # as people should type it
+revolutUsername = "evgenyy2og"    # the part after revolut.me/
+stripePaymentLink = ""   # https://buy.stripe.com/... (Payment Link, customer chooses amount)
+
 [[params.socialIcons]]
 name = "linkedin"
 url = "https://www.linkedin.com/in/evgenykarpov91/"
