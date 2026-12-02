@@ -5,7 +5,7 @@ description: "Client projects, contract work and the systems I build and use mys
 summary: "Selected experience across DevOps, platform engineering, .NET backend, cloud, CI/CD, observability and AI-assisted software development."
 translationKey: "portfolio"
 schemaType: "portfolio"
-lastmod: 2026-11-19
+lastmod: 2026-12-02
 url: "/en/projects/"
 hidemeta: true
 ShowReadingTime: false
@@ -197,6 +197,43 @@ The changes are built with AI agents that I direct and review. Every release goe
 #### Why it matters
 
 The project shows that I can get into an unfamiliar codebase on a platform I do not work with daily and ship changes that are in use every day. It also shows how I think about data: it should live somewhere I control.
+
+### Repo Radar — an early warning for open source {#repo-radar}
+
+**Area:** Data, automation, AI judgement checked by code
+
+**Technologies:** Python, GitHub GraphQL API, GitHub Actions, Claude API (planned)
+
+**Code:** [github.com/Nextoz/repo-radar](https://github.com/Nextoz/repo-radar)
+
+In one week in November, almost 2 million public repositories were created on GitHub, and AI coding agents make a new one cheaper than ever. The star count is the signal most people use to find the good ones, but it can be inflated. So Repo Radar looks at how fast a star count changes, not at how big it is. It is my exam project for an AI course.
+
+#### What runs today
+
+- Since 13 November, a collector in GitHub Actions has recorded the star count of more than 40,000 repositories a couple of times a day, and noted which ones are on GitHub Trending.
+- The measurements are stored as files that are only ever appended to, on a separate branch, so every finding can be rebuilt from the raw data.
+- The tests run on responses recorded from GitHub's real API, not on made-up examples.
+
+#### The first finding: a star farm
+
+<figure>
+    <img src="/images/repo-radar/star-farm.png" alt="Chart of the star counts of 16 GitHub repositories, all named ai-manus. The lines lie on top of each other: all rise from 52 to 268 stars in under a day on 13-14 November, fall to about 150 on 15 November and to 92-97 on 29 November. Three of them disappear along the way." width="1200" height="1200" style="height: auto;" loading="lazy">
+</figure>
+
+Sixteen repositories with the same name, created within two minutes of each other, went from 52 to 268 stars in under a day. Since then the stars have fallen again, at the same moments on all of them, and three have disappeared from GitHub. The data does not show who gave the stars, but this is exactly the kind of pattern a filter that only looks at star counts misses.
+
+#### What comes next
+
+Not built yet:
+
+- Detecting repositories whose growth suddenly speeds up compared with their own normal pace
+- An AI judgement of whether a repository is a real tool or just hype. Plain code checks the model's answers before they are shown
+- An X-ray of the code: a dependency graph from a parser, explained by a model, where every file and every connection has to exist in the code
+- A scoreboard that shows honestly which alerts came before GitHub Trending and which came too late
+
+#### Why it matters
+
+The project shows how I use AI: code counts, parses and validates, and the model is used only where a judgement is needed. It is also a small data system in operation with real problems: GitHub runs the scheduled job less often than requested, and star counts go down as well as up.
 
 ### Karpov Blog — Technical writing and personal platform {#karpov-blog}
 

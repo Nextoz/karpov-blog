@@ -5,7 +5,7 @@ description: "Kundeprojekter, kontraktopgaver og de systemer, jeg selv bygger og
 summary: "Udvalgte projekter og erfaringer inden for DevOps, platform engineering, .NET backend, cloud, CI/CD, observability og AI-assisteret softwareudvikling."
 translationKey: "portfolio"
 schemaType: "portfolio"
-lastmod: 2026-11-19
+lastmod: 2026-12-02
 hidemeta: true
 ShowReadingTime: false
 ShowShareButtons: false
@@ -202,6 +202,44 @@ Jeg bruger en billig smart ring og ville eje mine egne data. Derfor har jeg fork
 ### Hvorfor det er relevant
 
 Projektet viser, at jeg kan sætte mig ind i en fremmed kodebase på en platform, jeg ikke arbejder med til daglig, og levere ændringer, der er i brug hver dag. Det viser også, hvordan jeg tænker om data: de skal ligge et sted, jeg selv kontrollerer.
+
+---
+
+## Repo Radar — tidligt varsel for open source {#repo-radar}
+
+**Område:** Data, automatisering, AI-vurdering kontrolleret af kode  
+**Teknologier:** Python, GitHub GraphQL API, GitHub Actions, Claude API (planlagt)
+
+**Kode:** [github.com/Nextoz/repo-radar](https://github.com/Nextoz/repo-radar)
+
+I en uge i november blev der oprettet næsten 2 millioner offentlige repositories på GitHub, og AI-kodeagenter gør det billigere end nogensinde at lave et nyt. Stjernetallet er det signal, de fleste bruger til at finde de gode, men det kan pustes op. Repo Radar ser derfor på, hvor hurtigt stjernetallet ændrer sig, ikke på hvor stort det er. Det er mit eksamensprojekt på et AI-kursus.
+
+### Det kører i dag
+
+- En collector i GitHub Actions har siden 13. november gemt stjernetallet for over 40.000 repositories et par gange i døgnet og noteret, hvilke der er på GitHub Trending.
+- Målingerne ligger som filer, der kun bliver tilføjet til, på en separat branch, så hvert fund kan genskabes fra de rå data.
+- Testene kører på svar, der er optaget fra GitHubs rigtige API, ikke på opdigtede eksempler.
+
+### Det første fund: en stjernefarm
+
+<figure>
+    <img src="/images/repo-radar/stjernefarm.png" alt="Graf over stjerner på 16 GitHub-repositories, der alle hedder ai-manus. Linjerne ligger oven i hinanden: alle stiger fra 52 til 268 stjerner på under et døgn den 13.-14. november, falder til omkring 150 den 15. november og til 92-97 den 29. november. Tre af dem forsvinder undervejs." width="1200" height="1200" style="height: auto;" loading="lazy">
+</figure>
+
+16 repositories med samme navn, oprettet inden for to minutter, gik fra 52 til 268 stjerner på under et døgn. Siden er stjernerne faldet igen, samtidig på dem alle, og tre af dem er forsvundet fra GitHub. Data viser ikke, hvem der gav stjernerne, men det er præcis den slags mønster, et filter, der kun ser på stjernetallet, ikke opdager.
+
+### Det næste
+
+Ikke bygget endnu:
+
+- Detektion af repositories, hvis vækst pludselig accelererer i forhold til deres eget normale tempo
+- En AI-vurdering af, om et repo er et rigtigt værktøj eller bare hype. Modellens svar bliver tjekket af almindelig kode, før de vises
+- Et røntgenbillede af koden: en afhængighedsgraf fra en parser, forklaret af en model, hvor hver fil og hver forbindelse skal findes i koden
+- En scoreboard, der viser ærligt, hvilke varsler der kom før GitHub Trending, og hvilke der kom for sent
+
+### Hvorfor det er relevant
+
+Projektet viser, hvordan jeg bruger AI: Koden tæller, parser og validerer, og modellen bruges kun dér, hvor der skal en vurdering til. Det er også et lille datasystem i drift med rigtige problemer: GitHub kører det planlagte job sjældnere end bestilt, og stjernetal går både op og ned.
 
 ---
 
