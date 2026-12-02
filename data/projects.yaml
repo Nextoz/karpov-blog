@@ -73,16 +73,16 @@
 
 - id: repo-radar
   status: coming
-  url: https://github.com/Nextoz/repo-radar
+  anchor: repo-radar
   stack: [Python, GitHub Actions, GitHub API, AI agents]
   da:
     name: Repo Radar
     status: Under opbygning, åben kode
-    summary: Et tidligt varsel for open source. Den følger tusindvis af nye repositories, gemmer deres stjernetal hver tredje time og skal vise dem, der begynder at vokse, flere dage før de når GitHub Trending. Indsamlingen kører; dashboardet er næste skridt.
+    summary: Et tidligt varsel for open source. Den følger over 40.000 repositories og ser på, hvor hurtigt stjernetallet ændrer sig, ikke hvor stort det er, for stjerner kan pustes op. Indsamlingen kører; detektion og AI-vurdering er næste skridt.
   en:
     name: Repo Radar
     status: In progress, open source
-    summary: An early warning for open source. It watches thousands of new repositories, records their star counts every three hours and is meant to show the ones that start to grow, days before they reach GitHub Trending. The collector runs; the dashboard is next.
+    summary: An early warning for open source. It watches more than 40,000 repositories and looks at how fast a star count changes, not how big it is, because stars can be inflated. The collector runs; detection and AI judgement are next.
 
 - id: copenhagen-live
   status: coming
