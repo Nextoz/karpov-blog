@@ -20,7 +20,7 @@ Den første samtale er gratis og tager 20 minutter. Skriv kort, hvad du gerne vi
 ## Det kan du kontakte mig om
 
 - **AI-rådgivning til mindre virksomheder.** AI-afklaring og en første automatisering til fast pris. Løbende hjælp afregnes pr. time. Se [AI-rådgivning og priser](/ai-raadgivning/).
-- **Kontraktopgaver.** .NET og C#, Azure DevOps, CI/CD, infrastructure as code og platform engineering, i Storkøbenhavn, hybrid eller remote. Se [min erfaring](/projekter/#kontraktopgaver).
+- **Kontraktopgaver.** .NET og C#, Azure DevOps, CI/CD, infrastructure as code og platform engineering, i Storkøbenhavn, hybrid eller remote. Se [kontraktopgaver](/freelance-konsulent/) og [min erfaring](/projekter/).
 
 ## Sådan når du mig
 

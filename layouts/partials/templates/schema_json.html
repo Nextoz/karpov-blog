@@ -7,7 +7,7 @@
 {{ if .IsHome }}
 {{- $website := dict
   "@type" "WebSite"
-  "@id" (printf "%s#website" (absURL "/"))
+  "@id" (printf "%s#website" site.Home.Permalink)
   "name" site.Title
   "url" site.Home.Permalink
   "description" site.Params.description
@@ -86,9 +86,9 @@
   "dateModified" $modified
   "provider" $businessRef
   "areaServed" (slice (dict "@type" "City" "name" "Copenhagen") (dict "@type" "Country" "name" "Denmark"))
-  "audience" (dict "@type" "BusinessAudience" "name" "Small businesses")
-  "offers" $offers
+  "audience" (dict "@type" "BusinessAudience" "name" (.Params.audience | default "Small businesses"))
 -}}
+{{- with $offers }}{{ $service = merge $service (dict "offers" .) }}{{ end -}}
 {{- $graph := slice $service $business $person -}}
 {{- with .Params.faq -}}
   {{- $questions := slice -}}

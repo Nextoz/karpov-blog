@@ -20,8 +20,8 @@
       {{- with site.GetPage "/ai-raadgivning" }}
       <a class="button button-secondary" href="{{ .RelPermalink }}">{{ if $isDA }}AI-rådgivning og priser{{ else }}AI consulting and prices{{ end }}</a>
       {{- end }}
-      {{- with site.GetPage "/projekter" }}
-      <a class="button button-secondary" href="{{ .RelPermalink }}{{ if $isDA }}#kontraktopgaver{{ else }}#contract-work{{ end }}">{{ if $isDA }}Se kontraktopgaver{{ else }}View contract work{{ end }}</a>
+      {{- with site.GetPage "/freelance-konsulent" }}
+      <a class="button button-secondary" href="{{ .RelPermalink }}">{{ if $isDA }}Se kontraktopgaver{{ else }}View contract work{{ end }}</a>
       {{- end }}
     </div>
   </div>

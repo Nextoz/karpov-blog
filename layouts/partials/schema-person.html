@@ -1,8 +1,10 @@
 {{- /* Returns the schema.org Person for the site owner as a dict.
        One definition, used by the home page, the about page, the portfolio and every post,
        so name, job title and profiles are identical everywhere. */ -}}
-{{- $url := site.Home.Permalink -}}
-{{- with site.GetPage "/om" -}}{{- $url = .Permalink -}}{{- end -}}
+{{- /* One @id, one set of facts: the url is the Danish about page on every language,
+       so the English pages do not give the same node a second url. */ -}}
+{{- $url := absURL "/" -}}
+{{- with site.GetPage "/om" -}}{{- range .AllTranslations -}}{{- if eq .Lang "da" -}}{{- $url = .Permalink -}}{{- end -}}{{- end -}}{{- end -}}
 {{- $person := dict
   "@type" "Person"
   "@id" (printf "%s#person" (absURL "/"))
@@ -15,5 +17,7 @@
   "knowsLanguage" (slice "da" "en" "ru")
   "address" (dict "@type" "PostalAddress" "addressLocality" "Copenhagen" "addressCountry" "DK")
   "sameAs" site.Params.schema.sameAs
+  "worksFor" (dict "@id" (printf "%s#business" (absURL "/")))
+  "hasOccupation" (dict "@type" "Occupation" "name" "Freelance AI, DevOps and .NET consultant" "occupationLocation" (dict "@type" "City" "name" "Copenhagen"))
 -}}
 {{- return $person -}}

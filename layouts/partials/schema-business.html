@@ -3,7 +3,7 @@
        The CVR number is added as taxID once params.cvr is set in hugo.toml. */ -}}
 {{- $person := partial "schema-person.html" . -}}
 {{- $isDA := eq .Lang "da" -}}
-{{- $url := site.Home.Permalink -}}
+{{- $url := absURL "/" -}}{{- /* same url on every language: one @id, one set of facts */ -}}
 {{- $business := dict
   "@type" "ProfessionalService"
   "@id" (printf "%s#business" (absURL "/"))
@@ -11,6 +11,7 @@
   "url" $url
   "description" (site.Params.bio | default site.Params.description)
   "image" (absURL "images/og/default.png")
+  "logo" (absURL "images/karpov-mark.svg")
   "email" site.Params.contactEmail
   "founder" (dict "@id" (index $person "@id"))
   "address" (dict "@type" "PostalAddress" "addressLocality" "Copenhagen" "addressCountry" "DK")
@@ -20,5 +21,7 @@
   "sameAs" site.Params.schema.sameAs
 -}}
 {{- with site.Params.businessName -}}{{- $business = merge $business (dict "legalName" .) -}}{{- end -}}
-{{- with site.Params.cvr -}}{{- $business = merge $business (dict "taxID" .) -}}{{- end -}}
+{{- with site.Params.cvr -}}
+  {{- $business = merge $business (dict "taxID" . "sameAs" (site.Params.schema.sameAs | append (printf "https://datacvr.virk.dk/enhed/virksomhed/%s" .))) -}}
+{{- end -}}
 {{- return $business -}}
