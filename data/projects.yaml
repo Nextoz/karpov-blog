@@ -16,6 +16,19 @@
     status: Client project
     summary: I've helped Vintønden with its website since May 2026. I fixed its table-booking flow, built pages in Danish, English and Spanish, and added structured data about the bar and its events.
 
+- id: torus
+  status: coming
+  anchor: torus
+  stack: [Deployment, Security, AI, Life science]
+  da:
+    name: Torus (PharosBio)
+    status: Ekspertnetværk, i opstart
+    summary: Et nyt ekspertnetværk i regi af PharosBio, der skal kortlægge, hvordan arbejdet faktisk foregår, og rette det, der ikke virker. Vi starter med life science. Jeg står for deployment.
+  en:
+    name: Torus (PharosBio)
+    status: Expert network, starting up
+    summary: A new expert network under PharosBio that will map how work actually happens and fix what doesn't work. We are starting with life science. I'm responsible for deployment.
+
 - id: mypaperflow
   home: true
   status: client

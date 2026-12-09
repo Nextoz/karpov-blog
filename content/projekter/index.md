@@ -5,7 +5,7 @@ description: "Kundeprojekter, kontraktopgaver og de systemer, jeg selv bygger og
 summary: "Udvalgte projekter og erfaringer inden for DevOps, platform engineering, .NET backend, cloud, CI/CD, observability og AI-assisteret softwareudvikling."
 translationKey: "portfolio"
 schemaType: "portfolio"
-lastmod: 2026-12-02
+lastmod: 2026-12-09
 hidemeta: true
 ShowReadingTime: false
 ShowShareButtons: false
@@ -72,6 +72,34 @@ Vintønden er en bar på Frederiksberg, som jeg løbende løser opgaver for. Jeg
 ### Hvorfor det er relevant
 
 Projektet viser, at jeg kan omsætte teknisk analyse til konkrete ændringer i produktion for en rigtig lokal virksomhed, og at jeg kan arbejde direkte med en kunde uden et team omkring mig.
+
+---
+
+## Torus — ekspertnetværk i regi af PharosBio {#torus}
+
+**Område:** AI i life science, deployment, sikkerhed  
+**Min rolle:** Deployment
+
+**Link:** [pharos.bio](https://pharos.bio/)
+
+Torus er et nyt ekspertnetværk i regi af PharosBio med folk fra biotech, forskning, AI, sikkerhed og DevOps. Torus skal kortlægge, hvordan arbejdet faktisk foregår, og rette det, der ikke virker. Vi starter med life science.
+
+### Den første workshop
+
+I november holdt vi den første workshop. Opgaven var at skrive de problemer op, vi selv har set på arbejdet. Det blev til 28 post-its, og ingen af dem handlede om, at AI-modellerne er for dårlige. De fleste handlede om det omkring modellerne: data, ejerskab, tillid og regler. Blandt andet:
+
+- Viden, der forsvinder, når folk siger op
+- CVE'er, som Defender finder. Hvem ejer dem?
+- AI-genereret kode og analyser, der er svære at verificere
+- »Hvad må vi dele med ChatGPT?«
+
+### Min rolle
+
+Jeg står for deployment: at det, vi bygger, også kører i drift bagefter. Det betyder, at en løsning skal kunne køre i kundens eget miljø, og at adgang, secrets og sårbare afhængigheder er på plads, før den går i drift.
+
+### Hvorfor det er relevant
+
+Mange AI-projekter stopper efter prototypen. Overgangen til drift er den del, jeg arbejder med, og i life science, hvor data ikke må slippe ud, er det den del, der afgør, om en løsning bliver brugt.
 
 ---
 
