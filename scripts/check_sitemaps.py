@@ -375,8 +375,19 @@ def main() -> int:
         require_text(html.replace(chr(34), ""), "href=mailto:evgeny@karpov.dk?subject=", f"{label} contact button")
     require_text(da_post, "Har du en opgave?", "Danish post contact copy")
     require_text(en_post, "Got a project?", "English post contact copy")
-    require_text(da_post, "/projekter/#kontraktopgaver", "Danish post contract-work button")
-    require_text(en_post, "/en/projects/#contract-work", "English post contract-work button")
+    require_text(da_post, "/freelance-konsulent/", "Danish post contract-work link")
+    require_text(en_post, "/en/freelance-consultant/", "English post contract-work link")
+    # Contract-offer page (9 Dec SEO/GEO review): own page, linked from menu, home and llms.txt.
+    contract = read_html(public, "freelance-konsulent")
+    en_contract = read_html(public, "en/freelance-consultant")
+    for label, html, home_html in (("Danish contract page", contract, home), ("English contract page", en_contract, en_home)):
+        require_text(html, '"@type":"Service"', f"{label} Service schema")
+        require_text(html, '"@type":"FAQPage"', f"{label} FAQ schema")
+        if '"@type":"Offer"' in html:
+            raise AssertionError(f"{label} should not publish prices")
+    require_text(home, "href=/freelance-konsulent/", "Danish home links the contract page")
+    require_text(en_home, "href=/en/freelance-consultant/", "English home links the contract page")
+    require_text(llms, f"{BASE}/freelance-konsulent/", "llms.txt contract page")
     digest = read_html(public, "posts/ugens-ai-research-2026-11-15")
     if "post-cta" in digest:
         raise AssertionError("AI-assembled digests should not get the contact block")

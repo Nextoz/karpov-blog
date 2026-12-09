@@ -21,7 +21,7 @@ The first call is free and takes 20 minutes. Write a few lines about what you ne
 ## What you can contact me about
 
 - **AI consulting for small businesses.** Fixed-price AI assessments and first automations, with ongoing help billed hourly. See [AI consulting and prices](/en/ai-consulting/).
-- **Contract work.** .NET and C#, Azure DevOps, CI/CD, infrastructure as code and platform engineering, in Greater Copenhagen, hybrid or remote. See [my experience](/en/projects/#contract-work).
+- **Contract work.** .NET and C#, Azure DevOps, CI/CD, infrastructure as code and platform engineering, in Greater Copenhagen, hybrid or remote. See [contract work](/en/freelance-consultant/) and [my experience](/en/projects/).
 
 ## How to reach me
 

@@ -38,6 +38,12 @@ Facts:
 {{- with $en.GetPage "/projekter" }}
 - [Portfolio (English)]({{ .Permalink }}): {{ .Description }}
 {{- end }}
+{{- with $da.GetPage "/freelance-konsulent" }}
+- [Freelance .NET and Azure DevOps contract work (Danish)]({{ .Permalink }}): {{ .Description }}
+{{- end }}
+{{- with $en.GetPage "/freelance-konsulent" }}
+- [Freelance .NET and Azure DevOps contract work (English)]({{ .Permalink }}): {{ .Description }}
+{{- end }}
 {{- with $da.GetPage "/ai-raadgivning" }}
 - [AI consulting for small businesses, with prices (Danish)]({{ .Permalink }}): {{ .Description }}
 {{- end }}
