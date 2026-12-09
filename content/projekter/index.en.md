@@ -5,7 +5,7 @@ description: "Client projects, contract work and the systems I build and use mys
 summary: "Selected experience across DevOps, platform engineering, .NET backend, cloud, CI/CD, observability and AI-assisted software development."
 translationKey: "portfolio"
 schemaType: "portfolio"
-lastmod: 2026-12-02
+lastmod: 2026-12-09
 url: "/en/projects/"
 hidemeta: true
 ShowReadingTime: false
@@ -74,6 +74,33 @@ Vintønden is a bar in Frederiksberg that I do ongoing work for. I work directly
 #### Why it matters
 
 The project shows that I can turn technical analysis into concrete changes in production for a real local business, and that I can work directly with a client without a team around me.
+
+### Torus — an expert network under PharosBio {#torus}
+
+**Area:** AI in life science, deployment, security
+
+**My role:** Deployment
+
+**Link:** [pharos.bio](https://pharos.bio/)
+
+Torus is a new expert network under PharosBio, with people from biotech, research, AI, security and DevOps. Torus will map how work actually happens and fix what doesn't work. We are starting with life science.
+
+#### The first workshop
+
+In November we held the first workshop. The task was to write down the problems we have seen at work ourselves. That came to 28 post-its, and none of them said the AI models are too weak. Most were about what surrounds the models: data, ownership, trust and rules. Among them:
+
+- Knowledge that disappears when people quit
+- CVEs that Defender finds. Who owns them?
+- AI-generated code and analyses that are hard to verify
+- "What can we share with ChatGPT?"
+
+#### My role
+
+I'm responsible for deployment: making sure what we build also runs in production afterwards. That means a solution has to be able to run in the client's own environment, with access, secrets and vulnerable dependencies sorted out before it goes live.
+
+#### Why it matters
+
+Many AI projects stop after the prototype. The move into production is the part I work on, and in life science, where data must not leak, it is the part that decides whether a solution gets used.
 
 ### twoday / Arbejdstilsynet — DevOps and Infrastructure {#arbejdstilsynet}
 
