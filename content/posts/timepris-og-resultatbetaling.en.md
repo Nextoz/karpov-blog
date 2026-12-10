@@ -1,5 +1,5 @@
 ---
-title: "I charge 700 kroner an hour. That's not what I sell."
+title: "I charge 800 kroner an hour. That's not what I sell."
 date: 2026-12-10
 lastmod: 2026-12-10
 slug: hourly-rate-and-outcome-pricing
@@ -14,7 +14,7 @@ author: "Evgeny Karpov"
 ShowReadingTime: true
 ---
 
-I charge 700 kroner an hour.
+I charge 800 kroner an hour.
 
 That is not what I sell.
 
@@ -100,7 +100,7 @@ My price list looks like this:
 
 - **AI discovery:** 4,500 kroner excl. VAT. A two to three hour meeting and a written recommendation within five working days.
 - **First automation:** 15,000–25,000 kroner excl. VAT. Fixed price, agreed before we start. Typically two to four weeks.
-- **Ongoing help:** 700 kroner an hour, excl. VAT.
+- **Ongoing help:** 800 kroner an hour, excl. VAT.
 
 These are introductory prices, valid for agreements signed up to and including 31 March 2027. [The full price list is here](/en/ai-consulting/#prices).
 
@@ -110,7 +110,7 @@ That is actually not far from what AWS recommends. But there is a hole I do not 
 
 I have no recurring service.
 
-When the handover is done, there is nothing left to buy. The customer can call, and I charge 700 kroner an hour. Or the customer can decide not to.
+When the handover is done, there is nothing left to buy. The customer can call, and I charge 800 kroner an hour. Or the customer can decide not to.
 
 That was not a deliberate choice. It just never happened. And it means two things: my income swings from month to month, and my promise that the solution does not depend on me ends up as a paragraph in my FAQ rather than as a product.
 
@@ -186,6 +186,6 @@ For a company with a hundred consultants, the hourly rate is a problem because i
 
 But that does not make the hourly rate a good answer to everything.
 
-I still charge 700 kroner an hour. That is my reserve, for when the job cannot be described yet.
+I still charge 800 kroner an hour. That is my reserve, for when the job cannot be described yet.
 
 It is not what I sell.

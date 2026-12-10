@@ -1,5 +1,5 @@
 ---
-title: "Jeg tager 700 kroner i timen. Det er ikke det, jeg sælger."
+title: "Jeg tager 800 kroner i timen. Det er ikke det, jeg sælger."
 date: 2026-12-10
 lastmod: 2026-12-10
 slug: "timepris-og-resultatbetaling"
@@ -14,7 +14,7 @@ author: "Evgeny Karpov"
 ShowReadingTime: true
 ---
 
-Jeg tager 700 kroner i timen.
+Jeg tager 800 kroner i timen.
 
 Det er ikke det, jeg sælger.
 
@@ -100,7 +100,7 @@ Min prisliste ser sådan ud:
 
 - **AI-afklaring:** 4.500 kr. ekskl. moms. Et møde på to til tre timer og en skriftlig anbefaling inden fem arbejdsdage.
 - **Første automatisering:** 15.000–25.000 kr. ekskl. moms. Fast pris, aftalt før start. Typisk to til fire uger.
-- **Løbende hjælp:** 700 kr. i timen, ekskl. moms.
+- **Løbende hjælp:** 800 kr. i timen, ekskl. moms.
 
 Priserne er introduktionspriser og gælder for aftaler, der indgås til og med 31. marts 2027. [Hele prislisten ligger her](/ai-raadgivning/#priser).
 
@@ -110,7 +110,7 @@ Det er faktisk ikke så langt fra, hvad AWS anbefaler. Men der er et hul, som je
 
 Jeg har ingen tilbagevendende ydelse.
 
-Når overdragelsen er slut, findes der ikke noget at købe. Kunden kan ringe, og så tager jeg 700 kroner i timen. Eller kunden kan lade være.
+Når overdragelsen er slut, findes der ikke noget at købe. Kunden kan ringe, og så tager jeg 800 kroner i timen. Eller kunden kan lade være.
 
 Det var ikke et bevidst valg. Det blev bare ikke til noget. Og det betyder to ting: min indtægt svinger fra måned til måned, og mit løfte om, at løsningen ikke afhænger af mig, ender som et afsnit i mine ofte stillede spørgsmål i stedet for som et produkt.
 
@@ -186,6 +186,6 @@ For en virksomhed med hundrede konsulenter er timeprisen et problem, fordi den i
 
 Men det gør ikke timeprisen til et godt svar på alt.
 
-Jeg tager stadig 700 kroner i timen. Det er min reserve, når opgaven ikke kan beskrives endnu.
+Jeg tager stadig 800 kroner i timen. Det er min reserve, når opgaven ikke kan beskrives endnu.
 
 Det er ikke det, jeg sælger.
