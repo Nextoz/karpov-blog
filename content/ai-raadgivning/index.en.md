@@ -18,7 +18,7 @@ offers:
     minPrice: 15000
     maxPrice: 25000
   - name: "Ongoing help"
-    description: "Further development, fixes and advice as needed."
+    description: "Further development, fixes and advice on the small AI solutions."
     price: 800
     unitCode: "HUR"
 faq:

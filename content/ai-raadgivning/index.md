@@ -18,7 +18,7 @@ offers:
     minPrice: 15000
     maxPrice: 25000
   - name: "Løbende hjælp"
-    description: "Videreudvikling, fejlretning og sparring efter behov."
+    description: "Videreudvikling, fejlretning og sparring på de små AI-løsninger."
     price: 800
     unitCode: "HUR"
 faq:

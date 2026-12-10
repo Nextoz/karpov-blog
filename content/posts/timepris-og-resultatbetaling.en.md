@@ -1,5 +1,5 @@
 ---
-title: "I charge 800 kroner an hour. That's not what I sell."
+title: "The hourly rate is not what I sell."
 date: 2026-12-10
 lastmod: 2026-12-10
 slug: hourly-rate-and-outcome-pricing
@@ -14,7 +14,7 @@ author: "Evgeny Karpov"
 ShowReadingTime: true
 ---
 
-I charge 800 kroner an hour.
+For the small AI jobs, I charge 800 kroner an hour.
 
 That is not what I sell.
 
@@ -100,11 +100,13 @@ My price list looks like this:
 
 - **AI discovery:** 4,500 kroner excl. VAT. A two to three hour meeting and a written recommendation within five working days.
 - **First automation:** 15,000–25,000 kroner excl. VAT. Fixed price, agreed before we start. Typically two to four weeks.
-- **Ongoing help:** 800 kroner an hour, excl. VAT.
+- **Ongoing help:** 800 kroner an hour, excl. VAT, on the small solutions.
 
 These are introductory prices, valid for agreements signed up to and including 31 March 2027. [The full price list is here](/en/ai-consulting/#prices).
 
 So: fixed price on what I can see. Hourly rate on what I cannot.
+
+Larger projects and contract work I price by the job. They are not on this list, and they cost more than 800 kroner an hour.
 
 That is actually not far from what AWS recommends. But there is a hole I do not want to hide.
 
@@ -186,6 +188,6 @@ For a company with a hundred consultants, the hourly rate is a problem because i
 
 But that does not make the hourly rate a good answer to everything.
 
-I still charge 800 kroner an hour. That is my reserve, for when the job cannot be described yet.
+For the small jobs I still charge 800 kroner an hour. That is my reserve, for when the job cannot be described yet.
 
 It is not what I sell.
