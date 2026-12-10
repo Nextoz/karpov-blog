@@ -8,7 +8,7 @@ draft: false
 authorship: "legacy-ai-drafted"
 description: "AWS vil have deres partnere væk fra timeafregning. Det er et godt råd, der bare ikke passer på en enkeltmandsvirksomhed. Om timepris, fast pris og hvorfor resultatbetaling ikke er en procent af besparelsen."
 summary: "AWS siger, at leverandører skal sælge resultater i stedet for timer. Jeg er én person med en prisliste, og rådet rammer alligevel. Bare ikke der, hvor man skulle tro."
-tags: ["AI", "Forretningsmodel", "Priser", "Konsulentvirksomhed", "AI-rådgivning"]
+tags: ["AI", "Forretningsmodel", "Priser", "Konsulentvirksomhed", "AI consulting"]
 categories: ["AI", "Teknologi"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
