@@ -1,5 +1,5 @@
 ---
-title: "Jeg tager 800 kroner i timen. Det er ikke det, jeg sælger."
+title: "Timeprisen er ikke det, jeg sælger."
 date: 2026-12-10
 lastmod: 2026-12-10
 slug: "timepris-og-resultatbetaling"
@@ -14,7 +14,7 @@ author: "Evgeny Karpov"
 ShowReadingTime: true
 ---
 
-Jeg tager 800 kroner i timen.
+På de små AI-opgaver tager jeg 800 kroner i timen.
 
 Det er ikke det, jeg sælger.
 
@@ -100,11 +100,13 @@ Min prisliste ser sådan ud:
 
 - **AI-afklaring:** 4.500 kr. ekskl. moms. Et møde på to til tre timer og en skriftlig anbefaling inden fem arbejdsdage.
 - **Første automatisering:** 15.000–25.000 kr. ekskl. moms. Fast pris, aftalt før start. Typisk to til fire uger.
-- **Løbende hjælp:** 800 kr. i timen, ekskl. moms.
+- **Løbende hjælp:** 800 kr. i timen, ekskl. moms, på de små løsninger.
 
 Priserne er introduktionspriser og gælder for aftaler, der indgås til og med 31. marts 2027. [Hele prislisten ligger her](/ai-raadgivning/#priser).
 
 Altså: fast pris på det, jeg kan se. Timepris på det, jeg ikke kan.
+
+Større projekter og kontraktopgaver prissætter jeg efter opgaven. De står ikke på den her liste, og de koster mere end 800 kroner i timen.
 
 Det er faktisk ikke så langt fra, hvad AWS anbefaler. Men der er et hul, som jeg ikke har lyst til at skjule.
 
@@ -186,6 +188,6 @@ For en virksomhed med hundrede konsulenter er timeprisen et problem, fordi den i
 
 Men det gør ikke timeprisen til et godt svar på alt.
 
-Jeg tager stadig 800 kroner i timen. Det er min reserve, når opgaven ikke kan beskrives endnu.
+På de små opgaver tager jeg stadig 800 kroner i timen. Det er min reserve, når opgaven ikke kan beskrives endnu.
 
 Det er ikke det, jeg sælger.
