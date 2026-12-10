@@ -17,7 +17,7 @@
   "address" (dict "@type" "PostalAddress" "addressLocality" "Copenhagen" "addressCountry" "DK")
   "areaServed" (slice (dict "@type" "City" "name" "Copenhagen") (dict "@type" "Country" "name" "Denmark"))
   "knowsLanguage" (slice "da" "en")
-  "priceRange" (cond $isDA "700–25.000 kr." "DKK 700–25,000")
+  "priceRange" (cond $isDA "800–25.000 kr." "DKK 800–25,000")
   "sameAs" site.Params.schema.sameAs
 -}}
 {{- with site.Params.businessName -}}{{- $business = merge $business (dict "legalName" .) -}}{{- end -}}

@@ -19,11 +19,11 @@ offers:
     maxPrice: 25000
   - name: "Ongoing help"
     description: "Further development, fixes and advice as needed."
-    price: 700
+    price: 800
     unitCode: "HUR"
 faq:
   - q: "What does AI consulting cost?"
-    a: "An AI assessment costs DKK 4,500. A first automation costs DKK 15,000–25,000 at a fixed price, and ongoing help costs DKK 700 per hour. All prices exclude Danish VAT and apply to agreements made on or before 31 March 2027."
+    a: "An AI assessment costs DKK 4,500. A first automation costs DKK 15,000–25,000 at a fixed price, and ongoing help costs DKK 800 per hour. All prices exclude Danish VAT and apply to agreements made on or before 31 March 2027."
   - q: "Who is it for?"
     a: "Small businesses that want to use AI in their daily work but have no developers of their own, or no time to work out where to start. You do not need technical knowledge."
   - q: "Can our data stay in the EU?"

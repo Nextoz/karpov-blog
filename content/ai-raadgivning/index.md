@@ -19,11 +19,11 @@ offers:
     maxPrice: 25000
   - name: "Løbende hjælp"
     description: "Videreudvikling, fejlretning og sparring efter behov."
-    price: 700
+    price: 800
     unitCode: "HUR"
 faq:
   - q: "Hvad koster AI-rådgivning?"
-    a: "En AI-afklaring koster 4.500 kr. En første automatisering koster 15.000–25.000 kr. til fast pris, og løbende hjælp koster 700 kr. pr. time. Alle priser er ekskl. moms og gælder for aftaler, der indgås til og med 31. marts 2027."
+    a: "En AI-afklaring koster 4.500 kr. En første automatisering koster 15.000–25.000 kr. til fast pris, og løbende hjælp koster 800 kr. pr. time. Alle priser er ekskl. moms og gælder for aftaler, der indgås til og med 31. marts 2027."
   - q: "Hvem er det for?"
     a: "Mindre virksomheder, som vil bruge AI i det daglige arbejde, men ikke har egne udviklere eller tid til at finde ud af, hvor de skal starte. I behøver ikke teknisk viden."
   - q: "Kan vores data blive i EU?"
