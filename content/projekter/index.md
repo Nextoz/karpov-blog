@@ -5,7 +5,7 @@ description: "Kundeprojekter, kontraktopgaver og de systemer, jeg selv bygger og
 summary: "Udvalgte projekter og erfaringer inden for DevOps, platform engineering, .NET backend, cloud, CI/CD, observability og AI-assisteret softwareudvikling."
 translationKey: "portfolio"
 schemaType: "portfolio"
-lastmod: 2026-12-09
+lastmod: 2026-12-15
 hidemeta: true
 ShowReadingTime: false
 ShowShareButtons: false

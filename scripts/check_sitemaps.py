@@ -189,8 +189,8 @@ def main() -> int:
     en_post = read_html(public, "en/posts/my-obsidian-vault-got-a-small-research-department")
     unpaired_post = read_html(public, "posts/ai-tokens-er-billige-regningen-er-det-ikke")
 
-    require_text(home, "AI-rådgivning, .NET og DevOps i København", "Danish home")
-    require_text(en_home, "AI consulting, .NET and DevOps in Copenhagen", "English home")
+    require_text(home, "Softwareudvikling og automatisering af arbejdsgange", "Danish home")
+    require_text(en_home, "Software development and workflow automation", "English home")
     # Review rounds 19 Nov 2026: business line, offer prices from the AI page, skip link, no digests on /posts/.
     require_text(home, "Karpov Consulting · CVR 44583445", "Danish home business line")
     require_text(home.replace(chr(34), ""), "class=offer-list", "Danish home offer block")
@@ -329,6 +329,30 @@ def main() -> int:
             raise AssertionError(f"{label}: MyPaperFlow must precede Vintønden")
     require_text(home, "små og store virksomheder", "Danish workflow positioning")
     require_text(en_home, "companies of all sizes", "English workflow positioning")
+    def schema_nodes(html):
+        for block in re.findall(r'<script\s+type=["\']?application/ld\+json["\']?[^>]*>(.*?)</script>', html, flags=re.DOTALL):
+            doc = json.loads(block)
+            yield from doc.get("@graph", [doc])
+
+    for html, audience in ((service, "Små og store virksomheder"), (en_service, "Companies of all sizes")):
+        nodes = {node["@type"]: node for node in schema_nodes(html)}
+        ai = nodes["Service"]
+        if ai["audience"]["name"] != audience:
+            raise AssertionError(f"Incorrect audience on {ai['url']}")
+        company = nodes["ProfessionalService"]
+        if company["sameAs"] != [f"https://datacvr.virk.dk/enhed/virksomhed/{company['taxID']}"]:
+            raise AssertionError("Company profiles must use the company identity")
+        for offer in ai["offers"]:
+            spec = offer["priceSpecification"]
+            if spec["priceCurrency"] != "DKK" or spec["valueAddedTaxIncluded"] is not False:
+                raise AssertionError("AI offers should be in DKK excluding VAT")
+            if offer["priceValidUntil"] != "2027-03-31":
+                raise AssertionError("Check introductory pricing dates")
+        hourly = [o["priceSpecification"]["price"] for o in ai["offers"] if o["priceSpecification"].get("unitCode") == "HUR"]
+        if hourly != [800]:
+            raise AssertionError(f"Check hourly pricing on {ai['url']}")
+    require_text(home, "31. marts 2027", "Danish offer deadline")
+    require_text(en_home, "31 March 2027", "English offer deadline")
     # Person.description is the bio, per language, not the blog tagline.
     require_text(home, '"description":"Senior software engineer og freelance-konsulent', "Danish Person bio")
     require_text(en_home, '"description":"Senior software engineer and freelance consultant', "English Person bio")
@@ -391,6 +415,9 @@ def main() -> int:
     require_text(en_home, "href=/en/freelance-consultant/", "English home links the contract page")
     require_text(llms, f"{BASE}/freelance-konsulent/", "llms.txt contract page")
     digest = read_html(public, "posts/ugens-ai-research-2026-11-15")
+    article = next(node for node in schema_nodes(digest) if node["@type"] == "BlogPosting")
+    if "author" in article or "AI har samlet" not in article["description"] or "publisher" not in article:
+        raise AssertionError("Digest must disclose AI assembly and distinguish the publisher")
     if "post-cta" in digest:
         raise AssertionError("AI-assembled digests should not get the contact block")
     if not re.search(r">\s*English\s*</a>", da_post):

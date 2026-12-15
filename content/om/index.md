@@ -3,7 +3,7 @@ title: "Om Evgeny Karpov"
 seoTitle: "Om Evgeny Karpov: freelance .NET-, DevOps- og AI-konsulent i København"
 description: "Senior software engineer og freelance-konsulent i København. Jeg driver Karpov Consulting og arbejder med .NET, DevOps, Azure og AI-automatisering."
 profilePage: true
-lastmod: 2026-11-19
+lastmod: 2026-12-15
 translationKey: "about"
 hidemeta: true
 ShowReadingTime: false

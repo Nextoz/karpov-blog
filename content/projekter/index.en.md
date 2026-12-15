@@ -5,7 +5,7 @@ description: "Client projects, contract work and the systems I build and use mys
 summary: "Selected experience across DevOps, platform engineering, .NET backend, cloud, CI/CD, observability and AI-assisted software development."
 translationKey: "portfolio"
 schemaType: "portfolio"
-lastmod: 2026-12-09
+lastmod: 2026-12-15
 url: "/en/projects/"
 hidemeta: true
 ShowReadingTime: false

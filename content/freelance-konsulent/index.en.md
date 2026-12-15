@@ -19,7 +19,7 @@ faq:
     a: "I have more than six years of experience in software development and DevOps: DevOps and infrastructure for the Danish Working Environment Authority through twoday, CI/CD, Kubernetes and autoscaling at MyPaperFlow, .NET and Blazor on DCAB's register system, and payroll systems at Visma Enterprise."
   - q: "Can you also help with AI in development work?"
     a: "Yes. In previous jobs I added AI steps to DevOps pipelines, and I build and run my own AI agents with clear limits on what they may do on their own and what a person has to approve."
-lastmod: 2026-12-09
+lastmod: 2026-12-15
 hidemeta: true
 ShowReadingTime: false
 disableShare: true

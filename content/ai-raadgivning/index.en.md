@@ -5,6 +5,7 @@ description: "AI consulting for companies of all sizes. I automate workflows and
 summary: "I help teams identify workflows worth automating and build the solution into the software they already use."
 translationKey: "ai-consulting"
 schemaType: "service"
+audience: "Companies of all sizes"
 serviceType: "AI consulting"
 priceValidUntil: "2027-03-31"
 offers:
