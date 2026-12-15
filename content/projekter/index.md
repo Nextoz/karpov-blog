@@ -12,7 +12,7 @@ ShowShareButtons: false
 ShowWordCount: false
 ---
 
-Jeg hjælper teams med .NET, Azure DevOps og cloud-infrastruktur, og mindre virksomheder med AI.
+Jeg hjælper små og store virksomheder med at forbedre deres arbejdsgange og udvikle software. Jeg arbejder med .NET, Azure DevOps, cloud-infrastruktur og AI.
 
 ## Kontraktopgaver {#kontraktopgaver}
 
@@ -29,7 +29,7 @@ Typiske opgaver:
 
 <div class="contact-cta">
 
-**Har du en opgave?** Skriv til [evgeny@karpov.dk](mailto:evgeny@karpov.dk) eller på LinkedIn. Jeg hjælper også mindre virksomheder med at få AI i brug: se [AI-rådgivning og priser](/ai-raadgivning/).
+**Har du en opgave?** Skriv til [evgeny@karpov.dk](mailto:evgeny@karpov.dk) eller på LinkedIn. Vil I automatisere en arbejdsgang? Se [AI-rådgivning og priser](/ai-raadgivning/).
 
 {{< contact-button subject="Kontraktopgave" label="Skriv om en opgave" >}}
 

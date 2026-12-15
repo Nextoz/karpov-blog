@@ -1,6 +1,6 @@
 ---
 title: "Evgeny Karpov"
-description: "Freelance AI and DevOps consultant in Copenhagen. AI assessments for small businesses from DKK 4,500, and .NET and Azure DevOps contract work."
+description: "I help companies of all sizes improve their workflows and build software. Freelance AI, .NET and Azure DevOps consulting in Copenhagen."
 summary: "Notes about software engineering, DevOps, .NET, cloud and AI systems in production."
 translationKey: "home"
 hidemeta: true

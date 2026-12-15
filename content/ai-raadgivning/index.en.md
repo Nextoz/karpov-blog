@@ -1,8 +1,8 @@
 ---
-title: "AI consulting for small businesses"
+title: "AI consulting and automation"
 seoTitle: "AI consultant in Copenhagen: fixed-price AI consulting"
-description: "Practical help getting AI into use in a small business: a fixed-price assessment and first automation, with ongoing help billed hourly in DKK. In Copenhagen or online."
-summary: "Practical help getting AI into use in a small business, with fixed prices for the assessment and first automation."
+description: "AI consulting for companies of all sizes. I automate workflows and integrate AI into existing software, in Copenhagen or remotely."
+summary: "I help teams identify workflows worth automating and build the solution into the software they already use."
 translationKey: "ai-consulting"
 schemaType: "service"
 serviceType: "AI consulting"
@@ -25,11 +25,11 @@ faq:
   - q: "What does AI consulting cost?"
     a: "An AI assessment costs DKK 4,500. A first automation costs DKK 15,000–25,000 at a fixed price, and ongoing help costs DKK 800 per hour. All prices exclude Danish VAT and apply to agreements made on or before 31 March 2027."
   - q: "Who is it for?"
-    a: "Small businesses that want to use AI in their daily work but have no developers of their own, or no time to work out where to start. You do not need technical knowledge."
+    a: "I work with companies of all sizes. I can build the whole solution or work alongside your developers and the people who use the software every day."
   - q: "Can our data stay in the EU?"
     a: "Often it can, with European models and European hosting. In the assessment we check where your data is processed and stored, including by subcontractors, and I assess whether the proposed setup meets that requirement."
   - q: "Do we need a data processing agreement?"
-    a: "Yes, when the solution handles personal data, such as booking emails. We sign a data processing agreement before I get access to your data, and data only goes to providers you have approved."
+    a: "Yes, when the solution handles personal data, such as support requests. We sign a data processing agreement before I get access to your data, and data only goes to providers you have approved."
   - q: "Do you get commission from the providers you recommend?"
     a: "No. I receive no commission, referral fee or reseller margin from AI providers, and I do not sell licences. You can use the recommendation from the assessment whoever builds the solution."
   - q: "How long does it take?"
@@ -40,7 +40,7 @@ faq:
     a: "Then I will say so. The first call is free, and you can use the recommendation from the assessment whether or not you continue with me."
 url: "/en/ai-consulting/"
 ogImage: "images/og/ai-raadgivning.en.png"
-lastmod: 2026-11-19
+lastmod: 2026-12-15
 hidemeta: true
 ShowReadingTime: false
 disableShare: true
@@ -48,7 +48,7 @@ ShowWordCount: false
 showtoc: false
 ---
 
-Do the same emails, receipts or bookings take up your time every week? I am a freelance AI consultant in Copenhagen. I help small businesses find tasks where AI can save time and build a solution their team can use every day.
+Is your team entering the same data in several systems? Does someone have to read every support ticket just to route it? I help companies of all sizes automate workflows and build the software that connects their systems.
 
 It starts with a free 20-minute call. If it makes sense to go further, an AI assessment costs DKK 4,500 excluding VAT: a 2–3 hour meeting and a written recommendation with what it costs to build and run the solution. You can use the recommendation yourself or take it to another provider, and on self-funded projects, I deduct the DKK 4,500 assessment fee from the agreed build price if you hire me to build the automation. [See prices and terms](#prices).
 
@@ -64,15 +64,15 @@ I work in English and Danish, in Copenhagen or remote.
 - Setting clear limits for what the AI may do on its own and what a person has to approve
 - Teaching your team to use the solution and maintain it without me
 
-## Everyday examples
+## From manual tasks to better software
 
-It does not have to be big. Typical first tasks in a shop, a café or a small office:
+We follow one task from start to finish. If the problem is duplicate data entry, a simple integration may be enough. If someone needs to interpret free text, AI can help.
 
-- **Bookings and enquiries.** The AI reads emails about table bookings, private parties and events, sorts them and drafts a reply that you approve before it is sent.
-- **Reviews.** Draft replies to Google reviews in your own tone, in English and Danish.
-- **Menus and opening hours.** Draft translations of menu copy and updates about changed opening hours. You approve the wording before it goes live.
+- **Order processing.** A new order creates a draft in your accounting system. If the order number is missing, the person responsible gets an alert.
+- **Customer support.** AI groups requests by topic and drafts replies using your support guides. A team member approves each reply.
+- **Software development.** When an automated test fails, the developer gets a short summary with a link to the relevant log lines.
 - **Invoices and receipts.** Amount, date and supplier are pulled out of PDFs and photos and put into a spreadsheet or your accounting software.
-- **The week at a glance.** A short summary every Monday morning of bookings, sales or enquiries, so you do not have to gather the numbers yourself.
+- **Reporting.** Every Monday, the team gets a summary of open cases and deadlines across systems.
 
 ## Prices
 
@@ -93,8 +93,8 @@ All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-
 
 ## Why me
 
-- **I already work for a local business.** Since May 2026, I have built Danish, English and Spanish pages for the bar [Vintønden](/en/projects/#vintonden) in Frederiksberg, fixed its booking flow and added structured information about the bar and its events to its WordPress site.
-- **I have built automations that use AI.** In previous roles, I added AI steps to DevOps pipelines. Every morning, my own [agents](/en/projects/#scouts) sort new events, offers and research and show me a shortlist. The same approach can sort booking emails before a member of staff replies.
+- **I’ve worked on production software.** At [MyPaperFlow](/en/projects/#mypaperflow), I worked on automating deployments and scaling capacity with the number of documents in the queue.
+- **I have built automations that use AI.** In previous roles, I added AI steps to DevOps pipelines. Every morning, my own [agents](/en/projects/#scouts) sort new events, offers and research and show me a shortlist. The same approach can sort support requests before a member of staff replies.
 - **I know the difference between a demo and operations.** I have more than six years of experience with software development, DevOps and systems that have to run every day. An automation that fails silently is worse than no automation.
 - **I am not tied to one vendor.** I have run the same tasks on American, Chinese and European models, including with a European cloud provider, and I choose by the task, the price and where the data ends up. I receive no commission from the providers I recommend.
 - **Security is there from the start.** Read [how I work with security](/en/projects/#security) in my own agent systems.

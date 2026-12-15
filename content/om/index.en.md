@@ -59,7 +59,7 @@ I take freelance and contract work in Greater Copenhagen, hybrid or remote. Typi
 - Security in delivery: vulnerable dependencies, secrets and access without long-lived keys
 - AI in development work, with clear limits on what the agents may do
 
-I also help small businesses get AI into use. See [AI consulting and prices](/en/ai-consulting/).
+I help companies of all sizes improve their workflows and build software. See [AI consulting and prices](/en/ai-consulting/).
 
 ## What I build myself
 
