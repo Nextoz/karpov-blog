@@ -20,7 +20,7 @@ ShowLanguageSwitcher = true
 displayFullLangName = true
 env = "production"
 title = "Evgeny Karpov"
-description = "Freelancekonsulent i København. Jeg udvikler software, forbinder systemer og automatiserer arbejdsgange med AI, .NET og Azure DevOps."
+description = "Freelance AI- og DevOps-konsulent i København. Jeg udvikler software, forbinder systemer og automatiserer arbejdsgange med AI, .NET og Azure DevOps."
 tagline = "freelance AI- og DevOps-konsulent i København"
 author = "Evgeny Karpov"
 # Contact address used by the contact buttons (shortcode contact-button, home page) and the footer.
@@ -247,7 +247,7 @@ title = "Evgeny Karpov"
 
 [languages.en.params]
 tagline = "freelance AI and DevOps consultant, Copenhagen"
-description = "Freelance consultant in Copenhagen. I build software, connect systems and automate workflows with AI, .NET and Azure DevOps."
+description = "Freelance AI and DevOps consultant in Copenhagen. I build software, connect systems and automate workflows with AI, .NET and Azure DevOps."
 bio = "Senior software engineer and freelance consultant in Copenhagen. Helps companies of all sizes develop software, integrate systems and automate workflows."
 images = ["images/og/default.en.png"]
 
