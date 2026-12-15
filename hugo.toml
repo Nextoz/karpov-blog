@@ -20,13 +20,13 @@ ShowLanguageSwitcher = true
 displayFullLangName = true
 env = "production"
 title = "Evgeny Karpov"
-description = "Freelance AI- og DevOps-konsulent i København: AI-rådgivning til mindre virksomheder, kontraktopgaver i .NET og Azure DevOps og en blog om software og AI i drift."
+description = "Freelance AI- og DevOps-konsulent i København. Jeg udvikler software, forbinder systemer og automatiserer arbejdsgange med AI, .NET og Azure DevOps."
 tagline = "freelance AI- og DevOps-konsulent i København"
 author = "Evgeny Karpov"
 # Contact address used by the contact buttons (shortcode contact-button, home page) and the footer.
 contactEmail = "evgeny@karpov.dk"
 # Bio for the Person in structured data. The site description above stays the blog's description.
-bio = "Senior software engineer og freelance-konsulent i København. Hjælper mindre virksomheder med at få AI i brug til faste priser og tager kontraktopgaver inden for .NET, Azure DevOps og platform engineering."
+bio = "Senior software engineer og freelance-konsulent i København. Hjælper små og store virksomheder med softwareudvikling, automatisering af arbejdsgange, AI og DevOps."
 # CVR number for the footer and structured data (taxID). Registered 19 Nov 2026.
 cvr = "44583445"
 # Registered business name (enkeltmandsvirksomhed, same as in CVR). Shown in the footer and as the
@@ -125,7 +125,7 @@ knowsAbout = [
   "Observability",
   "AI agents",
   "AI consulting",
-  "AI automation for small businesses",
+  "Workflow automation and software integration",
   "Application security"
 ]
 sameAs = [
@@ -247,8 +247,8 @@ title = "Evgeny Karpov"
 
 [languages.en.params]
 tagline = "freelance AI and DevOps consultant, Copenhagen"
-description = "Freelance AI and DevOps consultant in Copenhagen: AI consulting for small businesses, .NET and Azure DevOps contracts, and a blog about software and AI in production."
-bio = "Senior software engineer and freelance consultant in Copenhagen. Helps small businesses put AI to work at fixed prices and takes contract work in .NET, Azure DevOps and platform engineering."
+description = "Freelance AI and DevOps consultant in Copenhagen. I build software, connect systems and automate workflows with AI, .NET and Azure DevOps."
+bio = "Senior software engineer and freelance consultant in Copenhagen. Helps companies of all sizes develop software, integrate systems and automate workflows."
 images = ["images/og/default.en.png"]
 
 [[languages.en.menu.main]]

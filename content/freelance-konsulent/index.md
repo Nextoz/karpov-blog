@@ -62,7 +62,7 @@ Jeg tager freelance- og kontraktopgaver inden for .NET, Azure DevOps og platform
 
 <div class="contact-cta">
 
-**Har du en opgave?** Skriv kort, hvad den går ud på, og hvornår den starter, til [evgeny@karpov.dk](mailto:evgeny@karpov.dk) eller på LinkedIn. Jeg hjælper også mindre virksomheder med at få AI i brug: se [AI-rådgivning og priser](/ai-raadgivning/).
+**Har du en opgave?** Skriv kort, hvad den går ud på, og hvornår den starter, til [evgeny@karpov.dk](mailto:evgeny@karpov.dk) eller på LinkedIn. Vil I automatisere en arbejdsgang? Se [AI-rådgivning og priser](/ai-raadgivning/).
 
 {{< contact-button subject="Kontraktopgave" label="Skriv om en opgave" >}}
 

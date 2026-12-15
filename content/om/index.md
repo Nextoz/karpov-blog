@@ -53,7 +53,7 @@ Jeg tager freelance- og kontraktopgaver i Storkøbenhavn, hybrid eller remote. T
 - Sikkerhed i leverancen: sårbare afhængigheder, secrets og adgang uden langlivede nøgler
 - AI i udviklingsarbejdet, med klare grænser for, hvad agenterne må
 
-Jeg hjælper også mindre virksomheder med at få AI i brug. Se [AI-rådgivning og priser](/ai-raadgivning/).
+Jeg hjælper små og store virksomheder med at forbedre deres arbejdsgange og udvikle software. Se [AI-rådgivning og priser](/ai-raadgivning/).
 
 ---
 

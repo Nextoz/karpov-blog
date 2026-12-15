@@ -324,9 +324,11 @@ def main() -> int:
         require_text(html, '"@type":"ProfessionalService"', f"{label} business structured data")
         require_text(html, vintonden, f"{label} Vintønden card")
         require_text(html, contract, f"{label} MyPaperFlow card")
-        # Vintønden is the first project card: its link comes before the MyPaperFlow card's.
-        if html.index(vintonden) > html.index(contract):
-            raise AssertionError(f"{label}: the Vintønden card must come first")
+        # Lead with software delivery, keeping the local case in the selection.
+        if html.index(contract) > html.index(vintonden):
+            raise AssertionError(f"{label}: MyPaperFlow must precede Vintønden")
+    require_text(home, "små og store virksomheder", "Danish workflow positioning")
+    require_text(en_home, "companies of all sizes", "English workflow positioning")
     # Person.description is the bio, per language, not the blog tagline.
     require_text(home, '"description":"Senior software engineer og freelance-konsulent', "Danish Person bio")
     require_text(en_home, '"description":"Senior software engineer and freelance consultant', "English Person bio")
@@ -412,7 +414,7 @@ def main() -> int:
                     raise AssertionError("Breadcrumb positions must run 1..n")
                 return [item["name"] for item in items]
         raise AssertionError("No BreadcrumbList found")
-    if breadcrumb_names(service) != ["Forside", "AI-rådgivning til mindre virksomheder"]:
+    if breadcrumb_names(service) != ["Forside", "AI-rådgivning og automatisering"]:
         raise AssertionError(f"AI-raadgivning breadcrumb is {breadcrumb_names(service)}")
     post_crumbs = breadcrumb_names(unpaired_post)
     if post_crumbs[:2] != ["Forside", "Blog"] or len(post_crumbs) != 3:

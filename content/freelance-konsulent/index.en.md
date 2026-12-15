@@ -62,7 +62,7 @@ I take freelance and contract work in .NET, Azure DevOps and platform engineerin
 
 <div class="contact-cta">
 
-**Do you have a project?** Write briefly what it is about and when it starts to [evgeny@karpov.dk](mailto:evgeny@karpov.dk) or on LinkedIn. I also help small businesses put AI to work: see [AI consulting and prices](/en/ai-consulting/).
+**Do you have a project?** Write briefly what it is about and when it starts to [evgeny@karpov.dk](mailto:evgeny@karpov.dk) or on LinkedIn. For workflow automation, see [AI consulting and prices](/en/ai-consulting/).
 
 {{< contact-button subject="Contract work" label="Write about a project" >}}
 

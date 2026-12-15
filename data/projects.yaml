@@ -4,6 +4,7 @@
 # portfolio page (also from the homepage), for projects that have a full write-up there. Order here is display order: client work first. Status keys: in-use, coming, live, prototype, client.
 - id: vintonden
   home: true
+  homeOrder: 3
   status: client
   anchor: vintonden
   stack: [WordPress, PHP, JSON-LD, hreflang, GEO]
@@ -31,6 +32,7 @@
 
 - id: mypaperflow
   home: true
+  homeOrder: 1
   status: client
   anchor: mypaperflow
   stack: [Azure DevOps, Kubernetes, Helm, KEDA, Bicep, Terraform]
@@ -59,6 +61,7 @@
 
 - id: scouts
   home: true
+  homeOrder: 2
   status: in-use
   anchor: scouts
   stack: [Python, PowerShell, Task Scheduler, LLM APIs, Markdown + Git]

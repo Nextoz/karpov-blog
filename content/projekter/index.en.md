@@ -13,7 +13,7 @@ ShowShareButtons: false
 ShowWordCount: false
 ---
 
-I help teams with .NET, Azure DevOps and cloud infrastructure, and small businesses with AI.
+I help companies of all sizes improve their workflows and build software. My work spans .NET, Azure DevOps, cloud infrastructure and AI.
 
 ## Contract work {#contract-work}
 
@@ -30,7 +30,7 @@ Typical tasks:
 
 <div class="contact-cta">
 
-**Do you have a project?** Write to [evgeny@karpov.dk](mailto:evgeny@karpov.dk) or on LinkedIn. I also help small businesses put AI to work: see [AI consulting and prices](/en/ai-consulting/).
+**Do you have a project?** Write to [evgeny@karpov.dk](mailto:evgeny@karpov.dk) or on LinkedIn. For workflow automation, see [AI consulting and prices](/en/ai-consulting/).
 
 {{< contact-button subject="Contract work" label="Write about a project" >}}
 
