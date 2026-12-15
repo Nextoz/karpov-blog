@@ -19,7 +19,7 @@ faq:
     a: "Jeg har mere end seks års erfaring med softwareudvikling og DevOps: DevOps og infrastruktur for Arbejdstilsynet via twoday, CI/CD, Kubernetes og autoskalering på MyPaperFlow, .NET og Blazor på DCAB's registersystem og lønsystemer hos Visma Enterprise."
   - q: "Kan du også hjælpe med AI i udviklingsarbejdet?"
     a: "Ja. I tidligere job har jeg lagt AI-trin ind i DevOps-pipelines, og jeg bygger og driver mine egne AI-agenter med klare grænser for, hvad de må gøre selv, og hvad et menneske skal godkende."
-lastmod: 2026-12-09
+lastmod: 2026-12-15
 hidemeta: true
 ShowReadingTime: false
 disableShare: true

@@ -27,6 +27,8 @@
       {{- else if eq $authorship "human-written" -}}
       <strong>Skrevet af Evgeny Karpov</strong>
       <p>Selve teksten er skrevet af mig. Jeg har kun brugt AI som assistent til spørgsmål, research, faktatjek og feedback — ikke til artikelprosa.</p>
+      {{- else if eq $authorship "ai-assembled-digest" -}}
+      <strong>Samlet af AI og udgivet af Evgeny Karpov</strong>
       {{- else -}}
       <strong>Udgivet af Evgeny Karpov</strong>
       {{- end }}
@@ -38,6 +40,8 @@
       {{- else if eq $authorship "human-written" -}}
       <strong>Written by Evgeny Karpov</strong>
       <p>I wrote the text itself. I only used AI as an assistant for questions, research, fact-checking and feedback — not for article prose.</p>
+      {{- else if eq $authorship "ai-assembled-digest" -}}
+      <strong>Assembled by AI and published by Evgeny Karpov</strong>
       {{- else -}}
       <strong>Published by Evgeny Karpov</strong>
       {{- end }}

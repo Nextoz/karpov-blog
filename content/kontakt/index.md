@@ -5,7 +5,7 @@ description: "Kontakt mig om automatisering af arbejdsgange, softwareudvikling, 
 summary: "Kontakt om AI-rådgivning eller kontraktopgaver."
 translationKey: "contact"
 schemaType: "contact"
-lastmod: 2026-11-19
+lastmod: 2026-12-15
 hidemeta: true
 ShowReadingTime: false
 disableShare: true

@@ -6,7 +6,7 @@ summary: "Get in touch about AI consulting or contract work."
 translationKey: "contact"
 schemaType: "contact"
 url: "/en/contact/"
-lastmod: 2026-11-19
+lastmod: 2026-12-15
 hidemeta: true
 ShowReadingTime: false
 disableShare: true

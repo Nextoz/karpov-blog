@@ -25,8 +25,8 @@
 {{- end -}}
 {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" (.Title | plainify) "item" .Permalink) }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}</script>
-{{- $modified := now.Format "2006-01-02" -}}
-{{- if not .Lastmod.IsZero }}{{ $modified = .Lastmod.Format "2006-01-02" }}{{ end -}}
+{{- $dates := dict -}}
+{{- if not .Lastmod.IsZero }}{{ $dates = dict "dateModified" (.Lastmod.Format "2006-01-02") }}{{ end -}}
 {{- $pageDescription := .Description | default .Summary | plainify -}}
 {{- if (and .IsPage .Params.profilePage) }}
 {{- /* About page: ProfilePage/Person - it's a bio, not an article. */}}
@@ -36,9 +36,9 @@
   "name" (.Title | plainify)
   "url" .Permalink
   "inLanguage" .Language.Lang
-  "dateModified" $modified
   "mainEntity" (merge $person (dict "description" $pageDescription))
 -}}
+{{- $profile = merge $profile $dates -}}
 <script type="application/ld+json">{{ $profile | jsonify | safeJS }}</script>
 {{- else if (and .IsPage (eq .Params.schemaType "portfolio")) }}
 {{- /* Portfolio: a CollectionPage that lists the projects from data/projects.yaml. */}}
@@ -57,10 +57,10 @@
   "url" .Permalink
   "description" $pageDescription
   "inLanguage" .Language.Lang
-  "dateModified" $modified
   "about" $person
   "mainEntity" (dict "@type" "ItemList" "itemListElement" $items)
 -}}
+{{- $collection = merge $collection $dates -}}
 <script type="application/ld+json">{{ $collection | jsonify | safeJS }}</script>
 {{- else if (and .IsPage (eq .Params.schemaType "service")) }}
 {{- /* Service page: the service, its offers in DKK and the FAQ, all from front matter. */}}
@@ -83,11 +83,11 @@
   "description" $pageDescription
   "url" .Permalink
   "inLanguage" .Language.Lang
-  "dateModified" $modified
   "provider" $businessRef
   "areaServed" (slice (dict "@type" "City" "name" "Copenhagen") (dict "@type" "Country" "name" "Denmark"))
-  "audience" (dict "@type" "BusinessAudience" "name" (.Params.audience | default "Small businesses"))
 -}}
+{{- $service = merge $service $dates -}}
+{{- with .Params.audience }}{{ $service = merge $service (dict "audience" (dict "@type" "BusinessAudience" "name" .)) }}{{ end -}}
 {{- with $offers }}{{ $service = merge $service (dict "offers" .) }}{{ end -}}
 {{- $graph := slice $service $business $person -}}
 {{- with .Params.faq -}}
@@ -107,13 +107,15 @@
   "url" .Permalink
   "description" $pageDescription
   "inLanguage" .Language.Lang
-  "dateModified" $modified
   "mainEntity" $businessRef
 -}}
+{{- $contact = merge $contact $dates -}}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $contact $business $person) | jsonify | safeJS }}</script>
 {{- else if (and .IsPage (eq .Section "posts")) }}
 {{- /* AI-drafted posts carry their disclosure in the description too, so citing systems see it. */}}
 {{- $postDesc := .Description | default .Summary | plainify -}}
+{{- $digest := eq .Params.authorship "ai-assembled-digest" -}}
+{{- if $digest }}{{ $postDesc = printf "%s %s" (cond (eq .Lang "da") "AI har samlet denne forskningsoversigt." "AI assembled this research digest.") $postDesc }}{{ end }}
 {{- if eq .Params.authorship "legacy-ai-drafted" }}{{ $postDesc = printf "%s %s" $postDesc (cond (eq .Lang "da") "(AI skrev størstedelen af indlægget ud fra Evgeny Karpovs prompts, noter og redaktionelle valg.)" "(AI wrote most of the post from Evgeny Karpov's prompts, notes and editorial choices.)") }}{{ end }}
 <script type="application/ld+json">
 {
@@ -135,7 +137,7 @@
   "image": {{ partial "og-image.html" . }},
   "datePublished": {{ .PublishDate }},
   "dateModified": {{ .Lastmod }},
-  "author": {{ $person | jsonify | safeJS }},
+  {{ if not $digest }}"author": {{ $person | jsonify | safeJS }},{{ end }}
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": {{ .Permalink | safeHTML }}

@@ -5,6 +5,7 @@ description: "AI-rådgivning til små og store virksomheder. Jeg hjælper jer me
 summary: "Jeg hjælper jer med at finde de arbejdsgange, der er værd at automatisere, og bygge løsningen ind i jeres eksisterende software."
 translationKey: "ai-consulting"
 schemaType: "service"
+audience: "Små og store virksomheder"
 serviceType: "AI-rådgivning"
 priceValidUntil: "2027-03-31"
 offers:

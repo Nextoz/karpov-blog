@@ -2,7 +2,7 @@
 title: "About Evgeny Karpov"
 seoTitle: "About Evgeny Karpov: freelance .NET, DevOps and AI consultant in Copenhagen"
 description: "Senior software engineer and freelance consultant in Copenhagen. I run Karpov Consulting and work with .NET, DevOps, Azure and AI automation."
-lastmod: 2026-11-19
+lastmod: 2026-12-15
 showtoc: false
 summary: "Senior software engineer based in Copenhagen with experience across .NET, DevOps, Azure DevOps, infrastructure and platform engineering."
 translationKey: "about"
