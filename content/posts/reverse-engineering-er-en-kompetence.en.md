@@ -126,7 +126,7 @@ That is the capability I am building a company on. The ring cost 191 kroner. Wha
 ## Read also
 
 - [Reverse engineering with AI: the 191-kroner ring](/posts/reverse-engineering-med-ai/) (in Danish)
-- [AI Agents Need APIs](/en/posts/ai-agents-need-apis/)
+- [AI Agents Need Memory](/en/posts/ai-agents-need-memory/)
 - [From Prompt to Prototype: AI Helped Me Kill the Bad Ideas](/en/posts/from-prompt-to-prototype-vaert/)
 
 ## Sources

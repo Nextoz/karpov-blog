@@ -126,7 +126,7 @@ Det er den kompetence, jeg bygger en virksomhed på. Ringen kostede 191 kroner. 
 ## Læs også
 
 - [Reverse engineering med AI: ringen til 191 kroner](/posts/reverse-engineering-med-ai/)
-- [AI-agenter skal bruge API'er](/posts/ai-agenter-skal-bruge-api-er/)
+- [AI-agenter skal bruge hukommelse](/posts/ai-agenter-skal-bruge-hukommelse/)
 - [Fra prompt til prototype: Vært](/posts/fra-prompt-til-prototype-vaert/)
 
 ## Kilder
