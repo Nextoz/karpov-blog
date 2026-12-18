@@ -17,6 +17,7 @@
     {{- $subject := cond $isDA "Gratis samtale" "Free call" }}
     <div class="hero-actions">
       <a class="button button-primary" href="{{ printf "mailto:%s?subject=%s" site.Params.contactEmail (replace (urlquery $subject) "+" "%20") | safeURL }}">{{ if $isDA }}Aftal en gratis samtale på 20 minutter{{ else }}Arrange a free 20-minute call{{ end }}</a>
+      {{- partial "booking-button.html" . }}
       {{- with site.GetPage "/ai-raadgivning" }}
       <a class="button button-secondary" href="{{ .RelPermalink }}">{{ if $isDA }}AI-rådgivning og priser{{ else }}AI consulting and prices{{ end }}</a>
       {{- end }}
@@ -138,6 +139,7 @@
   </div>
   <div class="hero-actions">
     <a class="button button-primary" href="{{ printf "mailto:%s?subject=%s" site.Params.contactEmail (replace (urlquery $subject) "+" "%20") | safeURL }}">{{ if $isDA }}Skriv til mig{{ else }}Email me{{ end }}</a>
+    {{- partial "booking-button.html" . }}
     <a class="button button-secondary" href="https://www.linkedin.com/in/evgenykarpov91/" rel="me">LinkedIn</a>
   </div>
 </section>

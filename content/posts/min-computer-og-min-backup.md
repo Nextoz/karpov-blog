@@ -12,6 +12,7 @@ tags: ["DevOps", "Backup", "Git", "Obsidian"]
 categories: ["Teknologi"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+cta: "**Ved I, hvad der sker med jeres filer, hvis en computer forsvinder i morgen?** Den første samtale på 20 minutter er gratis, og vi kan bruge den på at gå jeres backup og opsætning igennem, også de AI-værktøjer, I bruger i hverdagen."
 ---
 
 På min fødselsdag fyldte jeg 35. Et af de spørgsmål, der optog mig den weekend, var, hvornår jeg kunne få min rygsæk tilbage.

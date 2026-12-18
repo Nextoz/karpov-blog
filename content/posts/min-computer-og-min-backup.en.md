@@ -12,6 +12,7 @@ tags: ["DevOps", "Backup", "Git", "Obsidian"]
 categories: ["Technology"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+cta: "**Do you know what happens to your files if a laptop disappears tomorrow?** The first 20-minute call is free, and we can use it to walk through your backups and setup, including the AI tools you use every day."
 ---
 
 I turned 35 this weekend. One of the questions on my mind on my birthday was when I’d get my backpack back.
