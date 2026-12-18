@@ -12,6 +12,7 @@ tags: ["DevOps", "Backup", "Git", "Obsidian"]
 categories: ["Technology"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+cta: "**Do you know what happens to your files if a laptop disappears tomorrow?** The first 20-minute call is free. If you want your files, backups and everyday AI tools under control, an [AI assessment for DKK 4,500](/en/ai-consulting/#prices) gives you a written plan with prices."
 ---
 
 I turned 35 this weekend. One of the questions on my mind on my birthday was when I’d get my backpack back.

@@ -12,6 +12,7 @@ tags: ["AI", "Business model", "Pricing", "Consulting", "AI consulting"]
 categories: ["AI", "Technology"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+cta: "**Would you rather pay for an outcome than for hours?** The first 20-minute call is free. After that, an [AI assessment for DKK 4,500](/en/ai-consulting/#prices) gives you a written recommendation with a fixed price to build and run the solution."
 ---
 
 For the small AI jobs, I charge 800 kroner an hour.

@@ -25,6 +25,10 @@ tagline = "freelance AI- og DevOps-konsulent i København"
 author = "Evgeny Karpov"
 # Contact address used by the contact buttons (shortcode contact-button, home page) and the footer.
 contactEmail = "evgeny@karpov.dk"
+# Online booking page (Cal.com, Calendly or similar) for the free 20-minute call. Leave empty to
+# hide the booking buttons; when set, a "Book" button appears next to every mailto call-to-action
+# (home page, end of posts, contact-button shortcode).
+bookingURL = ""
 # Bio for the Person in structured data. The site description above stays the blog's description.
 bio = "Senior software engineer og freelance-konsulent i København. Hjælper små og store virksomheder med softwareudvikling, automatisering af arbejdsgange, AI og DevOps."
 # CVR number for the footer and structured data (taxID). Registered 19 Nov 2026.
@@ -32,6 +36,10 @@ cvr = "44583445"
 # Registered business name (enkeltmandsvirksomhed, same as in CVR). Shown in the footer and as the
 # name of the ProfessionalService in structured data; the Person keeps params.author.
 businessName = "Karpov Consulting"
+# Description of the business (not the person) for the ProfessionalService in structured data.
+businessDescription = "Karpov Consulting er Evgeny Karpovs konsulentvirksomhed i København: AI-rådgivning og automatisering af arbejdsgange til faste priser for mindre virksomheder, softwareudvikling og kontraktopgaver i .NET og Azure DevOps."
+# Price range for the ProfessionalService (DKK, excluding VAT): hourly rate to the top of the first-automation range.
+priceRange = "800–25.000 DKK ekskl. moms"
 images = ["images/og/default.png"]
 mainSections = ["posts"]
 DateFormat = "2. January 2006"

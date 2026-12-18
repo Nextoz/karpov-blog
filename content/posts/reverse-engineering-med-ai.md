@@ -12,6 +12,7 @@ tags: ["AI", "AI Agents", "Reverse Engineering", "Bluetooth", "Security", "Data 
 categories: ["AI", "Security"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+cta: "**Har I et system eller en enhed, I ikke kan få jeres egne data ud af?** Den første samtale på 20 minutter er gratis. En [AI-afklaring til 4.500 kr.](/ai-raadgivning/#priser) giver jer en skriftlig vurdering af, hvad der kan lade sig gøre, og hvad det koster."
 ---
 
 Jeg bestilte en smart ring til 191 kroner inklusive fragt.

@@ -11,6 +11,7 @@ tags: [AI, AI agents, Obsidian, software architecture, gamification]
 categories: [Projekter]
 author: Evgeny Karpov
 ShowReadingTime: true
+cta: "**Kunne jeres egne noter, mails eller sager arbejde mere for jer?** Den første samtale på 20 minutter er gratis. En [AI-afklaring til 4.500 kr.](/ai-raadgivning/#priser) giver jer de tre bedste muligheder med pris på at bygge og drive dem."
 ---
 
 Jeg har ikke svært ved at samle information. Jeg har noter, idéer, artikler, opgaver og ting, jeg gerne vil lære. Det svære er at få den viden tilbage på det rigtige tidspunkt — og gøre noget med den.

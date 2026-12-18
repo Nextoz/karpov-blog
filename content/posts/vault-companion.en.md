@@ -11,6 +11,7 @@ tags: [AI, AI agents, Obsidian, software architecture, gamification]
 categories: [Projects]
 author: Evgeny Karpov
 ShowReadingTime: true
+cta: "**Could your own notes, emails or cases do more work for you?** The first 20-minute call is free. An [AI assessment for DKK 4,500](/en/ai-consulting/#prices) gives you the three best options, with prices to build and run them."
 ---
 
 Collecting information is easy for me. I have notes, ideas, articles, tasks and things I want to learn. The hard part is bringing that knowledge back at the right moment — and doing something with it.

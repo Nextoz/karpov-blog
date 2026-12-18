@@ -1,0 +1,33 @@
+{{- /* Copy of themes/PaperMod/layouts/_markup/render-image.html plus width/height for static raster images. */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $src := $u.String -}}
+{{- if not $u.IsAbs -}}
+  {{- $path := strings.TrimPrefix "./" $u.Path }}
+  {{- with or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+    {{- $src = .RelPermalink -}}
+    {{- with $u.RawQuery -}}
+      {{- $src = printf "%s?%s" $src . -}}
+    {{- end -}}
+    {{- with $u.Fragment -}}
+      {{- $src = printf "%s#%s" $src . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $attributes := merge .Attributes (dict "alt" .Text "src" $src "title" (.Title | transform.HTMLEscape) "loading" "lazy") -}}
+{{- /* karpov.dk: give raster images from static/ their real width and height, so the page does not
+       jump while they load (layout shift), e.g. in LinkedIn's in-app browser on phones. */ -}}
+{{- if not $u.IsAbs -}}
+  {{- $file := printf "static%s" $u.Path -}}
+  {{- if and (fileExists $file) (in (slice ".jpg" ".jpeg" ".png" ".gif" ".webp") (lower (path.Ext $u.Path))) -}}
+    {{- with imageConfig $file -}}
+      {{- $attributes = merge $attributes (dict "width" (string .Width) "height" (string .Height) "decoding" "async") -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<img
+  {{- range $k, $v := $attributes -}}
+    {{- if $v -}}
+      {{- printf " %s=%q" $k $v | safeHTMLAttr -}}
+    {{- end -}}
+  {{- end -}}>
+{{- /**/ -}}
