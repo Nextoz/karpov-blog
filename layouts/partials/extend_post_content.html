@@ -57,7 +57,9 @@
 <aside class="contact-cta post-cta" aria-label="{{ if $isDA }}Kontakt{{ else }}Contact{{ end }}">
   {{- /* A post can replace the generic pitch with one that fits its topic: front matter "cta" (Markdown). */ -}}
   {{- with .Params.cta }}
-  <p>{{ . | markdownify }} {{ if $isDA }}Skriv til <a href="mailto:{{ $email }}">{{ $email }}</a>.{{ else }}Write to <a href="mailto:{{ $email }}">{{ $email }}</a>.{{ end }}</p>
+  {{- /* RenderString with display "block" always wraps in <p>, so a multi-paragraph cta stays valid HTML. */}}
+  {{ $.RenderString (dict "display" "block") . }}
+  <p>{{ if $isDA }}Skriv til <a href="mailto:{{ $email }}">{{ $email }}</a>.{{ else }}Write to <a href="mailto:{{ $email }}">{{ $email }}</a>.{{ end }}</p>
   {{- else }}
   <p>{{ if $isDA }}<strong>Har du en opgave?</strong> Jeg udvikler software, automatiserer arbejdsgange og tager {{ with $contract }}<a href="{{ .RelPermalink }}">kontraktopgaver</a>{{ else }}kontraktopgaver{{ end }} inden for .NET, Azure DevOps og platform engineering. Den første samtale er gratis. Skriv til <a href="mailto:{{ $email }}">{{ $email }}</a>.{{ else }}<strong>Got a project?</strong> I build software, automate workflows and take on {{ with $contract }}<a href="{{ .RelPermalink }}">contract work</a>{{ else }}contract work{{ end }} in .NET, Azure DevOps and platform engineering. The first call is free. Write to <a href="mailto:{{ $email }}">{{ $email }}</a>.{{ end }}</p>
   {{- end }}

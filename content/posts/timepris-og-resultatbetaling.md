@@ -12,6 +12,7 @@ tags: ["AI", "Forretningsmodel", "Priser", "Konsulentvirksomhed", "AI consulting
 categories: ["AI", "Teknologi"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+cta: "**Vil I hellere betale for et resultat end for timer?** Den første samtale på 20 minutter er gratis. Derefter giver en [AI-afklaring til 4.500 kr.](/ai-raadgivning/#priser) jer en skriftlig anbefaling med fast pris på at bygge og drive løsningen."
 ---
 
 På de små AI-opgaver tager jeg 800 kroner i timen.

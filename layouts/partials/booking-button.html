@@ -2,5 +2,5 @@
        Pass the page as context; class defaults to the secondary button style. */ -}}
 {{- with site.Params.bookingURL -}}
 {{- $isDA := eq $.Lang "da" -}}
-<a class="button button-secondary booking-button" href="{{ . | safeURL }}" rel="noopener">{{ if $isDA }}Book 20 min i kalenderen{{ else }}Book 20 minutes{{ end }}</a>
+<a class="button button-secondary booking-button" href="{{ . | safeURL }}">{{ if $isDA }}Book 20 min i kalenderen{{ else }}Book 20 minutes{{ end }}</a>
 {{- end -}}

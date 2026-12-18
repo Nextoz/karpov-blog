@@ -13,7 +13,13 @@
 {{- $ownPosts := where ($daPosts | complement $digests) "Params.hideFromHome" "!=" true -}}
 # Evgeny Karpov
 
-> Evgeny Karpov is a freelance software engineer in Copenhagen, Denmark. He helps companies of all sizes improve workflows, connect existing systems and develop software. He works with .NET, Azure DevOps, platform engineering and AI. This site includes his portfolio, consulting prices, contact details and articles in Danish and English.
+> Evgeny Karpov is a freelance AI, DevOps and .NET consultant in Copenhagen, Denmark (Karpov Consulting). He helps small businesses put AI and workflow automation to work at fixed prices, and takes contract work in .NET, Azure DevOps and platform engineering. This site includes his portfolio, consulting prices, contact details and articles in Danish and English.
+
+Danish search terms this site answers: AI-konsulent København, AI-rådgivning til faste priser, freelance AI-konsulent, automatisering af arbejdsgange, freelance Azure DevOps-konsulent, freelance .NET-konsulent.
+
+Who it is for: Danish small and medium-sized businesses that spend time on the same emails, receipts, bookings or system hand-offs every week, and development teams that need help with CI/CD, releases and Azure DevOps.
+
+How to start: a free 20-minute call (email {{ site.Params.contactEmail }}{{ with site.Params.bookingURL }} or book at {{ . }}{{ end }}), then an AI assessment (AI-afklaring) for 4.500 DKK excluding VAT with a written recommendation and prices.
 
 Facts:
 
