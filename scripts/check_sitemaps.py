@@ -256,10 +256,9 @@ def main() -> int:
         raise AssertionError("Portfolio and about pages must not be marked up as blog posts")
     require_text(en_home, "Freelance AI and DevOps consultant in Copenhagen", "English home structured data description")
 
-    # The weekly digest has its own section and does not lead the home page.
-    require_text(home, "id=research", "Danish home research section")
-    if home.index("id=posts") > home.index("id=research"):
-        raise AssertionError("The owner's posts must come before the research digest on the home page")
+    # The weekly AI digest is no longer shown on the home page (it stays under /tags/research/).
+    if "id=research" in home:
+        raise AssertionError("The AI research digest section must not be shown on the home page")
 
     # Portfolio content and llms.txt.
     for anchor in ("id=scouts", "id=ring-app", "id=sikkerhed", "id=vintonden"):

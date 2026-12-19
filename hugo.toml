@@ -30,7 +30,7 @@ contactEmail = "evgeny@karpov.dk"
 # (home page, end of posts, contact-button shortcode).
 bookingURL = ""
 # Bio for the Person in structured data. The site description above stays the blog's description.
-bio = "Senior software engineer og freelance-konsulent i København. Hjælper mindre virksomheder med AI-automatisering og udviklingsteams med .NET, Azure DevOps og stabil drift."
+bio = "Senior software engineer og freelance-konsulent i København. Hjælper små og store virksomheder med softwareudvikling, automatisering af arbejdsgange, AI og DevOps."
 # CVR number for the footer and structured data (taxID). Registered 19 Nov 2026.
 cvr = "44583445"
 # Registered business name (enkeltmandsvirksomhed, same as in CVR). Shown in the footer and as the
