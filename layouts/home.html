@@ -107,7 +107,8 @@
   </div>
 </section>
 
-{{- with $digests }}
+{{- /* Digest section hidden from the home page 2026-12-19: AI-written and not kept weekly, so it diluted the offer. The digests stay in the archive under /tags/research/. */ -}}
+{{- with (cond false $digests slice) }}
 <section class="home-section" id="research" aria-labelledby="research-title">
   <div class="section-heading section-heading-row">
     <div>

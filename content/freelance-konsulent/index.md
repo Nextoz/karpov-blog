@@ -11,6 +11,8 @@ audience: "IT-konsulenthuse og udviklingsteams"
 faq:
   - q: "Tager du opgaver gennem konsulenthuse og mæglere?"
     a: "Ja. Jeg tager opgaver direkte for virksomheder og som underleverandør gennem konsulenthuse og mæglere. Jeg fakturerer gennem min egen virksomhed, Karpov Consulting (CVR 44583445)."
+  - q: "Hvad er din timepris på kontraktopgaver?"
+    a: "Kontraktopgaver inden for .NET og Azure DevOps prissættes efter ansvar, varighed og arbejdsform, og vi aftaler prisen sammen. Timeprisen på 800 kr. på siden om AI-rådgivning gælder kun løbende hjælp til mindre AI-løsninger."
   - q: "Hvor arbejder du?"
     a: "Jeg holder til i København og tager opgaver i Storkøbenhavn, hybrid eller remote."
   - q: "Hvilke sprog arbejder du på?"

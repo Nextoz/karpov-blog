@@ -38,8 +38,10 @@ cvr = "44583445"
 businessName = "Karpov Consulting"
 # Description of the business (not the person) for the ProfessionalService in structured data.
 businessDescription = "Karpov Consulting er Evgeny Karpovs konsulentvirksomhed i København: AI-rådgivning og automatisering af arbejdsgange til faste priser for mindre virksomheder, softwareudvikling og kontraktopgaver i .NET og Azure DevOps."
-# Price range for the ProfessionalService (DKK, excluding VAT): hourly rate to the top of the first-automation range.
-priceRange = "800–25.000 DKK ekskl. moms"
+# priceRange removed 2026-12-19: one business-wide range mixed the 800 kr. AI-support hourly rate with
+# contract work, so recruiters and AI assistants could read 800 kr. as the DevOps contract rate.
+# The AI offers keep their own prices in the Service schema.
+# priceRange = ""
 images = ["images/og/default.png"]
 mainSections = ["posts"]
 DateFormat = "2. January 2006"
