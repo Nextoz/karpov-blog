@@ -11,6 +11,8 @@ audience: "IT consultancies and development teams"
 faq:
   - q: "Do you take work through consultancies and brokers?"
     a: "Yes. I take work directly for companies and as a subcontractor through consultancies and brokers. I invoice through my own company, Karpov Consulting (CVR 44583445)."
+  - q: "What is your rate for contract work?"
+    a: "Contract work in .NET and Azure DevOps is priced by responsibility, duration and working arrangement, and we agree the rate together. The 800 DKK hourly rate on the AI consulting page only covers ongoing help with smaller AI solutions."
   - q: "Where do you work?"
     a: "I am based in Copenhagen and take work in Greater Copenhagen, hybrid or remote."
   - q: "Which languages do you work in?"
