@@ -22,7 +22,7 @@ My background is in software development, but over time I have moved closer to t
 
 ## Experience
 
-I have worked with .NET, DevOps and operations at twoday (for the Danish Working Environment Authority), Visma Enterprise (payroll systems), MyPaperFlow (cloud and Kubernetes) and on the public-sector register system DCAB. I have taken on freelance work alongside permanent roles since March 2024, and since November 2026 I have worked full time in my own business, Karpov Consulting (Danish CVR 44583445). See [projects and experience](/en/projects/).
+I have worked with .NET, DevOps and operations at twoday (for the Danish Working Environment Authority), Visma Enterprise (payroll systems), MyPaperFlow (cloud and Kubernetes) and on the public-sector register system DCAB. I have taken on freelance work since March 2024, and since November 2026 I have worked full time in my own business, Karpov Consulting (Danish CVR 44583445). See [projects and experience](/en/projects/).
 
 As an adviser I am independent: I receive no commission, referral fee or reseller margin from AI providers, and I do not sell licences.
 

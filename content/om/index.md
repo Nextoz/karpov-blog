@@ -18,7 +18,7 @@ Jeg er stærkest, hvor backend-kode og drift mødes: applikationskode, pipelines
 
 ## Erfaring
 
-Jeg har arbejdet med .NET, DevOps og drift hos twoday (for Arbejdstilsynet), Visma Enterprise (lønsystemer), MyPaperFlow (cloud og Kubernetes) og på det offentlige registersystem DCAB. Jeg har taget freelanceopgaver ved siden af faste stillinger siden marts 2024, og siden november 2026 arbejder jeg fuldt ud i mit eget firma, Karpov Consulting (CVR 44583445). Se [projekter og erfaring](/projekter/).
+Jeg har arbejdet med .NET, DevOps og drift hos twoday (for Arbejdstilsynet), Visma Enterprise (lønsystemer), MyPaperFlow (cloud og Kubernetes) og på det offentlige registersystem DCAB. Jeg har taget freelanceopgaver siden marts 2024, og siden november 2026 arbejder jeg fuldt ud i mit eget firma, Karpov Consulting (CVR 44583445). Se [projekter og erfaring](/projekter/).
 
 Som rådgiver er jeg uafhængig: Jeg får ingen provision, henvisningsgebyr eller avance fra AI-leverandører og sælger ikke licenser.
 
