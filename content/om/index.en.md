@@ -45,6 +45,8 @@ I like work where I can combine structured engineering with practical troublesho
 
 I try to be pragmatic, reliable and clear. I care about understanding the system before changing it, documenting what matters, and making delivery smoother for the whole team.
 
+I like systems with few parts, that are easy to take apart and keep working when there's mud in the machinery.
+
 I also write about technology, AI, DevOps and digitalization on this blog. Partly to share ideas, partly to force myself to think more clearly.
 
 ## What you can hire me for

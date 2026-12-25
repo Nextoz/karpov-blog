@@ -63,6 +63,8 @@ Jeg tror på klare systemer, god dokumentation og praktisk automatisering. For m
 
 Jeg arbejder bedst, når jeg kan kombinere teknisk fordybelse med konkret forbedring: færre manuelle processer, mere synlig drift, bedre pipelines og mere robuste leverancer.
 
+Jeg foretrækker løsninger med få dele, som er lette at skille ad og stadig virker, når der kommer mudder i maskineriet.
+
 ---
 
 ## Det bygger jeg selv
