@@ -17,3 +17,5 @@ showtoc: false
 {{< payoptions >}}
 
 {{< cryptotip copy="Kopiér" >}}
+
+Jeg hedder Evgeny Karpov. Jeg udvikler software og automatiserer arbejdsgange for virksomheder. [Se, hvad jeg kan hjælpe med](/ai-raadgivning/).

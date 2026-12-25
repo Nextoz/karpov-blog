@@ -12,7 +12,8 @@ tags: ["AI", "Reverse Engineering", "Bluetooth", "Data Ownership", "Open Source"
 categories: ["AI", "Security"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
-cta: "**Are you an investor or a potential partner who wants to hear more?** I am happy to tell you more about what I am building in a confidential conversation. [Get in touch](/en/contact/).\n\nIf you have a system or device you can't get your own data out of, an [AI assessment](/en/ai-consulting/#prices) is the right place to start."
+cta: "**Do you have a system or device you can't get your own data out of?** The first 20-minute call is free. An [AI assessment](/en/ai-consulting/#prices) for DKK 4,500 excl. VAT gives you a written assessment of what can be done and what it would cost.\n\nIf you are an investor or a potential partner, I am happy to tell you more about what I am building in a confidential conversation."
+contactSource: "reverse engineering"
 ---
 
 In November I wrote about [the 191-kroner ring](/posts/reverse-engineering-med-ai/) (in Danish). That post was about the method: how I used a coding agent to map the Bluetooth protocol of a cheap smart ring in one evening.
@@ -38,6 +39,8 @@ In software and electronics it looks like this:
 5. **Build.** Once you know how something works, you can write your own app, integration or analysis for it.
 
 It is not about breaking in. It is about understanding something that is already on your own desk.
+
+**Having trouble getting your own data out of a system or device?** Let's have a free 20-minute call about the data you need. [Get in touch](/en/contact/).
 
 ## Others did it before me
 

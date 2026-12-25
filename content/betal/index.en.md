@@ -17,3 +17,5 @@ showtoc: false
 {{< payoptions >}}
 
 {{< cryptotip copy="Copy" >}}
+
+I'm Evgeny Karpov. I build software and automate workflows for companies. [See how I can help](/en/ai-consulting/).

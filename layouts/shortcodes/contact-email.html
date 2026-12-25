@@ -1,0 +1,4 @@
+{{- /* The contact address as a link, with the page name in the mail subject. Optional param: subject. */ -}}
+{{- $subject := .Get "subject" | default (cond (eq .Page.Lang "da") "Henvendelse" "Enquiry") -}}
+<a href="{{ partial "contact-mailto.html" (dict "page" .Page "subject" $subject) | safeURL }}">{{ site.Params.contactEmail }}</a>
+{{- /* strip trailing newline */ -}}

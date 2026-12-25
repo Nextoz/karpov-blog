@@ -75,6 +75,6 @@ Ved siden af arbejdet bygger jeg mine egne systemer og bruger dem hver dag: en t
 
 - LinkedIn: [linkedin.com/in/evgenykarpov91](https://www.linkedin.com/in/evgenykarpov91/)
 - GitHub: [github.com/Nextoz](https://github.com/Nextoz)
-- E-mail: [evgeny@karpov.dk](mailto:evgeny@karpov.dk)
+- E-mail: {{< contact-email >}}
 
 

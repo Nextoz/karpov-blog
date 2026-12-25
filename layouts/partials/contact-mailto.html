@@ -1,0 +1,8 @@
+{{- /* Mailto link whose subject says which page it was sent from, so enquiries can be counted per page
+       without cookies or tracking. Params: page, optional subject. The page name comes from front matter
+       "contactSource", then the title. */ -}}
+{{- $isDA := eq .page.Lang "da" -}}
+{{- $subject := .subject | default (cond $isDA "Gratis samtale" "Free call") -}}
+{{- $source := .page.Params.contactSource | default .page.Title -}}
+{{- if .page.IsHome }}{{ $source = cond $isDA "forsiden" "home page" }}{{ end -}}
+{{- return printf "mailto:%s?subject=%s" site.Params.contactEmail (replace (urlquery (printf "%s (%s)" $subject $source)) "+" "%20") -}}

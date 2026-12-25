@@ -73,4 +73,4 @@ Outside software, I am interested in reading, swimming, salsa, photography, dron
 
 - LinkedIn: [linkedin.com/in/evgenykarpov91](https://www.linkedin.com/in/evgenykarpov91/)
 - GitHub: [github.com/Nextoz](https://github.com/Nextoz)
-- Email: [evgeny@karpov.dk](mailto:evgeny@karpov.dk)
+- Email: {{< contact-email >}}

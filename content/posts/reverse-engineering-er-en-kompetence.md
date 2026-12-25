@@ -12,7 +12,8 @@ tags: ["AI", "Reverse Engineering", "Bluetooth", "Data Ownership", "Open Source"
 categories: ["AI", "Security"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
-cta: "**Er du investor eller mulig partner og vil høre mere?** Jeg fortæller gerne mere om det, jeg bygger, i en fortrolig samtale. [Skriv til mig](/kontakt/).\n\nHar I selv et system eller en enhed, I ikke kan få jeres egne data ud af, er en [AI-afklaring](/ai-raadgivning/#priser) det rigtige sted at starte."
+cta: "**Har I et system eller en enhed, I ikke kan få jeres egne data ud af?** Den første samtale på 20 minutter er gratis. En [AI-afklaring](/ai-raadgivning/#priser) til 4.500 kr. ekskl. moms giver jer en skriftlig vurdering af, hvad der kan lade sig gøre, og hvad det vil koste.\n\nEr du investor eller mulig partner, fortæller jeg gerne mere om det, jeg bygger, i en fortrolig samtale."
+contactSource: "reverse engineering"
 ---
 
 I november skrev jeg om [ringen til 191 kroner](/posts/reverse-engineering-med-ai/). Det indlæg handlede om metoden: hvordan jeg med en coding agent kortlagde Bluetooth-protokollen i en billig smart ring på en aften.
@@ -38,6 +39,8 @@ I software og elektronik ser det sådan ud:
 5. **Byg.** Når man ved, hvordan noget virker, kan man skrive sin egen app, integration eller analyse til det.
 
 Det handler ikke om at bryde ind. Det handler om at forstå noget, der allerede ligger på ens eget bord.
+
+**Kan I ikke få jeres egne data ud af et system eller en enhed?** Lad os tage en gratis samtale på 20 minutter om, hvad I gerne vil have adgang til. [Kontakt mig](/kontakt/).
 
 ## Andre har gjort det før mig
 

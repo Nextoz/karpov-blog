@@ -4,6 +4,7 @@ seoTitle: "AI-konsulent i København: AI-rådgivning til faste priser"
 description: "AI-rådgivning til små og store virksomheder. Jeg hjælper jer med at automatisere arbejdsgange og integrere AI i jeres software. I København eller online."
 summary: "Jeg hjælper jer med at finde de arbejdsgange, der er værd at automatisere, og bygge løsningen ind i jeres eksisterende software."
 translationKey: "ai-consulting"
+contactSource: "AI-rådgivning"
 schemaType: "service"
 audience: "Små og store virksomheder"
 serviceType: "AI-rådgivning"
@@ -78,7 +79,7 @@ Priserne er introduktionspriser og gælder for aftaler, der indgås til og med 3
 
 {{< offers >}}
 
-Alle priser er ekskl. moms. Ved almindelige, selvbetalte opgaver trækker jeg de 4.500 kr. for afklaringen fra den aftalte pris, hvis I vælger mig til at bygge løsningen. Ved opgaver med krav om uvildig rådgivning, fx med tilskud, koster afklaringen det samme, uanset hvem I vælger til at bygge løsningen.
+Alle priser er ekskl. moms. Ved almindelige, selvbetalte opgaver trækker jeg de 4.500 kr. for afklaringen fra den aftalte pris, hvis I vælger mig til at bygge løsningen. Ved opgaver med krav om uvildig rådgivning, fx med tilskud, koster afklaringen det samme, uanset hvem I vælger til at bygge løsningen. Læs også, [hvad I betaler for, og hvordan I regner ud, om det kan betale sig](/posts/hvad-koster-en-ai-konsulent/).
 
 {{< contact-button >}}
 
@@ -103,7 +104,7 @@ Alle priser er ekskl. moms. Ved almindelige, selvbetalte opgaver trækker jeg de
 
 <div class="contact-cta">
 
-**Skal vi tage en snak?** Den første samtale er gratis og uforpligtende. Skriv til [evgeny@karpov.dk](mailto:evgeny@karpov.dk) eller på LinkedIn.
+**Skal vi tage en snak?** Den første samtale er gratis og uforpligtende. Skriv til {{< contact-email >}} eller på LinkedIn.
 
 {{< contact-button >}}
 
