@@ -1,4 +1,5 @@
 ---
+contactSource: "projects"
 title: "Projects and experience"
 seoTitle: "DevOps, platform engineering and .NET: projects and experience | Evgeny Karpov"
 description: "Client projects, contract work and the systems I build and use myself: .NET, Azure DevOps, Kubernetes, observability and AI agents."
@@ -30,7 +31,7 @@ Typical tasks:
 
 <div class="contact-cta">
 
-**Do you have a project?** Write to [evgeny@karpov.dk](mailto:evgeny@karpov.dk) or on LinkedIn. For workflow automation, see [AI consulting and prices](/en/ai-consulting/).
+**Do you have a project?** Write to {{< contact-email subject="Contract work" >}} or on LinkedIn. For workflow automation, see [AI consulting and prices](/en/ai-consulting/).
 
 {{< contact-button subject="Contract work" label="Write about a project" >}}
 

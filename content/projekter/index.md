@@ -1,4 +1,5 @@
 ---
+contactSource: "projekter"
 title: "Projekter og erfaring"
 seoTitle: "DevOps, platform engineering og .NET: projekter og erfaring | Evgeny Karpov"
 description: "Kundeprojekter, kontraktopgaver og de systemer, jeg selv bygger og bruger: .NET, Azure DevOps, Kubernetes, observability og AI-agenter."
@@ -29,7 +30,7 @@ Typiske opgaver:
 
 <div class="contact-cta">
 
-**Har du en opgave?** Skriv til [evgeny@karpov.dk](mailto:evgeny@karpov.dk) eller på LinkedIn. Vil I automatisere en arbejdsgang? Se [AI-rådgivning og priser](/ai-raadgivning/).
+**Har du en opgave?** Skriv til {{< contact-email subject="Kontraktopgave" >}} eller på LinkedIn. Vil I automatisere en arbejdsgang? Se [AI-rådgivning og priser](/ai-raadgivning/).
 
 {{< contact-button subject="Kontraktopgave" label="Skriv om en opgave" >}}
 

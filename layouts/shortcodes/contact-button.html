@@ -1,9 +1,8 @@
 {{- /* Contact buttons: a mailto with a prefilled subject, the booking link (when params.bookingURL is set) and LinkedIn.
        Optional params: subject, label. Used on the AI consulting, portfolio and contact pages. */ -}}
 {{- $isDA := eq .Page.Lang "da" -}}
-{{- $subject := .Get "subject" | default (cond $isDA "Gratis samtale" "Free call") -}}
 {{- $label := .Get "label" | default (cond $isDA "Aftal en gratis samtale" "Arrange a free call") -}}
-{{- $mailto := printf "mailto:%s?subject=%s" site.Params.contactEmail (replace (urlquery $subject) "+" "%20") -}}
+{{- $mailto := partial "contact-mailto.html" (dict "page" .Page "subject" (.Get "subject")) -}}
 <p class="cta-buttons">
   <a class="button button-primary" href="{{ $mailto | safeURL }}">{{ $label }}</a>
   {{- partial "booking-button.html" .Page }}

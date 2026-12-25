@@ -12,6 +12,7 @@ tags: ["AI", "Pricing", "AI consulting", "Automation", "Consulting"]
 categories: ["AI"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+contactSource: "AI prices"
 cta: "**Want to know what it would cost for you?** The first 20-minute call is free. After that, an [AI assessment for DKK 4,500](/en/ai-consulting/#prices) gives you a written recommendation with prices to build and run the solution."
 ---
 

@@ -25,7 +25,7 @@ The first call is free and takes 20 minutes. Write a few lines about what you ne
 
 ## How to reach me
 
-- Email: [evgeny@karpov.dk](mailto:evgeny@karpov.dk)
+- Email: {{< contact-email >}}
 - LinkedIn: [linkedin.com/in/evgenykarpov91](https://www.linkedin.com/in/evgenykarpov91/)
 - GitHub: [github.com/Nextoz](https://github.com/Nextoz)
 
@@ -34,4 +34,4 @@ The first call is free and takes 20 minutes. Write a few lines about what you ne
 - **Karpov Consulting**, sole proprietorship owned by Evgeny Karpov
 - Danish CVR number: [44583445](https://datacvr.virk.dk/enhed/virksomhed/44583445)
 - Copenhagen, Denmark
-- Email: [evgeny@karpov.dk](mailto:evgeny@karpov.dk)
+- Email: {{< contact-email >}}

@@ -1,4 +1,5 @@
 ---
+contactSource: "freelance"
 title: "Freelance .NET and Azure DevOps consultant"
 seoTitle: "Freelance .NET and Azure DevOps consultant in Copenhagen"
 description: "Freelance consultant in Greater Copenhagen, hybrid or remote: CI/CD in Azure DevOps, infrastructure as code with Bicep and Terraform, Kubernetes and .NET backend."
@@ -64,7 +65,7 @@ I take freelance and contract work in .NET, Azure DevOps and platform engineerin
 
 <div class="contact-cta">
 
-**Do you have a project?** Write briefly what it is about and when it starts to [evgeny@karpov.dk](mailto:evgeny@karpov.dk) or on LinkedIn. For workflow automation, see [AI consulting and prices](/en/ai-consulting/).
+**Do you have a project?** Write briefly what it is about and when it starts to {{< contact-email subject="Contract work" >}} or on LinkedIn. For workflow automation, see [AI consulting and prices](/en/ai-consulting/).
 
 {{< contact-button subject="Contract work" label="Write about a project" >}}
 

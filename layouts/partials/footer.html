@@ -10,7 +10,7 @@
     <span>&copy; {{ now.Year }} <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
     {{- end }}
     {{- print " · " }}
-    <span><a href="mailto:{{ site.Params.contactEmail }}">{{ site.Params.contactEmail }}</a></span>
+    <span><a href="mailto:{{ site.Params.contactEmail }}?subject={{ if eq .Lang "da" }}Henvendelse%20%28bunden%20af%20siden%29{{ else }}Enquiry%20%28page%20footer%29{{ end }}">{{ site.Params.contactEmail }}</a></span>
     {{- print " · " }}
     <span><a href="https://www.linkedin.com/in/evgenykarpov91/" rel="me">LinkedIn</a></span>
     {{- with site.Params.cvr }}

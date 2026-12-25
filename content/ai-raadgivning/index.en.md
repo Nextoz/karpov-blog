@@ -4,6 +4,7 @@ seoTitle: "AI consultant in Copenhagen: fixed-price AI consulting"
 description: "AI consulting for companies of all sizes. I automate workflows and integrate AI into existing software, in Copenhagen or remotely."
 summary: "I help teams identify workflows worth automating and build the solution into the software they already use."
 translationKey: "ai-consulting"
+contactSource: "AI consulting"
 schemaType: "service"
 audience: "Companies of all sizes"
 serviceType: "AI consulting"
@@ -81,7 +82,7 @@ These are introductory prices and apply to agreements made on or before 31 March
 
 {{< offers >}}
 
-All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-funded projects, I deduct the DKK 4,500 assessment fee from the agreed price if you hire me to build the solution. For engagements that require impartial advice, such as subsidised ones, the assessment fee is the same whichever provider you choose to build the solution.
+All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-funded projects, I deduct the DKK 4,500 assessment fee from the agreed price if you hire me to build the solution. For engagements that require impartial advice, such as subsidised ones, the assessment fee is the same whichever provider you choose to build the solution. See also [what you pay for and how to work out whether it is worth it](/en/posts/what-does-an-ai-consultant-cost/).
 
 {{< contact-button >}}
 
@@ -106,7 +107,7 @@ All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-
 
 <div class="contact-cta">
 
-**Shall we talk?** The first call is free and without obligation. Write to [evgeny@karpov.dk](mailto:evgeny@karpov.dk) or on LinkedIn.
+**Shall we talk?** The first call is free and without obligation. Write to {{< contact-email >}} or on LinkedIn.
 
 {{< contact-button >}}
 

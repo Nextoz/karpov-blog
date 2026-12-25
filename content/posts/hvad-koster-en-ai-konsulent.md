@@ -12,6 +12,7 @@ tags: ["AI", "Priser", "AI consulting", "Automatisering", "Konsulentvirksomhed"]
 categories: ["AI"]
 author: "Evgeny Karpov"
 ShowReadingTime: true
+contactSource: "AI-priser"
 cta: "**Vil I vide, hvad det vil koste hos jer?** Den første samtale på 20 minutter er gratis. Derefter giver en [AI-afklaring til 4.500 kr.](/ai-raadgivning/#priser) jer en skriftlig anbefaling med pris på at bygge og drive løsningen."
 ---
 

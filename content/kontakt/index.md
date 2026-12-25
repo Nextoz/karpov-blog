@@ -24,7 +24,7 @@ Den første samtale er gratis og tager 20 minutter. Skriv kort, hvad du gerne vi
 
 ## Sådan når du mig
 
-- E-mail: [evgeny@karpov.dk](mailto:evgeny@karpov.dk)
+- E-mail: {{< contact-email >}}
 - LinkedIn: [linkedin.com/in/evgenykarpov91](https://www.linkedin.com/in/evgenykarpov91/)
 - GitHub: [github.com/Nextoz](https://github.com/Nextoz)
 
@@ -33,4 +33,4 @@ Den første samtale er gratis og tager 20 minutter. Skriv kort, hvad du gerne vi
 - **Karpov Consulting** v/ Evgeny Karpov (enkeltmandsvirksomhed)
 - CVR: [44583445](https://datacvr.virk.dk/enhed/virksomhed/44583445)
 - København
-- E-mail: [evgeny@karpov.dk](mailto:evgeny@karpov.dk)
+- E-mail: {{< contact-email >}}
