@@ -21,7 +21,7 @@
       <a class="button button-secondary" href="{{ .RelPermalink }}">{{ if $isDA }}AI-rådgivning og priser{{ else }}AI consulting and prices{{ end }}</a>
       {{- end }}
       {{- with site.GetPage "/freelance-konsulent" }}
-      <a class="button button-secondary" href="{{ .RelPermalink }}">{{ if $isDA }}Se kontraktopgaver{{ else }}View contract work{{ end }}</a>
+      <a class="button button-secondary" href="{{ .RelPermalink }}">{{ if $isDA }}Freelance .NET og DevOps{{ else }}Freelance .NET and DevOps{{ end }}</a>
       {{- end }}
     </div>
     <p class="section-note"><a class="text-link" href="{{ partial "contact-mailto.html" (dict "page" $ "subject" (cond $isDA "Henvendelse" "Enquiry")) | safeURL }}">{{ site.Params.contactEmail }}</a></p>

@@ -2,6 +2,7 @@
 title: "Hvad koster en AI-konsulent? Mine priser og hvad I betaler for"
 date: 2026-12-18
 lastmod: 2026-12-18
+seoTitle: "Hvad koster en AI-konsulent? Faste priser fra 4.500 kr."
 slug: "hvad-koster-en-ai-konsulent"
 translationKey: "hvad-koster-en-ai-konsulent"
 draft: false
@@ -66,6 +67,8 @@ Tag én arbejdsgang og tæl:
 1. Hvor mange minutter bruger I på den om ugen?
 2. Hvad koster en time for den, der gør det i dag?
 3. Hvor mange af minutterne forsvinder, hvis løsningen virker?
+
+{{< payback-calculator buildPrice="15000" >}}
 
 Et eksempel med runde tal: Bruger en medarbejder en halv time om dagen på bookingmails, er det omkring 10 timer om måneden. Kan en automatisering tage de fleste af dem, er der tid at hente. Om den tid er 15.000 eller 25.000 kr. værd, afhænger af, hvad medarbejderen ellers kunne lave.
 

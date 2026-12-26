@@ -164,7 +164,7 @@ isPlainText = true
 notAlternative = true
 
 [outputs]
-home = ["HTML", "RSS", "JSON", "SITEMAP", "LLMS"]
+home = ["HTML", "RSS", "JSON", "LLMS"]
 
 [sitemap]
 changefreq = "daily"

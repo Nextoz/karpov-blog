@@ -1,0 +1,54 @@
+{{- /* Payback calculator. Runs in the browser; nothing entered is sent or stored.
+       Usage: {{< payback-calculator buildPrice="15000" >}} */ -}}
+{{- $isDA := eq .Page.Lang "da" -}}
+{{- $build := .Get "buildPrice" | default "15000" -}}
+<form class="payback" id="{{ if $isDA }}beregner{{ else }}calculator{{ end }}" data-lang="{{ .Page.Lang }}" onsubmit="return false">
+  <p class="payback-title"><strong>{{ if $isDA }}Kan automatiseringen betale sig? Regn det ud{{ else }}Does the automation pay off? Do the sums{{ end }}</strong></p>
+  <label>{{ if $isDA }}Minutter brugt på opgaven om ugen{{ else }}Minutes spent on the task each week{{ end }}
+    <input type="number" name="minutes" min="0" step="any" inputmode="decimal"></label>
+  <label>{{ if $isDA }}Hvad en arbejdstime koster jer (kr.){{ else }}What an hour of work costs you (DKK){{ end }}
+    <input type="number" name="rate" min="0" step="any" inputmode="decimal"></label>
+  <label>{{ if $isDA }}Hvor stor en del af tiden forsvinder (%){{ else }}Share of that time that disappears (%){{ end }}
+    <input type="number" name="share" min="0" max="100" step="any" inputmode="decimal"></label>
+  <label>{{ if $isDA }}Pris for at bygge løsningen (kr.){{ else }}Price to build the solution (DKK){{ end }}
+    <input type="number" name="build" min="0" step="any" inputmode="decimal" value="{{ $build }}"></label>
+  <label>{{ if $isDA }}Drift pr. måned (kr.){{ else }}Running cost per month (DKK){{ end }}
+    <input type="number" name="run" min="0" step="any" inputmode="decimal"></label>
+  <output class="payback-result" aria-live="polite">{{ if $isDA }}Udfyld felterne for at se resultatet.{{ else }}Fill in the fields to see the result.{{ end }}</output>
+  <p class="payback-note">{{ if $isDA }}Et groft regnestykke ud fra jeres egne tal, ekskl. moms. Det bliver regnet ud i din browser. Intet bliver sendt eller gemt.{{ else }}A rough estimate from your own numbers, excl. VAT. It is worked out in your browser. Nothing is sent or stored.{{ end }}</p>
+</form>
+<script>
+(function () {
+  var form = document.currentScript.previousElementSibling;
+  var out = form.querySelector("output");
+  var da = form.dataset.lang === "da";
+  var empty = out.textContent;
+  function fmt(n, d) {
+    return n.toLocaleString(da ? "da-DK" : "en-GB", { maximumFractionDigits: d });
+  }
+  form.addEventListener("input", function () {
+    var v = {};
+    var ok = ["minutes", "rate", "share", "build", "run"].every(function (k) {
+      var field = form.elements[k];
+      v[k] = field.valueAsNumber;
+      return field.validity.valid && isFinite(v[k]);
+    });
+    if (!ok) { out.textContent = empty; return; }
+    var hours = v.minutes / 60 * 52 / 12 * v.share / 100;
+    var net = hours * v.rate - v.run;
+    var text = da
+      ? "I sparer ca. " + fmt(hours, 1) + " timer om måneden. "
+      : "You save about " + fmt(hours, 1) + " hours a month. ";
+    if (net <= 0) {
+      text += da
+        ? "Med de tal tjener løsningen sig ikke hjem."
+        : "With these numbers the solution does not pay for itself.";
+    } else {
+      text += da
+        ? "Det er ca. " + fmt(net, 0) + " kr. om måneden efter drift, og prisen er tjent hjem efter ca. " + fmt(v.build / net, 1) + " måneder."
+        : "That is about DKK " + fmt(net, 0) + " a month after running costs, and the price is earned back after about " + fmt(v.build / net, 1) + " months.";
+    }
+    out.textContent = text;
+  });
+})();
+</script>

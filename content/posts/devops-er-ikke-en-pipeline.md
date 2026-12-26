@@ -1,5 +1,6 @@
 ---
 title: "DevOps er ikke en pipeline"
+seoTitle: "Hvad er DevOps? CI/CD, rollback og en praktisk tjekliste"
 date: 2026-05-22
 lastmod: 2026-05-22
 draft: false
@@ -140,6 +141,7 @@ DevOps er evnen til at ændre software uden at hele rummet instinktivt begynder 
 Læs også:
 
 - [Mit Obsidian-vault fik en lille forskningsafdeling](/posts/obsidian-vault-selvforbedrende-graf/)
+- [Freelance .NET- og Azure DevOps-konsulent](/freelance-konsulent/)
 - [Portfolio: DevOps, Platform Engineering og .NET](/projekter/)
 
 ## Kilder

@@ -65,6 +65,8 @@ Pick one workflow and count:
 2. What does an hour cost for the person who does it today?
 3. How many of those minutes disappear if the solution works?
 
+{{< payback-calculator buildPrice="15000" >}}
+
 An example with round numbers: if an employee spends half an hour a day on booking emails, that is about 10 hours a month. If an automation can take most of them, there is time to win. Whether that time is worth DKK 15,000 or 25,000 depends on what the employee could do instead.
 
 The important thing is to count before and after. We agree one number before we start and measure it again four weeks later.

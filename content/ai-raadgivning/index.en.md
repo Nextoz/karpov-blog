@@ -82,7 +82,7 @@ These are introductory prices and apply to agreements made on or before 31 March
 
 {{< offers >}}
 
-All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-funded projects, I deduct the DKK 4,500 assessment fee from the agreed price if you hire me to build the solution. For engagements that require impartial advice, such as subsidised ones, the assessment fee is the same whichever provider you choose to build the solution. See also [what you pay for and how to work out whether it is worth it](/en/posts/what-does-an-ai-consultant-cost/).
+All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-funded projects, I deduct the DKK 4,500 assessment fee from the agreed price if you hire me to build the solution. For engagements that require impartial advice, such as subsidised ones, the assessment fee is the same whichever provider you choose to build the solution. See [what you pay for, and work out whether it is worth it for you](/en/posts/what-does-an-ai-consultant-cost/#calculator).
 
 {{< contact-button >}}
 

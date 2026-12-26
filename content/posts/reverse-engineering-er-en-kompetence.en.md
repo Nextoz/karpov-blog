@@ -2,6 +2,7 @@
 title: "From a ring to a company: reverse engineering is a capability"
 date: 2026-12-18
 lastmod: 2026-12-18
+seoTitle: "What is reverse engineering? An example with a smart ring"
 slug: "reverse-engineering-is-a-capability"
 translationKey: "reverse-engineering-er-en-kompetence"
 draft: false
@@ -16,7 +17,7 @@ cta: "**Do you have a system or device you can't get your own data out of?** The
 contactSource: "reverse engineering"
 ---
 
-In November I wrote about [the 191-kroner ring](/posts/reverse-engineering-med-ai/) (in Danish). That post was about the method: how I used a coding agent to map the Bluetooth protocol of a cheap smart ring in one evening.
+In November I wrote about [the 191-kroner ring](/en/posts/reverse-engineering-with-ai/). That post was about the method: how I used a coding agent to map the Bluetooth protocol of a cheap smart ring in one evening.
 
 This post is about what that experience made me do next.
 
@@ -40,7 +41,7 @@ In software and electronics it looks like this:
 
 It is not about breaking in. It is about understanding something that is already on your own desk.
 
-**Having trouble getting your own data out of a system or device?** Let's have a free 20-minute call about the data you need. [Get in touch](/en/contact/).
+**Having trouble getting your own data out of a system or device?** Let's have a free 20-minute call about the data you need. [Get in touch](/en/contact/), or [see what an AI assessment includes and costs](/en/ai-consulting/#prices).
 
 ## Others did it before me
 
@@ -128,9 +129,9 @@ That is the capability I am building a company on. The ring cost 191 kroner. Wha
 
 ## Read also
 
-- [Reverse engineering with AI: the 191-kroner ring](/posts/reverse-engineering-med-ai/) (in Danish)
+- [Reverse engineering with AI: the 191-kroner ring](/en/posts/reverse-engineering-with-ai/)
 - [AI Agents Need Memory](/en/posts/ai-agents-need-memory/)
-- [From Prompt to Prototype: AI Helped Me Kill the Bad Ideas](/en/posts/from-prompt-to-prototype-vaert/)
+- [What does an AI consultant cost?](/en/posts/what-does-an-ai-consultant-cost/)
 
 ## Sources
 

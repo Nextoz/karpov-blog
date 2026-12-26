@@ -79,7 +79,7 @@ Priserne er introduktionspriser og gælder for aftaler, der indgås til og med 3
 
 {{< offers >}}
 
-Alle priser er ekskl. moms. Ved almindelige, selvbetalte opgaver trækker jeg de 4.500 kr. for afklaringen fra den aftalte pris, hvis I vælger mig til at bygge løsningen. Ved opgaver med krav om uvildig rådgivning, fx med tilskud, koster afklaringen det samme, uanset hvem I vælger til at bygge løsningen. Læs også, [hvad I betaler for, og hvordan I regner ud, om det kan betale sig](/posts/hvad-koster-en-ai-konsulent/).
+Alle priser er ekskl. moms. Ved almindelige, selvbetalte opgaver trækker jeg de 4.500 kr. for afklaringen fra den aftalte pris, hvis I vælger mig til at bygge løsningen. Ved opgaver med krav om uvildig rådgivning, fx med tilskud, koster afklaringen det samme, uanset hvem I vælger til at bygge løsningen. Læs også, [hvad I betaler for, og regn selv ud, om det kan betale sig](/posts/hvad-koster-en-ai-konsulent/#beregner).
 
 {{< contact-button >}}
 
