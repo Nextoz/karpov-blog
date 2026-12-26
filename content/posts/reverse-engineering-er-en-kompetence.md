@@ -7,7 +7,7 @@ slug: "reverse-engineering-er-en-kompetence"
 translationKey: "reverse-engineering-er-en-kompetence"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "Hvad reverse engineering er, hvorfor det er lovligt og almindeligt, når det gøres rigtigt, og hvorfor jeg tror, evnen til at forstå andres teknik er grundlaget for nye produkter."
+description: "Hvad er reverse engineering, hvornår er det lovligt, og hvorfor er det en vigtig kompetence? Forklaret med en smart ring."
 summary: "En billig smart ring lærte mig, at det at forstå en ukendt teknologi nu tager en aften frem for en måned. Det er ikke et hack. Det er en kompetence, man kan bygge produkter og en virksomhed på."
 tags: ["AI", "Reverse Engineering", "Bluetooth", "Data Ownership", "Open Source", "Startup"]
 categories: ["AI", "Security"]

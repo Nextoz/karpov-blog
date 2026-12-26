@@ -2,7 +2,8 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 {{- /* Tag and category lists are thin (mostly one post each): keep them out of the index, but let crawlers follow their links. */}}
-{{- if in (slice "taxonomy" "term") .Kind }}
+{{- /* The AI-assembled weekly digests are treated the same way: readable, but not offered to search engines. */}}
+{{- if or (in (slice "taxonomy" "term") .Kind) (eq .Params.authorship "ai-assembled-digest") }}
 <meta name="robots" content="noindex, follow">
 {{- else if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) }}
 <meta name="robots" content="index, follow">

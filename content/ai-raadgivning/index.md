@@ -1,7 +1,7 @@
 ---
 title: "AI-rådgivning og automatisering"
 seoTitle: "AI-konsulent i København: AI-rådgivning til faste priser"
-description: "AI-rådgivning til små og store virksomheder. Jeg hjælper jer med at automatisere arbejdsgange og integrere AI i jeres software. I København eller online."
+description: "AI-rådgivning til små og store virksomheder. Jeg automatiserer arbejdsgange og integrerer AI i jeres software, i København eller online."
 summary: "Jeg hjælper jer med at finde de arbejdsgange, der er værd at automatisere, og bygge løsningen ind i jeres eksisterende software."
 translationKey: "ai-consulting"
 contactSource: "AI-rådgivning"

@@ -7,7 +7,7 @@ slug: "reverse-engineering-is-a-capability"
 translationKey: "reverse-engineering-er-en-kompetence"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "What reverse engineering is, why it is legal and common when done properly, and why I think the ability to understand other people's technology is the basis for new products."
+description: "What is reverse engineering, when is it legal, and why does it matter for new products? Explained with a smart ring."
 summary: "A cheap smart ring taught me that understanding an unknown technology now takes an evening instead of a month. That is not a hack. It is a capability you can build products and a company on."
 tags: ["AI", "Reverse Engineering", "Bluetooth", "Data Ownership", "Open Source", "Startup"]
 categories: ["AI", "Security"]

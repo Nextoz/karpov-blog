@@ -36,7 +36,7 @@ Jeg tager freelance- og kontraktopgaver inden for .NET, Azure DevOps og platform
 
 ## Typiske opgaver
 
-- Bygge og forbedre CI/CD-pipelines og release-flows i Azure DevOps
+- Bygge og forbedre CI/CD-pipelines og release-flows i Azure DevOps. Se [Azure DevOps-konsulent](/azure-devops-konsulent/)
 - Infrastructure as code med Bicep eller Terraform, så miljøer kan genskabes
 - Deployments, autoskalering og fejlsøgning med Docker, Kubernetes og Helm
 - .NET-backend: nye features, opgraderinger og legacy, der skal holdes kørende

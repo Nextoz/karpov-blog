@@ -6,7 +6,7 @@ slug: "reverse-engineering-med-ai"
 translationKey: "reverse-engineering-med-ai"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "Jeg købte en billig smart ring, fik en anden model end forventet og brugte AI til at kortlægge dens Bluetooth-protokol. Her er metoden, fejlene og reglerne."
+description: "Jeg købte en billig smart ring og brugte AI til at kortlægge dens Bluetooth-protokol. Her er metoden, fejlene og reglerne."
 summary: "AI gør det meget billigere at læse en ukendt protokol. Den gør det ikke billigere at bevise, at man har læst rigtigt. Et forløb med en smart ring, en Windows-pc og en coding agent."
 tags: ["AI", "AI Agents", "Reverse Engineering", "Bluetooth", "Security", "Data Ownership"]
 categories: ["AI", "Security"]

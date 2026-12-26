@@ -139,6 +139,7 @@ DevOps is the ability to change software without everyone in the room instinctiv
 Read also:
 
 - [My Obsidian Vault Got a Small Research Department](/en/posts/my-obsidian-vault-got-a-small-research-department/)
+- [Azure DevOps consultant: CI/CD, Bicep and Kubernetes](/en/azure-devops-consultant/)
 - [Freelance .NET and Azure DevOps consultant](/en/freelance-consultant/)
 - [Portfolio: DevOps, Platform Engineering and .NET](/en/projects/)
 

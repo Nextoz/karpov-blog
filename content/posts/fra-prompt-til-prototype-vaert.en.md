@@ -6,7 +6,7 @@ slug: "from-prompt-to-prototype-vaert"
 draft: false
 authorship: "legacy-ai-drafted"
 translationKey: "fra-prompt-til-prototype-vaert"
-description: "A practical look at how an app idea was sharpened with AI: from too many prompts and broad ideas to a concrete prototype for Vært, a private Danish concierge."
+description: "How an app idea was sharpened with AI: from too many prompts and broad ideas to a concrete prototype for Vært, a private Danish concierge."
 summary: "I used AI as a product partner to test, reject and sharpen app ideas. The result was not another chatbot, but a prototype for Vært: a discreet Danish concierge for hosting, dining, culture and trusted services."
 tags: ["AI", "Product Development", "Prototyping", "Vibe Coding", "Obsidian", "DevOps"]
 categories: ["AI", "Technology"]

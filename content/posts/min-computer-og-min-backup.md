@@ -6,7 +6,7 @@ slug: "min-computer-og-min-backup"
 translationKey: "min-computer-og-min-backup"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "På min fødselsdag var jeg uden min rygsæk. Da jeg fik den tilbage, ville Windows starte forfra. En personlig beretning om det, jeg kunne finde fra min telefon."
+description: "Da jeg fik min rygsæk tilbage, ville Windows starte forfra. En personlig beretning om det, jeg kunne finde fra min telefon."
 summary: "Jeg havde en plan for at genskabe min arbejdscomputer. Før jeg kunne bruge den, skulle jeg finde ud af, hvad der faktisk var gemt. Og hvor jeg skulle sætte netværkskablet i."
 tags: ["DevOps", "Backup", "Git", "Obsidian"]
 categories: ["Teknologi"]
