@@ -18,6 +18,8 @@ The first call is free and takes 20 minutes. Write a few lines about what you ne
 
 {{< contact-button >}}
 
+When you write, I use your information to reply. Read [how I handle it](/en/privacy/).
+
 ## What you can contact me about
 
 - **AI consulting and automation.** Fixed-price AI assessments and first automations, with ongoing help billed hourly. See [AI consulting and prices](/en/ai-consulting/).

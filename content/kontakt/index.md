@@ -17,6 +17,8 @@ Den første samtale er gratis og tager 20 minutter. Skriv kort, hvad du gerne vi
 
 {{< contact-button >}}
 
+Når du skriver, bruger jeg dine oplysninger til at svare dig. Læs, [hvordan jeg behandler dem](/privatliv/).
+
 ## Det kan du kontakte mig om
 
 - **AI-rådgivning og automatisering.** AI-afklaring og en første automatisering til fast pris. Løbende hjælp afregnes pr. time. Se [AI-rådgivning og priser](/ai-raadgivning/).
