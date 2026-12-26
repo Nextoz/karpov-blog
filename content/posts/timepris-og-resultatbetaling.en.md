@@ -1,12 +1,12 @@
 ---
 title: "The hourly rate is not what I sell."
 date: 2026-12-10
-lastmod: 2026-12-10
+lastmod: 2026-12-26
 slug: hourly-rate-and-outcome-pricing
 translationKey: timepris-og-resultatbetaling
 draft: false
 authorship: legacy-ai-drafted
-description: "AWS wants its partners to stop billing hours. It is good advice that simply does not fit a one-person consultancy. On hourly rates, fixed prices, and why outcome pricing is not a cut of the savings."
+description: "Hourly rate or fixed price for an AI consultant? Why I sell fixed prices, and why outcome pricing is not a cut of the savings."
 summary: "AWS says suppliers should sell results instead of hours. I am one person with a price list, and the advice still lands. Just not where you would expect."
 tags: ["AI", "Business model", "Pricing", "Consulting", "AI consulting"]
 categories: ["AI", "Technology"]
@@ -37,7 +37,7 @@ Computerworld collected the advice in an article, "Slut med time-afregning", on 
 
 That is not my world.
 
-I am one person with a company registration number and a website. My target customers are cafés, shops and small offices in Copenhagen, and the most expensive job I sell costs 25,000 kroner. When Borno said "complete rebuild", she was not talking about my business.
+I am one person with a company registration number and a website. I help companies of all sizes, but the highest fixed price on my price list is 25,000 kroner. When Borno said "complete rebuild", she was not talking about my business.
 
 So why read the advice at all?
 

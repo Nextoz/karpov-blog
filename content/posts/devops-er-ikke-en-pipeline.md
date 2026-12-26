@@ -141,6 +141,7 @@ DevOps er evnen til at ændre software uden at hele rummet instinktivt begynder 
 Læs også:
 
 - [Mit Obsidian-vault fik en lille forskningsafdeling](/posts/obsidian-vault-selvforbedrende-graf/)
+- [Azure DevOps-konsulent: CI/CD, Bicep og Kubernetes](/azure-devops-konsulent/)
 - [Freelance .NET- og Azure DevOps-konsulent](/freelance-konsulent/)
 - [Portfolio: DevOps, Platform Engineering og .NET](/projekter/)
 

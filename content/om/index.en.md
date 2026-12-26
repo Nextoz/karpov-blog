@@ -2,7 +2,7 @@
 title: "About Evgeny Karpov"
 seoTitle: "About Evgeny Karpov: freelance .NET, DevOps and AI consultant in Copenhagen"
 description: "Senior software engineer and freelance consultant in Copenhagen. I run Karpov Consulting and work with .NET, DevOps, Azure and AI automation."
-lastmod: 2026-12-15
+lastmod: 2026-12-26
 showtoc: false
 summary: "Senior software engineer based in Copenhagen with experience across .NET, DevOps, Azure DevOps, infrastructure and platform engineering."
 translationKey: "about"
@@ -16,7 +16,7 @@ ShowWordCount: false
 
 <img class="about-portrait" src="/images/profile.png" alt="Evgeny Karpov" width="230" height="230">
 
-I am **Evgeny Karpov**. I work across .NET backend development, DevOps, CI/CD, infrastructure, platform engineering and AI automation.
+I am **Evgeny Karpov**, a freelance .NET, DevOps and AI consultant in Copenhagen. I run Karpov Consulting and help companies of all sizes with software development, operations and automation.
 
 My background is in software development, but over time I have moved closer to the full delivery chain: how systems are built, deployed, configured, monitored and kept stable in real environments.
 

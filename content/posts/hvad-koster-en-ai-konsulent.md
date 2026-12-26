@@ -1,13 +1,13 @@
 ---
 title: "Hvad koster en AI-konsulent? Mine priser og hvad I betaler for"
 date: 2026-12-18
-lastmod: 2026-12-18
+lastmod: 2026-12-26
 seoTitle: "Hvad koster en AI-konsulent? Faste priser fra 4.500 kr."
 slug: "hvad-koster-en-ai-konsulent"
 translationKey: "hvad-koster-en-ai-konsulent"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "Hvad koster det at få en AI-konsulent til at automatisere en arbejdsgang? Mine faste priser, hvad der er med i prisen, hvad løsningen koster i drift, og hvordan I regner ud, om det kan betale sig."
+description: "AI-afklaring 4.500 kr., første automatisering 15.000–25.000 kr. ekskl. moms. Se, hvad andre tager, og regn ud, om det kan betale sig."
 summary: "Det korte svar: 4.500 kr. for en afklaring, 15.000–25.000 kr. for den første automatisering og 800 kr. i timen bagefter. Her er, hvad I får for pengene, og hvordan I regner på det."
 tags: ["AI", "Priser", "AI consulting", "Automatisering", "Konsulentvirksomhed"]
 categories: ["AI"]
@@ -29,6 +29,21 @@ Det korte svar, hvis I spørger mig:
 Priserne er introduktionspriser for aftaler, der indgås til og med 31. marts 2027. Ved selvbetalte opgaver trækker jeg de 4.500 kr. for afklaringen fra prisen, hvis I vælger mig til at bygge løsningen.
 
 Resten af indlægget handler om, hvad der ligger bag tallene, og hvordan I selv kan regne ud, om det kan betale sig.
+
+## Hvad tager andre?
+
+Her er priser, som andre danske udbydere selv har offentliggjort. Jeg slog dem op 26. december 2026, og de er alle ekskl. moms, medmindre andet står.
+
+| Udbyder | Offentliggjort pris |
+|---|---|
+| [Jonas Goldberg](https://jonasgoldberg.dk/services/ai-ekspert) | 650 kr. i timen |
+| [LearnHub](https://learnhubai.dk/ai-raadgivning/) | 1.395 kr. i timen |
+| [Platformhuset](https://platformhuset.dk/ai-raadgivning) | 9.995 kr. for en afklaring og fra 14.995 kr. for en prototype |
+| [Indee](https://indee.dk/blog/hvad-koster-ai-implementering) | 25.000–50.000 kr. for en workshop og 75.000–200.000 kr. for en pilot (siden nævner ikke moms) |
+
+En [prisguide fra AI Enterprise Konsulenten](https://aienterprisekonsulenten.dk/ai-konsulent-pris) anslår 1.000–3.500 kr. i timen for AI-konsulenter i Danmark.
+
+Priserne kan ikke sammenlignes direkte. En prototype er ikke det samme som en løsning i drift, og en workshop for ledelsen er ikke det samme som en afklaring af én arbejdsgang. Spørg altid, hvad I står med, når pengene er brugt.
 
 ## Hvad betaler I egentlig for?
 

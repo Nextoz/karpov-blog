@@ -5,7 +5,7 @@ lastmod: 2026-05-30
 draft: false
 authorship: "legacy-ai-drafted"
 translationKey: "fra-prompt-til-prototype-vaert"
-description: "Et praktisk kig på hvordan en app-idé blev skåret frem med AI: fra for mange prompts og for brede ideer til en konkret prototype på Vært, en privat dansk concierge."
+description: "Sådan blev en app-idé skåret til med AI: fra for mange prompts og for brede ideer til en konkret prototype på Vært, en privat dansk concierge."
 summary: "Jeg brugte AI som produktpartner til at teste, forkaste og skærpe app-idéer. Resultatet blev ikke endnu en chatbot, men en prototype på Vært: en diskret dansk concierge for hosting, dining, kultur og trusted services."
 tags: ["AI", "Produktudvikling", "Prototyping", "Vibe Coding", "Obsidian", "DevOps"]
 categories: ["AI", "Teknologi"]

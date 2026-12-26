@@ -413,7 +413,27 @@ def main() -> int:
     require_text(home, "href=/freelance-konsulent/", "Danish home links the contract page")
     require_text(en_home, "href=/en/freelance-consultant/", "English home links the contract page")
     require_text(llms, f"{BASE}/freelance-konsulent/", "llms.txt contract page")
+    # Azure DevOps page: own page in both languages, linked from home and the contract page, no published prices.
+    require(da, f"{BASE}/azure-devops-konsulent/", "Danish sitemap")
+    require(en, f"{BASE}/en/azure-devops-consultant/", "English sitemap")
+    for label, path, home_html, contract_html in (
+        ("Danish Azure DevOps page", "azure-devops-konsulent", home, contract),
+        ("English Azure DevOps page", "en/azure-devops-consultant", en_home, en_contract),
+    ):
+        html = read_html(public, path)
+        require_text(html, '"@type":"Service"', f"{label} Service schema")
+        require_text(html, '"@type":"FAQPage"', f"{label} FAQ schema")
+        if '"@type":"Offer"' in html:
+            raise AssertionError(f"{label} should not publish prices")
+        require_one_h1(html, label)
+        check_json_ld(html, label)
+        require_text(home_html, f"href=/{path}/", f"Home links the {label}")
+        require_text(contract_html, f"href=/{path}/", f"Contract page links the {label}")
     digest = read_html(public, "posts/ugens-ai-research-2026-11-15")
+    # Digests stay readable but out of search results and the sitemap.
+    require_text(digest.replace(chr(34), ""), "name=robots content=noindex", "Digest robots")
+    if any("/ugens-ai-research-" in loc for loc in da):
+        raise AssertionError("AI-assembled digests should not be in the sitemap")
     article = next(node for node in schema_nodes(digest) if node["@type"] == "BlogPosting")
     if "author" in article or "AI har samlet" not in article["description"] or "publisher" not in article:
         raise AssertionError("Digest must disclose AI assembly and distinguish the publisher")

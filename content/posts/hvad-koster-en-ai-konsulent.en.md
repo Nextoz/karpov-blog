@@ -1,12 +1,12 @@
 ---
 title: "What does an AI consultant cost? My prices and what you pay for"
 date: 2026-12-18
-lastmod: 2026-12-18
+lastmod: 2026-12-26
 slug: "what-does-an-ai-consultant-cost"
 translationKey: "hvad-koster-en-ai-konsulent"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "What does it cost to have an AI consultant automate a workflow in Denmark? My fixed prices, what is included, what the solution costs to run, and how to work out whether it pays off."
+description: "AI assessment DKK 4,500, first automation DKK 15,000–25,000 excl. VAT. See what others charge and work out whether it pays off."
 summary: "The short answer: DKK 4,500 for an assessment, DKK 15,000–25,000 for the first automation and DKK 800 an hour after that. Here is what you get for the money and how to do the sums."
 tags: ["AI", "Pricing", "AI consulting", "Automation", "Consulting"]
 categories: ["AI"]
@@ -28,6 +28,21 @@ The short answer, if you ask me:
 These are introductory prices for agreements made on or before 31 March 2027. For self-funded work, I deduct the DKK 4,500 for the assessment from the price if you choose me to build the solution.
 
 The rest of this post is about what sits behind the numbers, and how to work out for yourself whether it pays off.
+
+## What do others charge?
+
+These are prices other Danish providers have published themselves. I looked them up on 26 December 2026, and they exclude VAT unless noted.
+
+| Provider | Published price |
+|---|---|
+| [Jonas Goldberg](https://jonasgoldberg.dk/services/ai-ekspert) | DKK 650 per hour |
+| [LearnHub](https://learnhubai.dk/ai-raadgivning/) | DKK 1,395 per hour |
+| [Platformhuset](https://platformhuset.dk/ai-raadgivning) | DKK 9,995 for an assessment and from DKK 14,995 for a prototype |
+| [Indee](https://indee.dk/en/blog/hvad-koster-ai-implementering) | DKK 25,000–50,000 for a workshop and DKK 75,000–200,000 for a pilot (the page does not mention VAT) |
+
+A [price guide from AI Enterprise Konsulenten](https://aienterprisekonsulenten.dk/ai-konsulent-pris) (in Danish) estimates DKK 1,000–3,500 per hour for AI consultants in Denmark.
+
+The prices are not directly comparable. A prototype is not the same as a solution in daily use, and a workshop for management is not the same as an assessment of one workflow. Always ask what you will have once the money is spent.
 
 ## What are you actually paying for?
 

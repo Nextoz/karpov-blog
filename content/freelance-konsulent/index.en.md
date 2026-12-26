@@ -2,7 +2,7 @@
 contactSource: "freelance"
 title: "Freelance .NET and Azure DevOps consultant"
 seoTitle: "Freelance .NET and Azure DevOps consultant in Copenhagen"
-description: "Freelance consultant in Greater Copenhagen, hybrid or remote: CI/CD in Azure DevOps, infrastructure as code with Bicep and Terraform, Kubernetes and .NET backend."
+description: "Freelance .NET and DevOps consultant in Copenhagen: Azure DevOps, Bicep, Terraform, Kubernetes and .NET backend. Hybrid or remote."
 summary: "Contract work in .NET, Azure DevOps and platform engineering in Greater Copenhagen, hybrid or remote."
 translationKey: "contract-work"
 url: "/en/freelance-consultant/"
@@ -36,7 +36,7 @@ I take freelance and contract work in .NET, Azure DevOps and platform engineerin
 
 ## Typical tasks
 
-- Building and improving CI/CD pipelines and release flows in Azure DevOps
+- Building and improving CI/CD pipelines and release flows in Azure DevOps. See [Azure DevOps consultant](/en/azure-devops-consultant/)
 - Infrastructure as code with Bicep or Terraform, so environments can be recreated
 - Deployments, autoscaling and troubleshooting with Docker, Kubernetes and Helm
 - .NET backend: new features, upgrades and legacy code that has to keep running

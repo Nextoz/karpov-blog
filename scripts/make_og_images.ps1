@@ -117,7 +117,11 @@ New-OgImage -Path (Join-Path $outDir 'ai-raadgivning.png') -Command 'cat ai-raad
     -Title 'AI-rådgivning og automatisering' -Footer 'Evgeny Karpov · faste priser'
 New-OgImage -Path (Join-Path $outDir 'ai-raadgivning.en.png') -Command 'cat ai-consulting.md' `
     -Title 'AI consulting and automation' -Footer 'Evgeny Karpov · fixed prices'
-$made += 'default.png', 'default.en.png', 'digest.png', 'ai-raadgivning.png', 'ai-raadgivning.en.png'
+New-OgImage -Path (Join-Path $outDir 'azure-devops-konsulent.png') -Command 'cat azure-devops.md' `
+    -Title 'Azure DevOps-konsulent i København' -Footer 'Evgeny Karpov · Karpov Consulting'
+New-OgImage -Path (Join-Path $outDir 'azure-devops-konsulent.en.png') -Command 'cat azure-devops.md' `
+    -Title 'Azure DevOps consultant in Copenhagen' -Footer 'Evgeny Karpov · Karpov Consulting'
+$made += 'default.png', 'default.en.png', 'digest.png', 'ai-raadgivning.png', 'ai-raadgivning.en.png', 'azure-devops-konsulent.png', 'azure-devops-konsulent.en.png'
 
 Get-ChildItem (Join-Path $Root 'content/posts') -Filter '*.md' -File | Where-Object Name -notlike '_index*' | ForEach-Object {
     $text = Get-Content $_.FullName -Raw -Encoding utf8

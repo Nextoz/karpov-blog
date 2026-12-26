@@ -1,13 +1,13 @@
 ---
 title: "Timeprisen er ikke det, jeg sælger."
 date: 2026-12-10
-lastmod: 2026-12-10
+lastmod: 2026-12-26
 seoTitle: "Timepris eller fast pris for en AI-konsulent?"
 slug: "timepris-og-resultatbetaling"
 translationKey: "timepris-og-resultatbetaling"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "AWS vil have deres partnere væk fra timeafregning. Det er et godt råd, der bare ikke passer på en enkeltmandsvirksomhed. Om timepris, fast pris og hvorfor resultatbetaling ikke er en procent af besparelsen."
+description: "Timepris eller fast pris for en AI-konsulent? Hvorfor jeg sælger faste priser, og hvorfor resultatbetaling ikke er en procent af besparelsen."
 summary: "AWS siger, at leverandører skal sælge resultater i stedet for timer. Jeg er én person med en prisliste, og rådet rammer alligevel. Bare ikke der, hvor man skulle tro."
 tags: ["AI", "Forretningsmodel", "Priser", "Konsulentvirksomhed", "AI consulting"]
 categories: ["AI", "Teknologi"]
@@ -38,7 +38,7 @@ Computerworld samlede rådene i artiklen »Slut med time-afregning« den 9. dece
 
 Det er ikke min verden.
 
-Jeg er én person med et CVR-nummer og en hjemmeside. Min målgruppe er caféer, butikker og små kontorer i København, og den dyreste opgave jeg sælger, koster 25.000 kroner. Da Borno sagde "fuldstændig ombygning", talte hun ikke om min forretning.
+Jeg er én person med et CVR-nummer og en hjemmeside. Jeg hjælper både små og store virksomheder, men den dyreste faste pris på min prisliste er 25.000 kroner. Da Borno sagde "fuldstændig ombygning", talte hun ikke om min forretning.
 
 Så hvorfor læse rådene?
 
