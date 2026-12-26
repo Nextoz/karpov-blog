@@ -21,6 +21,10 @@
     {{- print " · " }}
     <span><a href="{{ .RelPermalink }}">{{ if $isDA }}Kontakt{{ else }}Contact{{ end }}</a></span>
     {{- end }}
+    {{- with site.GetPage "/privatliv" }}
+    {{- print " · " }}
+    <span><a href="{{ .RelPermalink }}">{{ if $isDA }}Privatliv{{ else }}Privacy{{ end }}</a></span>
+    {{- end }}
 </footer>
 {{- end }}
 
