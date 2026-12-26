@@ -1,0 +1,23 @@
+{{- /* One 404 page serves the whole site on GitHub Pages, so it is written in both languages. */ -}}
+{{- define "main" }}
+<div class="error-page">
+  <section>
+    <h1>Siden findes ikke</h1>
+    <p>Linket er måske gammelt, eller adressen er skrevet forkert.</p>
+    <p class="cta-buttons">
+      <a class="button button-primary" href="/">Gå til forsiden</a>
+      <a class="button button-secondary" href="/ai-raadgivning/">AI-rådgivning</a>
+      <a class="button button-secondary" href="/freelance-konsulent/">Freelance</a>
+      <a class="button button-secondary" href="/kontakt/">Kontakt</a>
+    </p>
+  </section>
+  <section lang="en">
+    <h2>Page not found</h2>
+    <p>The link may be old, or the address may be misspelled.</p>
+    <p class="cta-buttons">
+      <a class="button button-primary" href="/en/">Go to the home page</a>
+      <a class="button button-secondary" href="/en/contact/">Contact</a>
+    </p>
+  </section>
+</div>
+{{- end }}

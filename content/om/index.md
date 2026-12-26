@@ -10,17 +10,17 @@ ShowReadingTime: false
 showtoc: false
 ---
 
-<img class="about-portrait" src="/images/profile.png" alt="Evgeny Karpov" width="230" height="230">
+<img class="about-portrait" src="/images/profile.webp" alt="Evgeny Karpov" width="230" height="230">
 
 Jeg hedder **Evgeny Karpov** og er freelance .NET-, DevOps- og AI-konsulent i København. Jeg driver Karpov Consulting og hjælper små og store virksomheder med softwareudvikling, drift og automatisering.
 
-Jeg er stærkest, hvor backend-kode og drift mødes: applikationskode, pipelines, cloud-infrastruktur og de problemer, der først viser sig, når systemet kører.
+Jeg arbejder både med koden og med det, der får den i drift: pipelines, cloud-infrastruktur og de fejl, der først viser sig, når et system er taget i brug.
 
 ## Erfaring
 
-Jeg har arbejdet med .NET, DevOps og drift hos twoday (for Arbejdstilsynet), Visma Enterprise (lønsystemer), MyPaperFlow (cloud og Kubernetes) og på det offentlige registersystem DCAB. Jeg har taget freelanceopgaver siden marts 2024, og siden november 2026 tager jeg opgaver gennem mit eget firma, Karpov Consulting (CVR 44583445). Se [projekter og erfaring](/projekter/).
+Jeg har arbejdet med .NET, DevOps og drift hos twoday (for Arbejdstilsynet), Visma Enterprise (lønsystemer), MyPaperFlow (cloud og Kubernetes) og på DCAB, et registersystem i den almene boligsektor. Jeg har taget freelanceopgaver siden marts 2024, og siden november 2026 tager jeg opgaver gennem mit eget firma, Karpov Consulting (CVR 44583445). Se [projekter og erfaring](/projekter/).
 
-Som rådgiver er jeg uafhængig: Jeg får ingen provision, henvisningsgebyr eller avance fra AI-leverandører og sælger ikke licenser.
+Jeg får ingen provision, henvisningsgebyr eller avance fra AI-leverandører og sælger ikke licenser. Jeg tjener penge på at bygge løsningen, hvis I vælger mig til det.
 
 ---
 
@@ -48,7 +48,7 @@ Jeg tager freelance- og kontraktopgaver i Storkøbenhavn, hybrid eller remote. T
 - Bygge og forbedre CI/CD-pipelines og release-flows i Azure DevOps
 - Infrastructure as code med Bicep eller Terraform, så miljøer kan genskabes
 - Deployments, autoskalering og fejlsøgning med Docker, Kubernetes og Helm
-- .NET-backend: nye features, opgraderinger og legacy, der skal holdes kørende
+- .NET-backend: nye funktioner, opgraderinger og ældre systemer, der skal holdes kørende
 - Logs, metrics og tracing, så fejl bliver opdaget, før brugerne opdager dem
 - Sikkerhed i leverancen: sårbare afhængigheder, secrets og adgang uden langlivede nøgler
 - AI i udviklingsarbejdet, med klare grænser for, hvad agenterne må
@@ -61,7 +61,7 @@ Jeg hjælper små og store virksomheder med at forbedre deres arbejdsgange og ud
 
 Jeg tror på klare systemer, god dokumentation og praktisk automatisering. For mig handler DevOps mindre om værktøjer og mere om at gøre det lettere for udviklere at bygge, teste, deploye og forstå deres software.
 
-Jeg arbejder bedst, når jeg kan kombinere teknisk fordybelse med konkret forbedring: færre manuelle processer, mere synlig drift, bedre pipelines og mere robuste leverancer.
+Jeg kan godt lide at finde ud af, hvorfor en opgave tager så lang tid, og se, hvilke trin vi kan automatisere.
 
 Jeg foretrækker løsninger med få dele, som er lette at skille ad og stadig virker, når der kommer mudder i maskineriet.
 

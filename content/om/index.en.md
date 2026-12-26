@@ -14,7 +14,7 @@ ShowShareButtons: false
 ShowWordCount: false
 ---
 
-<img class="about-portrait" src="/images/profile.png" alt="Evgeny Karpov" width="230" height="230">
+<img class="about-portrait" src="/images/profile.webp" alt="Evgeny Karpov" width="230" height="230">
 
 I am **Evgeny Karpov**, a freelance .NET, DevOps and AI consultant in Copenhagen. I run Karpov Consulting and help companies of all sizes with software development, operations and automation.
 
@@ -22,9 +22,9 @@ My background is in software development, but over time I have moved closer to t
 
 ## Experience
 
-I have worked with .NET, DevOps and operations at twoday (for the Danish Working Environment Authority), Visma Enterprise (payroll systems), MyPaperFlow (cloud and Kubernetes) and on the public-sector register system DCAB. I have taken on freelance work since March 2024, and since November 2026 I have taken on work through my own business, Karpov Consulting (Danish CVR 44583445). See [projects and experience](/en/projects/).
+I have worked with .NET, DevOps and operations at twoday (for the Danish Working Environment Authority), Visma Enterprise (payroll systems), MyPaperFlow (cloud and Kubernetes) and on DCAB, a register system in the Danish public housing sector. I have taken on freelance work since March 2024, and since November 2026 I have taken on work through my own business, Karpov Consulting (Danish CVR 44583445). See [projects and experience](/en/projects/).
 
-As an adviser I am independent: I receive no commission, referral fee or reseller margin from AI providers, and I do not sell licences.
+I receive no commission, referral fee or reseller margin from AI providers, and I do not sell licences. I do earn money from building the solution if you hire me for it.
 
 I like work where I can combine structured engineering with practical troubleshooting. I am especially interested in Azure DevOps, Kubernetes, infrastructure as code, observability and systems that are complex enough to require real technical ownership.
 

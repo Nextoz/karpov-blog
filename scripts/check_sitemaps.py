@@ -371,11 +371,12 @@ def main() -> int:
         if "Powered by" in footer.group(1):
             raise AssertionError(f"{label} footer still shows the theme credit instead of contact details")
         require_text(footer.group(1).replace(chr(34), ""), "href=mailto:evgeny@karpov.dk", f"{label} footer email")
-        # The footer override keeps the theme's scripts (menu scroll memory, theme toggle); scroll-to-top is switched off.
+        # The footer override keeps the theme toggle; the menu scroll memory and scroll-to-top are removed.
         flat = html.replace(chr(34), "")
         if "id=top-link" in flat:
             raise AssertionError(f"{label} should not show the scroll-to-top button")
-        require_text(html, "menu-scroll-position", f"{label} footer menu script")
+        if "menu-scroll-position" in html:
+            raise AssertionError(f"{label} stores the menu scroll position in the visitor's browser")
         if not re.search(r"setItem\([\"'`]pref-theme", html):
             raise AssertionError(f"{label} is missing the theme toggle script")
     require_text(about, "<title>Om Evgeny Karpov: freelance .NET-, DevOps- og AI-konsulent i København</title>", "About title without the doubled name")

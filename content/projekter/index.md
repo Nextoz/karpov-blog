@@ -19,14 +19,7 @@ Jeg hjælper små og store virksomheder med at forbedre deres arbejdsgange og ud
 
 Jeg tager freelance- og kontraktopgaver i Storkøbenhavn, hybrid eller remote. For [Arbejdstilsynet](#arbejdstilsynet) (via twoday) var jeg med til at etablere et nyt testmiljø og forbedrede CI/CD-pipelines. På [MyPaperFlow](#mypaperflow) forbedrede jeg autoskaleringen med KEDA og Azure Service Bus.
 
-Typiske opgaver:
-
-- Bygge og forbedre CI/CD-pipelines og release-flows i Azure DevOps
-- Infrastructure as code med Bicep eller Terraform, så miljøer kan genskabes
-- Deployments, autoskalering og fejlsøgning med Docker, Kubernetes og Helm
-- .NET-backend: nye features, opgraderinger og legacy, der skal holdes kørende
-- Logs, metrics og tracing, så fejl bliver opdaget, før brugerne opdager dem
-- Sikkerhed i leverancen: sårbare afhængigheder, secrets og adgang uden langlivede nøgler
+Se [typiske opgaver og rammer](/freelance-konsulent/). Vil du se kode, så kig på [Repo Radar](https://github.com/Nextoz/repo-radar).
 
 <div class="contact-cta">
 
@@ -146,7 +139,7 @@ Projektet viser praktisk DevOps-erfaring med rigtige cloud-systemer: mere end YA
 
 ---
 
-## DCAB — Offentligt .NET-system
+## DCAB — .NET-registersystem i den almene boligsektor {#dcab--offentligt-net-system}
 
 **Område:** Backendudvikling, offentlig IT, data, registre  
 **Teknologier:** .NET, C#, ASP.NET, Blazor, MSSQL, Azure DevOps, OpenShift, Elasticsearch

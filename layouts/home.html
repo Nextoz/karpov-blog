@@ -12,7 +12,7 @@
     <p class="eyebrow">{{ site.Params.businessName }}{{ with site.Params.cvr }} · CVR {{ . }}{{ end }} · {{ if $isDA }}København{{ else }}Copenhagen{{ end }}</p>
     <h1 id="home-title">{{ if $isDA }}Softwareudvikling og automatisering af arbejdsgange med AI i København{{ else }}Software development and workflow automation with AI in Copenhagen{{ end }}</h1>
     <p class="home-lead">
-      {{ if $isDA }}Jeg hedder Evgeny Karpov. Jeg hjælper små og store virksomheder med at forbedre deres arbejdsgange og udvikle software. Jeg forbinder systemer, automatiserer manuelt arbejde og hjælper teams med at få kode sikkert i drift. {{ else }}I'm Evgeny Karpov. I help companies of all sizes improve their workflows and build software. I connect systems, automate manual tasks and help teams release software safely. {{ end }}
+      {{ if $isDA }}Jeg hedder Evgeny Karpov. Jeg automatiserer arbejdsgange for små og store virksomheder, og den første automatisering har en fast pris. Jeg arbejder også som freelanceudvikler i teams, der bruger .NET og Azure DevOps. {{ else }}I'm Evgeny Karpov. I automate workflows for companies of all sizes, and the first automation has a fixed price. I also work as a freelance developer in teams that use .NET and Azure DevOps. {{ end }}
     </p>
     <div class="hero-actions">
       <a class="button button-primary" href="{{ partial "contact-mailto.html" (dict "page" .) | safeURL }}">{{ if $isDA }}Aftal en gratis samtale på 20 minutter{{ else }}Arrange a free 20-minute call{{ end }}</a>
@@ -24,10 +24,10 @@
       <a class="button button-secondary" href="{{ .RelPermalink }}">{{ if $isDA }}Freelance .NET og DevOps{{ else }}Freelance .NET and DevOps{{ end }}</a>
       {{- end }}
     </div>
-    <p class="section-note"><a class="text-link" href="{{ partial "contact-mailto.html" (dict "page" $ "subject" (cond $isDA "Henvendelse" "Enquiry")) | safeURL }}">{{ site.Params.contactEmail }}</a></p>
+    <p class="section-note"><a class="text-link" href="{{ partial "contact-mailto.html" (dict "page" $ "subject" (cond $isDA "Henvendelse" "Enquiry")) | safeURL }}">{{ site.Params.contactEmail }}</a>. {{ if $isDA }}Jeg svarer inden for én arbejdsdag.{{ else }}I reply within one working day.{{ end }}</p>
   </div>
   <div class="home-portrait-wrap">
-    <img class="home-portrait" src="{{ "images/profile.png" | absURL }}" alt="Evgeny Karpov" width="230" height="230">
+    <img class="home-portrait" src="{{ "images/profile.webp" | absURL }}" alt="Evgeny Karpov" width="230" height="230">
     <p><strong>Evgeny Karpov</strong><br>{{ if $isDA }}Freelance-konsulent i København{{ else }}Freelance consultant in Copenhagen{{ end }}</p>
   </div>
 </section>
@@ -61,7 +61,7 @@
   <div class="section-heading section-heading-row">
     <div>
       <h2 id="contract-title">{{ if $isDA }}.NET og Azure DevOps til udviklingsteams{{ else }}.NET and Azure DevOps for engineering teams{{ end }}</h2>
-      <p class="section-note">{{ if $isDA }}Skal I modernisere en .NET-applikation eller automatisere jeres releases? Jeg kan indgå i jeres team i København eller arbejde på afstand. Hos Arbejdstilsynet arbejdede jeg via twoday med CI/CD og et nyt testmiljø. På MyPaperFlow brugte jeg KEDA til at tilpasse kapaciteten efter antallet af opgaver i køen.{{ else }}Need to modernise a .NET application or automate releases? I can join your team in Copenhagen or work remotely. Through twoday, I worked on CI/CD and a new test environment for the Danish Working Environment Authority. At MyPaperFlow, I used KEDA to scale processing capacity with the number of jobs in the queue.{{ end }}{{ with site.GetPage "/azure-devops-konsulent" }} <a class="text-link" href="{{ .RelPermalink }}">{{ if $isDA }}Se, hvad jeg kan hjælpe med i Azure DevOps{{ else }}See how I can help with Azure DevOps{{ end }}</a>.{{ end }}</p>
+      <p class="section-note">{{ if $isDA }}Skal I modernisere et .NET-system eller gøre det lettere at sende nye versioner i drift? Jeg kan indgå i jeres team i København eller arbejde på afstand. Hos Arbejdstilsynet arbejdede jeg via twoday med CI/CD og et nyt testmiljø. På MyPaperFlow brugte jeg KEDA til at tilpasse kapaciteten efter antallet af opgaver i køen.{{ else }}Need to modernise a .NET system or make it easier to release new versions? I can join your team in Copenhagen or work remotely. Through twoday, I worked on CI/CD and a new test environment for the Danish Working Environment Authority. At MyPaperFlow, I used KEDA to scale processing capacity with the number of jobs in the queue.{{ end }}{{ with site.GetPage "/azure-devops-konsulent" }} <a class="text-link" href="{{ .RelPermalink }}">{{ if $isDA }}Se, hvad jeg kan hjælpe med i Azure DevOps{{ else }}See how I can help with Azure DevOps{{ end }}</a>.{{ end }}</p>
     </div>
     <a class="text-link" href="{{ .RelPermalink }}">{{ if $isDA }}Se erfaring og vilkår{{ else }}See experience and terms{{ end }}</a>
   </div>
@@ -135,7 +135,7 @@
   <div>
     <p class="eyebrow">{{ if $isDA }}Kontakt{{ else }}Contact{{ end }}</p>
     <h2 id="contact-title">{{ if $isDA }}Har du en opgave til mig?{{ else }}Do you have a project for me?{{ end }}</h2>
-    <p>{{ if $isDA }}Den første samtale på 20 minutter er gratis. Skriv til <a href="{{ partial "contact-mailto.html" (dict "page" $ "subject" (cond $isDA "Henvendelse" "Enquiry")) | safeURL }}">{{ site.Params.contactEmail }}</a>. Vil du bare følge med, så brug {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }} eller LinkedIn.{{ else }}The first 20-minute call is free. Write to <a href="{{ partial "contact-mailto.html" (dict "page" $ "subject" (cond $isDA "Henvendelse" "Enquiry")) | safeURL }}">{{ site.Params.contactEmail }}</a>. To just follow along, use {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }} or LinkedIn.{{ end }}</p>
+    <p>{{ if $isDA }}Den første samtale på 20 minutter er gratis. Skriv til <a href="{{ partial "contact-mailto.html" (dict "page" $ "subject" (cond $isDA "Henvendelse" "Enquiry")) | safeURL }}">{{ site.Params.contactEmail }}</a>. Skriv et par linjer om opgaven, så foreslår jeg et tidspunkt.{{ else }}The first 20-minute call is free. Write to <a href="{{ partial "contact-mailto.html" (dict "page" $ "subject" (cond $isDA "Henvendelse" "Enquiry")) | safeURL }}">{{ site.Params.contactEmail }}</a>. Write a few lines about the work, and I will suggest a time.{{ end }}</p>
   </div>
   <div class="hero-actions">
     <a class="button button-primary" href="{{ partial "contact-mailto.html" (dict "page" .) | safeURL }}">{{ if $isDA }}Skriv til mig{{ else }}Email me{{ end }}</a>

@@ -2,6 +2,7 @@
        Usage: {{< payback-calculator buildPrice="15000" >}} */ -}}
 {{- $isDA := eq .Page.Lang "da" -}}
 {{- $build := .Get "buildPrice" | default "15000" -}}
+<noscript><p>{{ if $isDA }}Beregneren kræver JavaScript.{{ else }}The calculator needs JavaScript.{{ end }}</p></noscript>
 <form class="payback" id="{{ if $isDA }}beregner{{ else }}calculator{{ end }}" data-lang="{{ .Page.Lang }}" onsubmit="return false">
   <p class="payback-title"><strong>{{ if $isDA }}Kan automatiseringen betale sig? Regn det ud{{ else }}Does the automation pay off? Do the sums{{ end }}</strong></p>
   <label>{{ if $isDA }}Minutter brugt på opgaven om ugen{{ else }}Minutes spent on the task each week{{ end }}
@@ -13,7 +14,7 @@
   <label>{{ if $isDA }}Pris for at bygge løsningen (kr.){{ else }}Price to build the solution (DKK){{ end }}
     <input type="number" name="build" min="0" step="any" inputmode="decimal" value="{{ $build }}"></label>
   <label>{{ if $isDA }}Drift pr. måned (kr.){{ else }}Running cost per month (DKK){{ end }}
-    <input type="number" name="run" min="0" step="any" inputmode="decimal"></label>
+    <input type="number" name="run" min="0" step="any" inputmode="decimal" value="0"></label>
   <output class="payback-result" aria-live="polite">{{ if $isDA }}Udfyld felterne for at se resultatet.{{ else }}Fill in the fields to see the result.{{ end }}</output>
   <p class="payback-note">{{ if $isDA }}Et groft regnestykke ud fra jeres egne tal, ekskl. moms. Det bliver regnet ud i din browser. Intet bliver sendt eller gemt.{{ else }}A rough estimate from your own numbers, excl. VAT. It is worked out in your browser. Nothing is sent or stored.{{ end }}</p>
 </form>
@@ -28,12 +29,21 @@
   }
   form.addEventListener("input", function () {
     var v = {};
-    var ok = ["minutes", "rate", "share", "build", "run"].every(function (k) {
+    var error = "", missing = false;
+    ["minutes", "rate", "share", "build", "run"].forEach(function (k) {
       var field = form.elements[k];
       v[k] = field.valueAsNumber;
-      return field.validity.valid && isFinite(v[k]);
+      if (!field.validity.valid) {
+        field.setAttribute("aria-invalid", "true");
+        error = error || (k === "share"
+          ? (da ? "Andelen skal være mellem 0 og 100 %." : "The share must be between 0 and 100%.")
+          : (da ? "Skriv et tal på 0 eller derover i alle felter." : "Enter a number of 0 or more in every field."));
+      } else {
+        field.removeAttribute("aria-invalid");
+        if (!isFinite(v[k])) missing = true;
+      }
     });
-    if (!ok) { out.textContent = empty; return; }
+    if (error || missing) { out.textContent = error || empty; return; }
     var hours = v.minutes / 60 * 52 / 12 * v.share / 100;
     var net = hours * v.rate - v.run;
     var text = da

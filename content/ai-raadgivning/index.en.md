@@ -52,7 +52,7 @@ showtoc: false
 
 Is your team entering the same data in several systems? Does someone have to read every support ticket just to route it? I help companies of all sizes automate workflows and build the software that connects their systems.
 
-It starts with a free 20-minute call. If it makes sense to go further, an AI assessment costs DKK 4,500 excluding VAT: a 2–3 hour meeting and a written recommendation with what it costs to build and run the solution. You can use the recommendation yourself or take it to another provider, and on self-funded projects, I deduct the DKK 4,500 assessment fee from the agreed build price if you hire me to build the automation. [See prices and terms](#prices).
+It starts with a free 20-minute call. If you then want a written recommendation with prices to build and run the solution, it costs DKK 4,500 excluding VAT. It is yours to keep, even if someone else builds it. [See prices and terms](#prices).
 
 I work in English and Danish, in Copenhagen or remote.
 
@@ -88,7 +88,7 @@ All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-
 
 ## How it works
 
-1. **A free 20-minute call.** You tell me what takes time in your business, and I tell you honestly whether AI is the answer.
+1. **A free 20-minute call.** You tell me what takes time in your business, and I assess whether AI or something simpler can help.
 2. **Assessment.** I look at your workflows and data and write a recommendation you can use whether or not you continue with me.
 3. **First automation.** I build one workflow and give you a chance to try it as I go.
 4. **Handover.** You get documentation and a walkthrough, so the solution does not depend on me.
@@ -97,7 +97,7 @@ All prices are in Danish kroner (DKK) and exclude Danish VAT. For standard self-
 
 - **I’ve worked on production software.** At [MyPaperFlow](/en/projects/#mypaperflow), I worked on automating deployments and scaling capacity with the number of documents in the queue.
 - **I have built automations that use AI.** In previous roles, I added AI steps to DevOps pipelines. Every morning, my own [agents](/en/projects/#scouts) sort new events, offers and research and show me a shortlist. The same approach can sort support requests before a member of staff replies.
-- **I know the difference between a demo and operations.** I have more than six years of experience with software development, DevOps and systems that have to run every day. An automation that fails silently is worse than no automation.
+- **I know the difference between a demo and operations.** I have more than six years of experience with software development, DevOps and systems that have to run every day. My own scheduled jobs only count as done when there is a new result. If one stops, I can see it.
 - **I am not tied to one vendor.** I have run the same tasks on American, Chinese and European models, including with a European cloud provider, and I choose by the task, the price and where the data ends up. I receive no commission from the providers I recommend.
 - **Security is there from the start.** Read [how I work with security](/en/projects/#security) in my own agent systems.
 

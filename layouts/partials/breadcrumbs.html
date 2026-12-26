@@ -4,7 +4,7 @@
 {{- if (.Param "ShowBreadCrumbs") -}}
 {{- $ancestors := .Ancestors.Reverse -}}
 {{- if gt (len $ancestors) 1 }}
-<nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+<nav class="breadcrumbs" role="navigation" aria-label="{{ if eq site.Language.Lang "da" }}Brødkrumme{{ else }}Breadcrumb{{ end }}">
     {{- range $i, $bc := $ancestors }}
         {{- if eq $i 0 }}
             <a href="{{ $bc.RelPermalink }}">{{ i18n "home" | default "Home" }}</a>

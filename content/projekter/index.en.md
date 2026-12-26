@@ -20,14 +20,7 @@ I help companies of all sizes improve their workflows and build software. My wor
 
 I take freelance and contract work in Greater Copenhagen, hybrid or remote. For [the Danish Working Environment Authority](#arbejdstilsynet) (through twoday), I helped set up a new test environment and improved CI/CD pipelines. At [MyPaperFlow](#mypaperflow), I improved autoscaling with KEDA and Azure Service Bus.
 
-Typical tasks:
-
-- Building and improving CI/CD pipelines and release flows in Azure DevOps
-- Infrastructure as code with Bicep or Terraform, so environments can be recreated
-- Deployments, autoscaling and troubleshooting with Docker, Kubernetes and Helm
-- .NET backend: new features, upgrades and legacy code that has to keep running
-- Logs, metrics and tracing, so problems are caught before users notice them
-- Security in delivery: vulnerable dependencies, secrets and access without long-lived keys
+See [typical tasks and terms](/en/freelance-consultant/). If you want to see code, take a look at [Repo Radar](https://github.com/Nextoz/repo-radar).
 
 <div class="contact-cta">
 
@@ -143,7 +136,7 @@ MyPaperFlow was a cloud-based document and invoice platform with integration to 
 
 This project demonstrates practical DevOps work beyond writing YAML: building, deploying, scaling and operating real cloud services.
 
-### DCAB — Public-sector .NET system
+### DCAB — .NET register system in the public housing sector {#dcab--public-sector-net-system}
 
 **Area:** Backend development, public-sector systems, data, registers
 

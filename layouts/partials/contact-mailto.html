@@ -5,4 +5,5 @@
 {{- $subject := .subject | default (cond $isDA "Gratis samtale" "Free call") -}}
 {{- $source := .page.Params.contactSource | default .page.Title -}}
 {{- if .page.IsHome }}{{ $source = cond $isDA "forsiden" "home page" }}{{ end -}}
-{{- return printf "mailto:%s?subject=%s" site.Params.contactEmail (replace (urlquery (printf "%s (%s)" $subject $source)) "+" "%20") -}}
+{{- $body := cond $isDA "Hej Evgeny\r\n\r\nDet vil jeg gerne have hjælp til:\r\n\r\nHvornår det skal bruges:\r\n" "Hi Evgeny\r\n\r\nWhat I need help with:\r\n\r\nWhen I need it:\r\n" -}}
+{{- return printf "mailto:%s?subject=%s&body=%s" site.Params.contactEmail (replace (urlquery (printf "%s (%s)" $subject $source)) "+" "%20") (replace (urlquery $body) "+" "%20") -}}
