@@ -2,6 +2,7 @@
 title: "Fra en ring til en virksomhed: reverse engineering er en kompetence"
 date: 2026-12-18
 lastmod: 2026-12-18
+seoTitle: "Hvad er reverse engineering? Et eksempel med en smart ring"
 slug: "reverse-engineering-er-en-kompetence"
 translationKey: "reverse-engineering-er-en-kompetence"
 draft: false
@@ -40,7 +41,7 @@ I software og elektronik ser det sådan ud:
 
 Det handler ikke om at bryde ind. Det handler om at forstå noget, der allerede ligger på ens eget bord.
 
-**Kan I ikke få jeres egne data ud af et system eller en enhed?** Lad os tage en gratis samtale på 20 minutter om, hvad I gerne vil have adgang til. [Kontakt mig](/kontakt/).
+**Kan I ikke få jeres egne data ud af et system eller en enhed?** Lad os tage en gratis samtale på 20 minutter om, hvad I gerne vil have adgang til. [Kontakt mig](/kontakt/), eller [se, hvad en AI-afklaring indeholder og koster](/ai-raadgivning/#priser).
 
 ## Andre har gjort det før mig
 
@@ -130,7 +131,7 @@ Det er den kompetence, jeg bygger en virksomhed på. Ringen kostede 191 kroner. 
 
 - [Reverse engineering med AI: ringen til 191 kroner](/posts/reverse-engineering-med-ai/)
 - [AI-agenter skal bruge hukommelse](/posts/ai-agenter-skal-bruge-hukommelse/)
-- [Fra prompt til prototype: Vært](/posts/fra-prompt-til-prototype-vaert/)
+- [Hvad koster en AI-konsulent?](/posts/hvad-koster-en-ai-konsulent/)
 
 ## Kilder
 

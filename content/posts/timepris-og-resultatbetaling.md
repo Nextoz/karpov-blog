@@ -2,6 +2,7 @@
 title: "Timeprisen er ikke det, jeg sælger."
 date: 2026-12-10
 lastmod: 2026-12-10
+seoTitle: "Timepris eller fast pris for en AI-konsulent?"
 slug: "timepris-og-resultatbetaling"
 translationKey: "timepris-og-resultatbetaling"
 draft: false
@@ -27,7 +28,7 @@ AWS holdt deres partner-keynote på re:Invent i Las Vegas for få dage siden. Bu
 
 Ruba Borno, der står i spidsen for AWS' partnerforretning, kaldte AI et vendepunkt med et før og et efter:
 
-"Det her er at lægge AI oven på den gamle måde at arbejde på. Det er en fuldstændig ombygning."
+"Det her er ikke at lægge AI oven på den gamle måde at arbejde på. Det er en fuldstændig ombygning."
 
 Matt Garman, AWS' topchef, stillede selv det spørgsmål, som mange partnere tumler med: hvordan går man fra at fakturere per time til at levere resultater? Hans svar var mere software, færre rene konsulenttimer og flere færdigpakkede løsninger.
 
