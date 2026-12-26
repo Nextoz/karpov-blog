@@ -39,11 +39,11 @@
   da:
     name: MyPaperFlow (Boyum IT)
     status: Tidligere arbejde
-    summary: CI/CD i Azure DevOps, Kubernetes-deployments med Helm og autoskalering med KEDA på Azure Service Bus for en cloud-platform til dokumenter og fakturaer med SAP-integration.
+    summary: En cloud-platform til dokumenter og fakturaer. Jeg automatiserede udrulningen af nye versioner i Azure DevOps og fik kapaciteten på Kubernetes til at følge antallet af dokumenter i køen.
   en:
     name: MyPaperFlow (Boyum IT)
     status: Previous work
-    summary: CI/CD in Azure DevOps, Kubernetes deployments with Helm and autoscaling with KEDA on Azure Service Bus for a cloud document and invoice platform with SAP integration.
+    summary: A cloud platform for documents and invoices. I automated releases in Azure DevOps and made capacity on Kubernetes follow the number of documents in the queue.
 
 - id: vault-companion
   home: false
@@ -53,7 +53,7 @@
   da:
     name: Vault Companion
     status: I daglig brug, privat
-    summary: Min private telefon-app oven på mit Obsidian-vault. Markdown og Git er den eneste sandhed. Bygget med et hold af AI-agenter, som jeg styrer, reviewer og deployer.
+    summary: Min egen mobilapp til mine noter og opgaver i Obsidian. Den er bygget med AI-agenter, som jeg styrer, og jeg gennemgår og udgiver selv koden.
   en:
     name: Vault Companion
     status: In daily use, private
@@ -68,7 +68,7 @@
   da:
     name: Scouts
     status: Kører dagligt, privat
-    summary: Planlagte agenter, der hver morgen samler københavnske events, tilbud og ny research. En billig model læser alt, en stærkere model vurderer shortlisten, og mine swipes justerer, hvad der søges efter næste gang.
+    summary: Planlagte agenter, der hver morgen samler københavnske events, tilbud og ny research. En billig model læser alt, en stærkere model vurderer de bedste, og mine valg påvirker, hvad der søges efter næste gang.
   en:
     name: Scouts
     status: Runs daily, private
@@ -119,7 +119,7 @@
   da:
     name: Vært
     status: Prototype
-    summary: En prototype på en diskret dansk concierge — et forsøg på at bruge AI til at dræbe de dårlige idéer, før der bygges noget stort.
+    summary: En prototype på en diskret dansk concierge — et forsøg på at bruge AI til at sortere de dårlige idéer fra, før der bygges noget stort.
   en:
     name: Vært
     status: Prototype

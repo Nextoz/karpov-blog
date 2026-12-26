@@ -11,8 +11,9 @@ summary: "AWS says suppliers should sell results instead of hours. I am one pers
 tags: ["AI", "Business model", "Pricing", "Consulting", "AI consulting"]
 categories: ["AI", "Technology"]
 author: "Evgeny Karpov"
+hideFromHome: true
 ShowReadingTime: true
-cta: "**Would you rather pay for an outcome than for hours?** The first 20-minute call is free. After that, an [AI assessment for DKK 4,500](/en/ai-consulting/#prices) gives you a written recommendation with a fixed price to build and run the solution."
+cta: "**Would you rather pay for an outcome than for hours?** The first 20-minute call is free. After that, an [AI assessment for DKK 4,500](/en/ai-consulting/#prices) gives you a written recommendation with a fixed price to build the solution and an estimate of the running costs."
 ---
 
 For the small AI jobs, I charge 800 kroner an hour.
@@ -59,7 +60,7 @@ AWS gave seven. Here is my honest guess at how many of them actually land on a o
 
 **Get found by agents.** Yes, but not on Marketplace. I describe my services so that both search engines and agents can read them, and I build the same thing into my customers' sites. That is one piece of advice that scales down.
 
-**Be best at one thing.** This is where I am furthest away. My front page sells AI consulting and .NET/DevOps in the same breath, because I take contract work to have a floor under my income. That is a choice. It is just not an answer to point seven.
+**Be best at one thing.** This is where I am furthest away. My front page sells AI consulting and .NET/DevOps in the same breath. That is a choice: both are about software that has to work in production. It is just not an answer to point seven.
 
 Six of the seven land, then, in one form or another. Not because I am particularly good. Because most of the advice is about how you work, not about how big you are.
 
@@ -99,7 +100,7 @@ It is not malicious. It is just the wrong way to price the wrong kind of work. A
 
 My price list looks like this:
 
-- **AI discovery:** 4,500 kroner excl. VAT. A two to three hour meeting and a written recommendation within five working days.
+- **AI assessment:** 4,500 kroner excl. VAT. A two to three hour meeting and a written recommendation within five working days.
 - **First automation:** 15,000–25,000 kroner excl. VAT. Fixed price, agreed before we start. Typically two to four weeks.
 - **Ongoing help:** 800 kroner an hour, excl. VAT, on the small solutions.
 
@@ -147,7 +148,7 @@ Now to the advice that annoyed me most.
 
 Garman says the biggest mistake is letting an agent solve exactly the tasks humans have always solved. Many have automated a process that looks valuable, but the gain is only around 20 percent. His advice is to sell a new process and measure it against the old one.
 
-My own site asks: "Do you spend time on the same emails, receipts or bookings every week?"
+My own site used to ask: "Do you spend time on the same emails, receipts or bookings every week?"
 
 That is close to being the mistake he describes.
 

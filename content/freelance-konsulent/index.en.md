@@ -50,7 +50,7 @@ I take freelance and contract work in .NET, Azure DevOps and platform engineerin
 - **MyPaperFlow.** Azure DevOps pipelines, Docker, Kubernetes and Helm, autoscaling with KEDA on Azure Service Bus, and infrastructure as code in Bicep and Terraform. [Read more](/en/projects/#mypaperflow)
 - **DCAB.** Backend and Blazor features, REST APIs, .NET upgrades and release processes in Azure DevOps on a central register system in the Danish public housing sector. [Read more](/en/projects/#dcab--public-sector-net-system)
 - **Visma Enterprise.** Payroll functionality in C#, the new Danish holiday act, eSkattekort integration and rewriting legacy COBOL logic. [Read more](/en/projects/#visma-enterprise--payroll-systems-and-legacy-modernization)
-- **Security in delivery.** Following up CVEs through Microsoft Defender for Cloud, and OIDC workload identity federation and Key Vault instead of keys in pipelines. [Security in practice](/en/projects/#security)
+- **Security in delivery.** While reviewing an infrastructure change, I found a personal access token that had leaked through the deployment history. I have also followed up CVEs through Microsoft Defender for Cloud, and used OIDC workload identity federation and Key Vault instead of keys in pipelines. [Security in practice](/en/projects/#security)
 
 ## Terms
 

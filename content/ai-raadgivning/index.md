@@ -41,7 +41,7 @@ faq:
   - q: "Hvad hvis AI ikke er svaret på vores problem?"
     a: "Så siger jeg det. Den første samtale er gratis, og anbefalingen fra afklaringen kan I bruge, uanset om I går videre med mig."
 ogImage: "images/og/ai-raadgivning.png"
-lastmod: 2026-12-15
+lastmod: 2026-12-26
 hidemeta: true
 ShowReadingTime: false
 disableShare: true
@@ -51,7 +51,7 @@ showtoc: false
 
 Taster I de samme oplysninger ind i flere systemer? Bruger jeres team tid på at læse og fordele hver eneste supportsag? Jeg hjælper små og store virksomheder med at automatisere arbejdsgange og udvikle den software, der binder systemerne sammen.
 
-Det starter med en gratis samtale på 20 minutter. Giver det mening at gå videre, koster en AI-afklaring 4.500 kr. ekskl. moms: et møde på 2–3 timer og en skriftlig anbefaling med priser for at bygge og drive løsningen. Anbefalingen kan I bruge selv eller tage med til en anden leverandør, og ved selvbetalte opgaver trækker jeg de 4.500 kr. fra den aftalte pris, hvis I vælger mig til at bygge automatiseringen. [Se priser og vilkår](#priser).
+Det starter med en gratis samtale på 20 minutter. Vil I derefter have en skriftlig anbefaling med priser på at bygge og drive løsningen, koster det 4.500 kr. ekskl. moms. Den er jeres, også hvis en anden skal bygge den. [Se priser og vilkår](#priser).
 
 {{< contact-button >}}
 
@@ -85,7 +85,7 @@ Alle priser er ekskl. moms. Ved almindelige, selvbetalte opgaver trækker jeg de
 
 ## Sådan foregår det
 
-1. **En gratis samtale på 20 minutter.** I fortæller, hvad der tager tid hos jer, og jeg siger ærligt, om AI er svaret.
+1. **En gratis samtale på 20 minutter.** I fortæller, hvad der tager tid hos jer, og jeg vurderer, om AI eller en enklere løsning kan hjælpe.
 2. **Afklaring.** Jeg ser på jeres arbejdsgange og data og skriver en anbefaling, I kan bruge, uanset om I går videre med mig.
 3. **Første automatisering.** Jeg bygger én arbejdsgang, som I kan prøve undervejs.
 4. **Overdragelse.** I får dokumentation og en gennemgang, så løsningen ikke afhænger af mig.
@@ -94,7 +94,7 @@ Alle priser er ekskl. moms. Ved almindelige, selvbetalte opgaver trækker jeg de
 
 - **Jeg har arbejdet med software i drift.** Hos [MyPaperFlow](/projekter/#mypaperflow) arbejdede jeg med at automatisere udrulninger og tilpasse kapaciteten til mængden af dokumenter i køen.
 - **Jeg har bygget automatiseringer med AI.** I tidligere job har jeg lagt AI-trin ind i DevOps-pipelines. Mine egne [agenter](/projekter/#scouts) gennemgår hver morgen nye arrangementer, tilbud og artikler og viser mig et kort udvalg. Det samme princip kan bruges til at sortere supportsager, før en medarbejder svarer.
-- **Jeg kender forskel på en demo og drift.** Jeg har mere end seks års erfaring med softwareudvikling, DevOps og systemer, der skal køre hver dag. En automatisering, der fejler stille, er værre end ingen automatisering.
+- **Jeg kender forskel på en demo og drift.** Jeg har mere end seks års erfaring med softwareudvikling, DevOps og systemer, der skal køre hver dag. Mine egne automatiske job tæller først som gennemført, når der ligger et nyt resultat. Går et job i stå, kan jeg se det.
 - **Jeg er ikke bundet til én leverandør.** Jeg har kørt de samme opgaver på amerikanske, kinesiske og europæiske modeller, også hos en europæisk cloududbyder, og vælger efter opgaven, prisen og hvor data ender. Jeg får ingen provision fra de leverandører, jeg anbefaler.
 - **Sikkerhed er med fra start.** Læs, [hvordan jeg arbejder med sikkerhed](/projekter/#sikkerhed) i mine egne agentsystemer.
 

@@ -37,10 +37,10 @@ These are prices other Danish providers have published themselves. I looked them
 |---|---|
 | [Jonas Goldberg](https://jonasgoldberg.dk/services/ai-ekspert) | DKK 650 per hour |
 | [LearnHub](https://learnhubai.dk/ai-raadgivning/) | DKK 1,395 per hour |
-| [Platformhuset](https://platformhuset.dk/ai-raadgivning) | DKK 9,995 for an assessment and from DKK 14,995 for a prototype |
+| [Platformhuset](https://platformhuset.dk/ai-raadgivning) | DKK 9,995 for an assessment and from DKK 14,995 for a prototype (the assessment is deducted if you accept the prototype within 30 days) |
 | [Indee](https://indee.dk/en/blog/hvad-koster-ai-implementering) | DKK 25,000–50,000 for a workshop and DKK 75,000–200,000 for a pilot (the page does not mention VAT) |
 
-A [price guide from AI Enterprise Konsulenten](https://aienterprisekonsulenten.dk/ai-konsulent-pris) (in Danish) estimates DKK 1,000–3,500 per hour for AI consultants in Denmark.
+A [price guide from AI Enterprise Konsulenten](https://aienterprisekonsulenten.dk/ai-konsulent-pris) (in Danish) estimates DKK 1,000–3,500 per hour for AI consultants in Denmark (the page does not mention VAT).
 
 The prices are not directly comparable. A prototype is not the same as a solution in daily use, and a workshop for management is not the same as an assessment of one workflow. Always ask what you will have once the money is spent.
 
@@ -84,7 +84,7 @@ Pick one workflow and count:
 
 An example with round numbers: if an employee spends half an hour a day on booking emails, that is about 10 hours a month. If an automation can take most of them, there is time to win. Whether that time is worth DKK 15,000 or 25,000 depends on what the employee could do instead.
 
-The important thing is to count before and after. We agree one number before we start and measure it again four weeks later.
+The important thing is to count before and after. We can agree one number before we start and measure it again four weeks later.
 
 ## When should you not do it?
 

@@ -59,6 +59,43 @@
 
 html {
   scroll-behavior: smooth;
+  /* Keeps focused links and headings clear of the sticky header. */
+  scroll-padding-top: 5rem;
+}
+
+/* Without JavaScript the phone menu is always open, so the header must not stick. */
+@media (max-width: 900px) {
+  html:not(.has-menu-js) .header {
+    position: static;
+  }
+}
+
+.payback input[aria-invalid="true"] {
+  border-color: #dc2626;
+  outline-color: #dc2626;
+}
+
+.error-page {
+  max-width: var(--content-width);
+  margin: 3rem auto;
+}
+
+.error-page p {
+  margin: 0.75rem 0 1.25rem;
+}
+
+.error-page section + section {
+  margin-top: 2.5rem;
+}
+
+@media print {
+  .header,
+  .footer,
+  .share-buttons,
+  .top-link,
+  .cta-buttons {
+    display: none;
+  }
 }
 
 body {

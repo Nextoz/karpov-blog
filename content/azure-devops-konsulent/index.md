@@ -17,6 +17,8 @@ faq:
     a: "Prisen afhænger af ansvar, varighed og arbejdsform, og vi aftaler den, før jeg går i gang. Skriv kort om opgaven, så får I en pris. Timeprisen på 800 kr. på siden om AI-rådgivning gælder kun løbende hjælp til mindre AI-løsninger."
   - q: "Skal vi vælge Bicep eller Terraform?"
     a: "Jeg har arbejdet med begge. Bicep er Microsofts eget sprog til Azure. Terraform kan også styre andre platforme end Azure. Har I allerede valgt det ene, er det som regel bedst at fortsætte med det."
+  - q: "Skal vi skifte fra Azure DevOps til GitHub?"
+    a: "Ikke uden en konkret grund. Virker jeres pipelines, er det ofte bedst at blive. Jeg har skrevet en guide, 'Azure DevOps eller GitHub?', med priser, EU-data og det, der ikke flytter med."
   - q: "Kan vi undgå at have nøgler liggende i vores pipelines?"
     a: "Ofte. Med workload identity federation kan en pipeline logge på Azure uden en gemt nøgle. De secrets, der stadig er brug for, kan ligge i Azure Key Vault. Jeg har brugt begge dele."
   - q: "Kan AI hjælpe i vores pipelines?"
@@ -31,13 +33,13 @@ ShowWordCount: false
 showtoc: false
 ---
 
-En release bør være en rutine, ikke en begivenhed. Jeg hjælper udviklingsteams med at nå dertil, i Storkøbenhavn eller remote.
+Jeg bygger og forbedrer pipelines i Azure DevOps på systemer, der allerede er i drift. Det har jeg gjort for Arbejdstilsynet, via twoday, og på MyPaperFlow. Jeg arbejder i Storkøbenhavn eller remote.
 
 {{< contact-button subject="Azure DevOps-opgave" label="Skriv om en opgave" >}}
 
 ## Det kan jeg hjælpe med
 
-- **Pipelines, der tager for lang tid eller fejler uden grund.** Jeg finder årsagen og rydder op, så teamet kan stole på resultatet.
+- **Pipelines, der tager for lang tid eller fejler i ny og næ.** Jeg finder årsagen og rydder op, så teamet kan stole på resultatet.
 - **Releases med manuelle trin.** Vi flytter trinene ind i pipelinen, så samme build går gennem alle miljøer.
 - **Miljøer, ingen tør røre.** Jeg beskriver infrastrukturen i Bicep eller Terraform, så et miljø kan genskabes.
 - **Deployments til Kubernetes.** Docker, Helm, autoskalering og fejlsøgning.
@@ -60,6 +62,8 @@ En release bør være en rutine, ikke en begivenhed. Jeg hjælper udviklingsteam
 4. **Overdragelse.** Jeg dokumenterer løsningen, så teamet kan drive den uden mig.
 
 I kan hyre mig direkte eller gennem et konsulenthus eller en mægler. Jeg fakturerer gennem Karpov Consulting, CVR 44583445. Søger I også en .NET-udvikler, så se [freelance .NET- og Azure DevOps-konsulent](/freelance-konsulent/).
+
+Overvejer I at skifte platform? Læs [Azure DevOps eller GitHub? Sådan vælger I](/posts/azure-devops-eller-github/).
 
 ## Ofte stillede spørgsmål
 

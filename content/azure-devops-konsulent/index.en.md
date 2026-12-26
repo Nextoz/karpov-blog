@@ -17,6 +17,8 @@ faq:
     a: "The price depends on responsibility, duration and working arrangement, and we agree it before I start. Write briefly about the work and I will give you a price. The 800 DKK hourly rate on the AI consulting page only covers ongoing help with smaller AI solutions."
   - q: "Should we choose Bicep or Terraform?"
     a: "I have worked with both. Bicep is Microsoft's own language for Azure. Terraform can also manage platforms other than Azure. If you have already chosen one, it is usually best to stay with it."
+  - q: "Should we move from Azure DevOps to GitHub?"
+    a: "Not without a specific reason. If your pipelines work, it is often best to stay. I have written a guide, 'Azure DevOps or GitHub?', with prices, EU data and what does not move with you."
   - q: "Can we avoid keeping keys in our pipelines?"
     a: "Often. With workload identity federation, a pipeline can sign in to Azure without a stored key. Any secrets you still need can live in Azure Key Vault. I have used both."
   - q: "Can AI help in our pipelines?"
@@ -31,7 +33,7 @@ ShowWordCount: false
 showtoc: false
 ---
 
-A release should be routine, not an event. I help development teams get there, in Greater Copenhagen or remotely.
+I build and improve Azure DevOps pipelines on systems that are already in production. I have done that for the Danish Working Environment Authority, through twoday, and at MyPaperFlow. I work in Greater Copenhagen or remotely.
 
 {{< contact-button subject="Azure DevOps work" label="Write about a project" >}}
 
@@ -60,6 +62,8 @@ A release should be routine, not an event. I help development teams get there, i
 4. **Handover.** I document the solution, so the team can run it without me.
 
 You can hire me directly or through a consultancy or broker. I invoice through Karpov Consulting (Danish CVR 44583445). If you also need a .NET developer, see [freelance .NET and Azure DevOps consultant](/en/freelance-consultant/).
+
+Thinking about switching platform? Read [Azure DevOps or GitHub? How to choose](/en/posts/azure-devops-or-github/).
 
 ## Frequently asked questions
 

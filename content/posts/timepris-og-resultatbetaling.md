@@ -12,8 +12,9 @@ summary: "AWS siger, at leverandører skal sælge resultater i stedet for timer.
 tags: ["AI", "Forretningsmodel", "Priser", "Konsulentvirksomhed", "AI consulting"]
 categories: ["AI", "Teknologi"]
 author: "Evgeny Karpov"
+hideFromHome: true
 ShowReadingTime: true
-cta: "**Vil I hellere betale for et resultat end for timer?** Den første samtale på 20 minutter er gratis. Derefter giver en [AI-afklaring til 4.500 kr.](/ai-raadgivning/#priser) jer en skriftlig anbefaling med fast pris på at bygge og drive løsningen."
+cta: "**Vil I hellere betale for et resultat end for timer?** Den første samtale på 20 minutter er gratis. Derefter giver en [AI-afklaring til 4.500 kr.](/ai-raadgivning/#priser) jer en skriftlig anbefaling med en fast pris på at bygge løsningen og et overslag over driften."
 ---
 
 På de små AI-opgaver tager jeg 800 kroner i timen.
@@ -60,7 +61,7 @@ AWS gav syv råd. Her er mit ærlige bud på, hvor mange af dem der faktisk ramm
 
 **Bliv fundet af agenter.** Ja, men ikke på Marketplace. Jeg beskriver mine ydelser, så både søgemaskiner og agenter kan læse dem, og jeg bygger det samme ind i mine kunders sider. Det er et råd, der skalerer ned.
 
-**Vær bedst til én ting.** Her er jeg længst fra. Min forside sælger AI-rådgivning og .NET/DevOps i samme åndedrag, fordi jeg tager kontraktopgaver for at have en bund under indtægten. Det er et valg. Det er bare ikke et svar på råd nummer syv.
+**Vær bedst til én ting.** Her er jeg længst fra. Min forside sælger AI-rådgivning og .NET/DevOps i samme åndedrag. Det er et valg: Begge dele handler om software, der skal virke i drift. Det er bare ikke et svar på råd nummer syv.
 
 Seks af de syv rammer altså i en eller anden form. Det er ikke, fordi jeg er særlig god. Det er, fordi de fleste af rådene handler om, hvordan man arbejder, ikke om, hvor stor man er.
 
@@ -148,7 +149,7 @@ Nu til det råd, der generede mig mest.
 
 Garman siger, at den største fejl er at lade en agent løse præcis de opgaver, som mennesker altid har løst. Mange har automatiseret en proces, der ser ud til at give stor værdi, men gevinsten er kun omkring 20 procent. Hans råd er at sælge en ny proces og måle den mod den gamle.
 
-På min AI-rådgivningsside spørger jeg: "Bruger I tid på de samme mails, bilag eller bookinger hver uge?"
+På min AI-rådgivningsside spurgte jeg tidligere: "Bruger I tid på de samme mails, bilag eller bookinger hver uge?"
 
 Det er tæt på at være den fejl, han beskriver.
 

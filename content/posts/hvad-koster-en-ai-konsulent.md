@@ -38,10 +38,10 @@ Her er priser, som andre danske udbydere selv har offentliggjort. Jeg slog dem o
 |---|---|
 | [Jonas Goldberg](https://jonasgoldberg.dk/services/ai-ekspert) | 650 kr. i timen |
 | [LearnHub](https://learnhubai.dk/ai-raadgivning/) | 1.395 kr. i timen |
-| [Platformhuset](https://platformhuset.dk/ai-raadgivning) | 9.995 kr. for en afklaring og fra 14.995 kr. for en prototype |
+| [Platformhuset](https://platformhuset.dk/ai-raadgivning) | 9.995 kr. for en afklaring og fra 14.995 kr. for en prototype (afklaringen trækkes fra, hvis man siger ja til prototypen inden 30 dage) |
 | [Indee](https://indee.dk/blog/hvad-koster-ai-implementering) | 25.000–50.000 kr. for en workshop og 75.000–200.000 kr. for en pilot (siden nævner ikke moms) |
 
-En [prisguide fra AI Enterprise Konsulenten](https://aienterprisekonsulenten.dk/ai-konsulent-pris) anslår 1.000–3.500 kr. i timen for AI-konsulenter i Danmark.
+En [prisguide fra AI Enterprise Konsulenten](https://aienterprisekonsulenten.dk/ai-konsulent-pris) anslår 1.000–3.500 kr. i timen for AI-konsulenter i Danmark (siden nævner ikke moms).
 
 Priserne kan ikke sammenlignes direkte. En prototype er ikke det samme som en løsning i drift, og en workshop for ledelsen er ikke det samme som en afklaring af én arbejdsgang. Spørg altid, hvad I står med, når pengene er brugt.
 
@@ -87,7 +87,7 @@ Tag én arbejdsgang og tæl:
 
 Et eksempel med runde tal: Bruger en medarbejder en halv time om dagen på bookingmails, er det omkring 10 timer om måneden. Kan en automatisering tage de fleste af dem, er der tid at hente. Om den tid er 15.000 eller 25.000 kr. værd, afhænger af, hvad medarbejderen ellers kunne lave.
 
-Det vigtige er at tælle før og efter. Vi aftaler ét tal før start og måler det igen fire uger efter.
+Det vigtige er at tælle før og efter. Vi kan aftale ét tal før start og måle det igen fire uger efter.
 
 ## Hvornår skal I lade være?
 
