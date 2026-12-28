@@ -223,7 +223,9 @@ The project shows that I can get into an unfamiliar codebase on a platform I do 
 
 **Area:** Data, automation, AI judgement checked by code
 
-**Technologies:** Python, GitHub GraphQL API, GitHub Actions, Claude API (planned)
+**Technologies:** Python, GitHub GraphQL API, GitHub Actions, Claude API (integration in development)
+
+**See it live:** [Repo Radar](https://nextoz.github.io/repo-radar/)
 
 **Code:** [github.com/Nextoz/repo-radar](https://github.com/Nextoz/repo-radar)
 
@@ -231,9 +233,11 @@ In one week in November, almost 2 million public repositories were created on Gi
 
 #### What runs today
 
-- Since 13 November, a collector in GitHub Actions has recorded the star count of more than 40,000 repositories a couple of times a day, and noted which ones are on GitHub Trending.
+- Since 13 November, a collector in GitHub Actions has typically recorded star counts several times a day and noted which repositories are on GitHub Trending. It now watches more than 90,000 repositories.
+- A detector flags repositories that gain stars much faster than usual, but only when the trend holds across at least two measurements and at least six hours.
+- A public scoreboard compares the alerts with GitHub Trending. On 28 December 2026, 18 alerts had come before Trending, typically about a day ahead, and 29 too late. For 17, the order could not be determined. Most of the 1,883 flagged repositories had not been seen on Trending.
 - The measurements are stored as files that are only ever appended to, on a separate branch, so every finding can be rebuilt from the raw data.
-- The tests run on responses recorded from GitHub's real API, not on made-up examples.
+- The tests for collection and detection are built on data recorded from GitHub, not on made-up repositories.
 
 #### The first finding: a star farm
 
@@ -245,16 +249,12 @@ Sixteen repositories with the same name, created within two minutes of each othe
 
 #### What comes next
 
-Not built yet:
-
-- Detecting repositories whose growth suddenly speeds up compared with their own normal pace
-- An AI judgement of whether a repository is a real tool or just hype. Plain code checks the model's answers before they are shown
-- An X-ray of the code: a dependency graph from a parser, explained by a model, where every file and every connection has to exist in the code
-- A scoreboard that shows honestly which alerts came before GitHub Trending and which came too late
+- An AI judgement of whether a project has real substance or is mostly hype. The code that validates the format and values of the answers is in place, but the integration is not working yet
+- An X-ray of the code in the repositories the radar finds. A parser maps how Python files depend on each other, but so far it only runs on Repo Radar's own code. Next come the repositories it finds and a model that explains the map
 
 #### Why it matters
 
-The project shows how I use AI: code counts, parses and validates, and the model is used only where a judgement is needed. It is also a small data system in operation with real problems: GitHub runs the scheduled job less often than requested, and star counts go down as well as up.
+The project shows how I use AI: code counts, parses and validates, and the model is only meant to be used where a judgement is needed. It is also a small data system in operation with real problems: GitHub runs the scheduled job less often than requested, and star counts go down as well as up.
 
 ### Karpov Blog — Technical writing and personal platform {#karpov-blog}
 

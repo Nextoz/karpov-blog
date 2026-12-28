@@ -230,17 +230,20 @@ Projektet viser, at jeg kan sætte mig ind i en fremmed kodebase på en platform
 ## Repo Radar — tidligt varsel for open source {#repo-radar}
 
 **Område:** Data, automatisering, AI-vurdering kontrolleret af kode  
-**Teknologier:** Python, GitHub GraphQL API, GitHub Actions, Claude API (planlagt)
+**Teknologier:** Python, GitHub GraphQL API, GitHub Actions, Claude API (integration under udvikling)
 
+**Se den live:** [Repo Radar](https://nextoz.github.io/repo-radar/)  
 **Kode:** [github.com/Nextoz/repo-radar](https://github.com/Nextoz/repo-radar)
 
 I en uge i november blev der oprettet næsten 2 millioner offentlige repositories på GitHub, og AI-kodeagenter gør det billigere end nogensinde at lave et nyt. Stjernetallet er det signal, de fleste bruger til at finde de gode, men det kan pustes op. Repo Radar ser derfor på, hvor hurtigt stjernetallet ændrer sig, ikke på hvor stort det er. Det er mit eksamensprojekt på et AI-kursus.
 
 ### Det kører i dag
 
-- En collector i GitHub Actions har siden 13. november gemt stjernetallet for over 40.000 repositories et par gange i døgnet og noteret, hvilke der er på GitHub Trending.
+- En collector i GitHub Actions har siden 13. november typisk gemt stjernetal flere gange i døgnet og noteret, hvilke repositories der er på GitHub Trending. Den følger nu over 90.000 repositories.
+- En detektor finder repositories, der får stjerner markant hurtigere end normalt, og varsler først, når tendensen holder over mindst to målinger og mindst seks timer.
+- En offentlig resultattavle sammenligner varslerne med GitHub Trending. Den 28. december 2026 var 18 varsler kommet før Trending, typisk omkring et døgn før, og 29 for sent. For 17 kunne rækkefølgen ikke afgøres. De fleste af de 1.883 varslede repositories var ikke set på Trending.
 - Målingerne ligger som filer, der kun bliver tilføjet til, på en separat branch, så hvert fund kan genskabes fra de rå data.
-- Testene kører på svar, der er optaget fra GitHubs rigtige API, ikke på opdigtede eksempler.
+- Testene af indsamling og detektion bygger på data, der er optaget fra GitHub, ikke på opdigtede repositories.
 
 ### Det første fund: en stjernefarm
 
@@ -252,16 +255,12 @@ I en uge i november blev der oprettet næsten 2 millioner offentlige repositorie
 
 ### Det næste
 
-Ikke bygget endnu:
-
-- Detektion af repositories, hvis vækst pludselig accelererer i forhold til deres eget normale tempo
-- En AI-vurdering af, om et repo er et rigtigt værktøj eller bare hype. Modellens svar bliver tjekket af almindelig kode, før de vises
-- Et røntgenbillede af koden: en afhængighedsgraf fra en parser, forklaret af en model, hvor hver fil og hver forbindelse skal findes i koden
-- En scoreboard, der viser ærligt, hvilke varsler der kom før GitHub Trending, og hvilke der kom for sent
+- En AI-vurdering af, om et projekt har reel substans eller mest er hype. Koden, der kontrollerer svarenes format og værdier, er på plads, men integrationen virker endnu ikke
+- Et røntgenbillede af koden i de repositories, radaren finder. En parser kortlægger, hvordan Python-filer afhænger af hinanden, men kører indtil videre kun på Repo Radars egen kode. Næste skridt er de fundne repositories og en model, der forklarer kortet
 
 ### Hvorfor det er relevant
 
-Projektet viser, hvordan jeg bruger AI: Koden tæller, parser og validerer, og modellen bruges kun dér, hvor der skal en vurdering til. Det er også et lille datasystem i drift med rigtige problemer: GitHub kører det planlagte job sjældnere end bestilt, og stjernetal går både op og ned.
+Projektet viser, hvordan jeg bruger AI: Koden tæller, parser og validerer, og modellen skal kun bruges dér, hvor der skal en vurdering til. Det er også et lille datasystem i drift med rigtige problemer: GitHub kører det planlagte job sjældnere end bestilt, og stjernetal går både op og ned.
 
 ---
 
