@@ -88,17 +88,17 @@
     summary: My fork of the open-source app PulseLoop for an inexpensive smart ring. The app talks to the ring directly over Bluetooth, with no account and no vendor cloud, and passes the data on to my own vault.
 
 - id: repo-radar
-  status: coming
+  status: live
   anchor: repo-radar
   stack: [Python, GitHub Actions, GitHub API, AI agents]
   da:
     name: Repo Radar
-    status: Under opbygning, åben kode
-    summary: Et tidligt varsel for open source. Den følger over 40.000 repositories og ser på, hvor hurtigt stjernetallet ændrer sig, ikke hvor stort det er, for stjerner kan pustes op. Indsamlingen kører; detektion og AI-vurdering er næste skridt.
+    status: Live, offentlig kode
+    summary: Et tidligt varsel for open source. Den følger over 90.000 repositories og ser på, hvor hurtigt stjernetallet ændrer sig, ikke hvor stort det er, for stjerner kan pustes op. Den varsler, når væksten fortsætter, og viser åbent, hvilke varsler der kom før GitHub Trending.
   en:
     name: Repo Radar
-    status: In progress, open source
-    summary: An early warning for open source. It watches more than 40,000 repositories and looks at how fast a star count changes, not how big it is, because stars can be inflated. The collector runs; detection and AI judgement are next.
+    status: Live, public code
+    summary: An early warning for open source. It watches more than 90,000 repositories and looks at how fast a star count changes, not how big it is, because stars can be inflated. It raises an alert when the growth persists and shows openly which alerts came before GitHub Trending.
 
 - id: copenhagen-live
   status: coming
