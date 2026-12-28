@@ -232,7 +232,7 @@ Projektet viser, at jeg kan sætte mig ind i en fremmed kodebase på en platform
 **Område:** Data, automatisering, AI-vurdering kontrolleret af kode  
 **Teknologier:** Python, GitHub GraphQL API, GitHub Actions, Claude API (integration under udvikling)
 
-**Se den live:** [Repo Radar](https://nextoz.github.io/repo-radar/)  
+**Se den live:** [Repo Radar](https://radar.karpov.dk/)  
 **Kode:** [github.com/Nextoz/repo-radar](https://github.com/Nextoz/repo-radar)
 
 I en uge i november blev der oprettet næsten 2 millioner offentlige repositories på GitHub, og AI-kodeagenter gør det billigere end nogensinde at lave et nyt. Stjernetallet er det signal, de fleste bruger til at finde de gode, men det kan pustes op. Repo Radar ser derfor på, hvor hurtigt stjernetallet ændrer sig, ikke på hvor stort det er. Det er mit eksamensprojekt på et AI-kursus.
