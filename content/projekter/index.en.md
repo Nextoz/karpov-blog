@@ -225,7 +225,7 @@ The project shows that I can get into an unfamiliar codebase on a platform I do 
 
 **Technologies:** Python, GitHub GraphQL API, GitHub Actions, Claude API (integration in development)
 
-**See it live:** [Repo Radar](https://nextoz.github.io/repo-radar/)
+**See it live:** [Repo Radar](https://radar.karpov.dk/)
 
 **Code:** [github.com/Nextoz/repo-radar](https://github.com/Nextoz/repo-radar)
 
