@@ -1,7 +1,7 @@
 ---
 title: "Jeg fik min computer tilbage. Hvor var mine filer?"
 date: 2026-12-15
-lastmod: 2026-12-15
+lastmod: 2026-12-28
 slug: "min-computer-og-min-backup"
 translationKey: "min-computer-og-min-backup"
 draft: false
@@ -15,9 +15,9 @@ ShowReadingTime: true
 cta: "**Ved I, hvad der sker med jeres filer, hvis en computer forsvinder i morgen?** Den første samtale på 20 minutter er gratis. Vil I have styr på filer, backup og de AI-værktøjer, I bruger i hverdagen, giver en [AI-afklaring til 4.500 kr.](/ai-raadgivning/#priser) jer en skriftlig plan med pris."
 ---
 
-På min fødselsdag fyldte jeg 35. Et af de spørgsmål, der optog mig den weekend, var, hvornår jeg kunne få min rygsæk tilbage.
+På min fødselsdag fyldte jeg 35. Den weekend var jeg uden min rygsæk og min arbejdscomputer.
 
-Mandag den 14. december fik jeg den. Min ASUS Zenbook lå i den. Jeg tændte den og blev mødt af en sætning, jeg har set mange gange før og aldrig skænket en tanke.
+Mandag den 14. december fik jeg rygsækken tilbage. Min ASUS Zenbook lå i den. Jeg tændte den og blev mødt af en sætning, jeg har set mange gange før og aldrig skænket en tanke.
 
 > Lad os oprette forbindelse til et netværk
 
@@ -27,17 +27,13 @@ Det er en helt almindelig besked, når man pakker en ny computer ud. Det her var
 
 ## Det, der lå i tasken
 
-Siden maj har jeg arbejdet på hjemmesiden for Vintønden på Frederiksberg. Det er i den forbindelse, jeg kender Emil og Louise. Hvis du har læst med her på det sidste, har du måske set mig skrive om nogle af de ting, jeg laver for små virksomheder.
+Siden maj har jeg arbejdet på hjemmesiden for en lokal bar. Hvis du har læst med her på det sidste, har du måske set mig skrive om nogle af de ting, jeg laver for små virksomheder.
 
 På en bar kan en fejl i en oversættelse betyde, at en gæst har læst hele siden på engelsk, trykker på knappen for at bestille et bord og pludselig står midt i en dansk formular. Det var en af de ting, jeg arbejdede med. Jeg har også siddet med en spansk udgave, en kalender med tilbagevendende arrangementer og spørgsmålet om, hvordan man viser, hvad der sker i aften, hvis aftenen slutter klokken fem i morgen.
 
 Jeg er blevet ret glad for den slags opgaver. Man kan sætte sig på en stol med sin telefon og prøve at bestille et bord på det sted, man sidder.
 
-I løbet af min fødselsdagsweekend opstod der en konflikt omkring min rygsæk hos Vintønden. Jeg ville have den udleveret og var uden den i flere dage. I den lå også medicin, jeg havde brug for. Det er så meget, jeg har lyst til at dele om den del.
-
-Da jeg mandag prøvede at finde mine filer og programmer, kunne jeg ikke finde dem. For mig så det ud, som om computeren var blevet nulstillet. Det havde jeg ikke givet nogen lov til. Jeg fotograferede skærmen, anmeldte forløbet til Københavns Politi og sendte senere samme dag en præcisering af, hvad jeg havde undersøgt.
-
-Jeg ved ikke, hvordan eller hvornår computeren er endt i den tilstand. Jeg ved heller ikke, hvem der eventuelt har nulstillet den. Billedet viser, hvad jeg sad med mandag. Det er grænsen for, hvad jeg kan dokumentere med det.
+Jeg var uden min rygsæk i flere dage. Da jeg fik den tilbage, kunne jeg ikke finde mine filer og programmer. For mig så det ud, som om computeren var blevet nulstillet. Jeg ved ikke, hvordan eller hvornår den er endt i den tilstand. Billedet viser, hvad jeg sad med mandag.
 
 ## Det grønne flueben
 
@@ -82,8 +78,6 @@ I mine egne noter fandt jeg et godt eksempel. Jeg havde på et tidspunkt to mapp
 Man kan altså komme temmelig langt med en gendannelse og stadig sidde og arbejde i den forkerte mappe.
 
 Når jeg kan gå videre med gendannelsen, vil jeg derfor hente kopierne fra Drive og GitHub ned hver for sig og holde den automatiske synkronisering slukket. Jeg vil sammenligne konkrete filer, åbne et par projekter og køre dem. Først når jeg har valgt den kopi, jeg vil arbejde videre i, giver det mening at lade den skrive tilbage til de andre.
-
-Lige nu har jeg også brug for at få afklaret, hvordan eventuelle spor på den oprindelige disk bedst bevares. Jeg har spurgt politiet og bedt en advokat om en vurdering. Jeg kan endnu ikke sætte et beløb på tabet.
 
 ## Et kabel
 
