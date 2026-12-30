@@ -1,12 +1,12 @@
 ---
 title: "I got my laptop back. Where were my files?"
 date: 2026-12-15
-lastmod: 2026-12-15
+lastmod: 2026-12-28
 slug: "my-laptop-and-my-backup"
 translationKey: "min-computer-og-min-backup"
 draft: false
 authorship: "legacy-ai-drafted"
-description: "On my birthday I was trying to get my backpack back. On Monday my laptop wanted to start over. Here’s what I could recover from my phone."
+description: "I spent my birthday weekend without my laptop. On Monday it wanted to start over. Here’s what I could recover from my phone."
 summary: "I’d written a guide to rebuilding my development machine. First I had to figure out what had actually been saved. And where to plug in an Ethernet cable."
 tags: ["DevOps", "Backup", "Git", "Obsidian"]
 categories: ["Technology"]
@@ -15,9 +15,9 @@ ShowReadingTime: true
 cta: "**Do you know what happens to your files if a laptop disappears tomorrow?** The first 20-minute call is free. If you want your files, backups and everyday AI tools under control, an [AI assessment for DKK 4,500](/en/ai-consulting/#prices) gives you a written plan with prices."
 ---
 
-I turned 35 this weekend. One of the questions on my mind on my birthday was when I’d get my backpack back.
+I turned 35 this weekend, without my backpack or the computer I work on.
 
-On Monday, 14 December, I got it back. My ASUS Zenbook was inside. I switched it on and saw a sentence I’ve read dozens of times without giving it a second thought.
+On Monday, 14 December, I got the backpack back. My ASUS Zenbook was inside. I switched it on and saw a sentence I’ve read dozens of times without giving it a second thought.
 
 > Lad os oprette forbindelse til et netværk
 
@@ -27,17 +27,13 @@ On Monday, 14 December, I got it back. My ASUS Zenbook was inside. I switched it
 
 ## What was in the bag
 
-Since May I’ve worked on the website for Vintønden, a bar in Frederiksberg. That’s how I know Emil and Louise. If you’ve been reading this blog lately, you might have seen some of the work I do for small businesses.
+Since May I’ve worked on the website for a local bar. If you’ve been reading this blog lately, you might have seen some of the work I do for small businesses.
 
 A translation bug at a bar can mean a guest reads an entire page in English, taps the button to book a table and lands in the middle of a Danish form. That was one of my jobs. There was a Spanish version too, a calendar of recurring events and the surprisingly interesting question of what counts as “tonight” when tonight ends at five tomorrow morning.
 
 I’ve grown fond of this kind of work. You can sit down with your phone and try to book a table at the very place you’re sitting in.
 
-Over my birthday weekend there was a dispute about getting my backpack back from Vintønden. I wanted it returned and was without it for several days. It also contained medication I needed. That’s as much as I want to share about that part.
-
-When I went looking for my files and programs on Monday, I couldn’t find them. It looked to me as though the laptop had been reset. I hadn’t given anyone permission to do that. I photographed the screen, reported the incident to Copenhagen Police and followed up later that day with an account of what I’d checked.
-
-I don’t know how or when the laptop ended up in that state. I don’t know who, if anyone, reset it. The photo shows what I was looking at on Monday. That’s as far as the evidence in that picture goes.
+I was without my backpack for several days. When I got it back, I couldn’t find my files and programs. It looked to me as though the laptop had been reset. I don’t know how or when it ended up in that state. The photo shows what I was looking at on Monday.
 
 ## The green tick
 
@@ -82,8 +78,6 @@ My own notes gave me a particularly good example. At one point I had two directo
 You can get surprisingly far into a recovery and still be working in the wrong directory.
 
 Once I can proceed, I’ll pull down the Drive and GitHub copies separately, with automatic sync switched off. I’ll compare individual files, open a few projects and run them. Once I know which copy I want to keep working in, I can let it write back to the others.
-
-I also need to work out how to preserve any evidence on the original drive. I’ve asked the police and contacted a lawyer for an assessment. I can’t put a figure on the loss yet.
 
 ## A cable
 
