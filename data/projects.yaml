@@ -1,7 +1,9 @@
 # Projects shown as cards on the homepage ("home: true") and on the portfolio page.
 # "page" links to a post when that post is published (drafts are not built, so no link
 # appears until then); "url" links externally; "anchor" links to a section with that id on the
-# portfolio page (also from the homepage), for projects that have a full write-up there. Order here is display order: client work first. Status keys: in-use, coming, live, prototype, client.
+# portfolio page (also from the homepage), for projects that have a full write-up there. Order here is display order: client work first, projects without an image last so the cards line up. Status keys: in-use, coming, live, prototype, client.
+# "image", "imageAlt" and "imageNote" (optional caption, e.g. for demo data) are set per language.
+# Images are 16:10 and live in static/images/projects/.
 - id: vintonden
   home: true
   homeOrder: 3
@@ -9,13 +11,151 @@
   anchor: vintonden
   stack: [WordPress, PHP, JSON-LD, hreflang, GEO]
   da:
+    image: images/projects/vintonden.webp
+    imageAlt: "Forsiden på vintonden.dk med åbningstid, introduktion og et billede af baren."
     name: Vintønden
     status: Kundeprojekt
     summary: Siden maj 2026 har jeg hjulpet Vintønden med deres hjemmeside. Jeg har rettet bordbookingen, lavet sider på dansk, engelsk og spansk og tilføjet strukturerede oplysninger om baren og dens arrangementer.
   en:
+    image: images/projects/vintonden-en.webp
+    imageAlt: "The English page on vintonden.dk with opening hours, an introduction and a photo of the bar."
     name: Vintønden
     status: Client project
     summary: I've helped Vintønden with its website since May 2026. I fixed its table-booking flow, built pages in Danish, English and Spanish, and added structured data about the bar and its events.
+
+- id: mypaperflow
+  home: true
+  homeOrder: 1
+  status: client
+  anchor: mypaperflow
+  stack: [Azure DevOps, Kubernetes, Helm, KEDA, Bicep, Terraform]
+  da:
+    image: images/projects/mypaperflow.svg
+    imageAlt: "Diagram: Azure DevOps udruller med Helm til Kubernetes, og KEDA tilpasser antallet af pods efter køen i Service Bus."
+    imageNote: Forenklet diagram
+    name: MyPaperFlow (Boyum IT)
+    status: Tidligere arbejde
+    summary: En cloud-platform til dokumenter og fakturaer. Jeg automatiserede udrulningen af nye versioner i Azure DevOps og fik kapaciteten på Kubernetes til at følge antallet af dokumenter i køen.
+  en:
+    image: images/projects/mypaperflow-en.svg
+    imageAlt: "Diagram: Azure DevOps releases through Helm to Kubernetes, and KEDA adjusts the number of pods to the Service Bus queue."
+    imageNote: Simplified diagram
+    name: MyPaperFlow (Boyum IT)
+    status: Previous work
+    summary: A cloud platform for documents and invoices. I automated releases in Azure DevOps and made capacity on Kubernetes follow the number of documents in the queue.
+
+- id: vault-companion
+  home: false
+  status: in-use
+  page: /posts/vault-companion
+  stack: [TypeScript, React PWA, Cloudflare Workers, GitHub, AI agents]
+  da:
+    image: images/projects/vault-companion.webp
+    imageAlt: "Et eventkort i Vault Companion med dato, sted og AI-vurdering."
+    imageNote: Appen med demodata
+    name: Vault Companion
+    status: I daglig brug, privat
+    summary: Min egen mobilapp til mine noter og opgaver i Obsidian. Den er bygget med AI-agenter, som jeg styrer, og jeg gennemgår og udgiver selv koden.
+  en:
+    image: images/projects/vault-companion.webp
+    imageAlt: "An event card in Vault Companion with date, place and AI score."
+    imageNote: The app with demo data
+    name: Vault Companion
+    status: In daily use, private
+    summary: My private phone app on top of my Obsidian vault. Markdown and Git stay the only source of truth. Built with a team of AI agents that I direct, review and deploy.
+
+- id: scouts
+  home: true
+  homeOrder: 2
+  status: in-use
+  anchor: scouts
+  stack: [Python, PowerShell, Task Scheduler, LLM APIs, Markdown + Git]
+  da:
+    image: images/projects/scouts.webp
+    imageAlt: "Scouts-oversigten med status og antal fund for tre planlagte jobs."
+    imageNote: Appen med demodata
+    name: Scouts
+    status: Kører dagligt, privat
+    summary: Planlagte agenter, der hver morgen samler københavnske events, tilbud og ny research. En billig model læser alt, en stærkere model vurderer de bedste, og mine valg påvirker, hvad der søges efter næste gang.
+  en:
+    image: images/projects/scouts.webp
+    imageAlt: "The Scouts overview with status and number of findings for three scheduled jobs."
+    imageNote: The app with demo data
+    name: Scouts
+    status: Runs daily, private
+    summary: Scheduled agents that gather Copenhagen events, grocery offers and new research every morning. A cheap model reads everything, a stronger model judges the shortlist, and my swipes change what gets searched for next.
+
+- id: ring-app
+  status: in-use
+  anchor: ring-app
+  stack: [Swift, iOS, Bluetooth LE, Shortcuts, GitHub Actions]
+  da:
+    image: images/ring-frame-decoded.svg
+    imageAlt: "En Bluetooth-besked fra ringen, delt op i kommando, tidsstempel og skridt pr. minut."
+    imageNote: En besked fra ringen, afkodet
+    name: Ring-app
+    status: I daglig brug, privat
+    summary: Min fork af open source-appen PulseLoop til en billig smart ring. Appen taler direkte med ringen over Bluetooth, uden konto og uden leverandørens cloud, og sender data videre til mit eget vault.
+  en:
+    image: images/ring-frame-decoded.svg
+    imageAlt: "A Bluetooth message from the ring, split into command, timestamp and steps per minute. Labels are in Danish."
+    imageNote: A decoded message from the ring (in Danish)
+    name: Ring app
+    status: In daily use, private
+    summary: My fork of the open-source app PulseLoop for an inexpensive smart ring. The app talks to the ring directly over Bluetooth, with no account and no vendor cloud, and passes the data on to my own vault.
+
+- id: repo-radar
+  status: live
+  anchor: repo-radar
+  stack: [Python, GitHub Actions, GitHub API, AI agents]
+  da:
+    image: images/projects/repo-radar.webp
+    imageAlt: "Forsiden på radar.karpov.dk med et ringdiagram over, hvornår radaren var foran GitHub Trending."
+    name: Repo Radar
+    status: Live, offentlig kode
+    summary: Et tidligt varsel for open source. Den følger over 90.000 repositories og ser på, hvor hurtigt stjernetallet ændrer sig, ikke hvor stort det er, for stjerner kan pustes op. Den varsler, når væksten fortsætter, og viser åbent, hvilke varsler der kom før GitHub Trending.
+  en:
+    image: images/projects/repo-radar.webp
+    imageAlt: "The radar.karpov.dk front page with a ring chart of when the radar was ahead of GitHub Trending."
+    name: Repo Radar
+    status: Live, public code
+    summary: An early warning for open source. It watches more than 90,000 repositories and looks at how fast a star count changes, not how big it is, because stars can be inflated. It raises an alert when the growth persists and shows openly which alerts came before GitHub Trending.
+
+- id: vaert
+  status: prototype
+  page: /posts/fra-prompt-til-prototype-vaert
+  stack: [Static prototype, AI-assisted product work]
+  da:
+    image: images/projects/vaert.webp
+    imageAlt: "Prototypen på Vært med menu, forside og en liste over anmodninger."
+    imageNote: Prototype med eksempeldata
+    name: Vært
+    status: Prototype
+    summary: En prototype på en diskret dansk concierge — et forsøg på at bruge AI til at sortere de dårlige idéer fra, før der bygges noget stort.
+  en:
+    image: images/projects/vaert.webp
+    imageAlt: "The Vært prototype with menu, front page and a list of requests."
+    imageNote: Prototype with sample data
+    name: Vært
+    status: Prototype
+    summary: A prototype of a discreet Danish concierge — an attempt to use AI to kill the bad ideas before building anything big.
+
+- id: karpov-blog
+  status: live
+  anchor: karpov-blog
+  stack: [Hugo, GitHub Pages, GitHub Actions]
+  da:
+    image: images/projects/karpov-blog.webp
+    imageAlt: "Forsiden på karpov.dk i mørkt tema."
+    name: Karpov Blog
+    status: Live
+    summary: Denne side. Teknisk blog og portfolio med automatiske tjek af sitemap, oversættelser og interne links i hver build.
+  en:
+    image: images/projects/karpov-blog-en.webp
+    imageAlt: "The karpov.dk front page in the dark theme."
+    name: Karpov Blog
+    status: Live
+    summary: This site. A technical blog and portfolio with automated checks of sitemaps, translations and internal links on every build.
 
 - id: torus
   status: coming
@@ -30,76 +170,6 @@
     status: Expert network, starting up
     summary: A new expert network under PharosBio that will map how work actually happens and fix what doesn't work. We are starting with life science. I'm responsible for deployment.
 
-- id: mypaperflow
-  home: true
-  homeOrder: 1
-  status: client
-  anchor: mypaperflow
-  stack: [Azure DevOps, Kubernetes, Helm, KEDA, Bicep, Terraform]
-  da:
-    name: MyPaperFlow (Boyum IT)
-    status: Tidligere arbejde
-    summary: En cloud-platform til dokumenter og fakturaer. Jeg automatiserede udrulningen af nye versioner i Azure DevOps og fik kapaciteten på Kubernetes til at følge antallet af dokumenter i køen.
-  en:
-    name: MyPaperFlow (Boyum IT)
-    status: Previous work
-    summary: A cloud platform for documents and invoices. I automated releases in Azure DevOps and made capacity on Kubernetes follow the number of documents in the queue.
-
-- id: vault-companion
-  home: false
-  status: in-use
-  page: /posts/vault-companion
-  stack: [TypeScript, React PWA, Cloudflare Workers, GitHub, AI agents]
-  da:
-    name: Vault Companion
-    status: I daglig brug, privat
-    summary: Min egen mobilapp til mine noter og opgaver i Obsidian. Den er bygget med AI-agenter, som jeg styrer, og jeg gennemgår og udgiver selv koden.
-  en:
-    name: Vault Companion
-    status: In daily use, private
-    summary: My private phone app on top of my Obsidian vault. Markdown and Git stay the only source of truth. Built with a team of AI agents that I direct, review and deploy.
-
-- id: scouts
-  home: true
-  homeOrder: 2
-  status: in-use
-  anchor: scouts
-  stack: [Python, PowerShell, Task Scheduler, LLM APIs, Markdown + Git]
-  da:
-    name: Scouts
-    status: Kører dagligt, privat
-    summary: Planlagte agenter, der hver morgen samler københavnske events, tilbud og ny research. En billig model læser alt, en stærkere model vurderer de bedste, og mine valg påvirker, hvad der søges efter næste gang.
-  en:
-    name: Scouts
-    status: Runs daily, private
-    summary: Scheduled agents that gather Copenhagen events, grocery offers and new research every morning. A cheap model reads everything, a stronger model judges the shortlist, and my swipes change what gets searched for next.
-
-- id: ring-app
-  status: in-use
-  anchor: ring-app
-  stack: [Swift, iOS, Bluetooth LE, Shortcuts, GitHub Actions]
-  da:
-    name: Ring-app
-    status: I daglig brug, privat
-    summary: Min fork af open source-appen PulseLoop til en billig smart ring. Appen taler direkte med ringen over Bluetooth, uden konto og uden leverandørens cloud, og sender data videre til mit eget vault.
-  en:
-    name: Ring app
-    status: In daily use, private
-    summary: My fork of the open-source app PulseLoop for an inexpensive smart ring. The app talks to the ring directly over Bluetooth, with no account and no vendor cloud, and passes the data on to my own vault.
-
-- id: repo-radar
-  status: live
-  anchor: repo-radar
-  stack: [Python, GitHub Actions, GitHub API, AI agents]
-  da:
-    name: Repo Radar
-    status: Live, offentlig kode
-    summary: Et tidligt varsel for open source. Den følger over 90.000 repositories og ser på, hvor hurtigt stjernetallet ændrer sig, ikke hvor stort det er, for stjerner kan pustes op. Den varsler, når væksten fortsætter, og viser åbent, hvilke varsler der kom før GitHub Trending.
-  en:
-    name: Repo Radar
-    status: Live, public code
-    summary: An early warning for open source. It watches more than 90,000 repositories and looks at how fast a star count changes, not how big it is, because stars can be inflated. It raises an alert when the growth persists and shows openly which alerts came before GitHub Trending.
-
 - id: copenhagen-live
   status: coming
   stack: [Cloudflare Workers, open data, scouts]
@@ -111,29 +181,3 @@
     name: Copenhagen live
     status: Coming
     summary: A public live dashboard for Copenhagen — weather and rain, power price and CO₂, air quality, harbour baths and city events, gathered by my scouts.
-
-- id: vaert
-  status: prototype
-  page: /posts/fra-prompt-til-prototype-vaert
-  stack: [Static prototype, AI-assisted product work]
-  da:
-    name: Vært
-    status: Prototype
-    summary: En prototype på en diskret dansk concierge — et forsøg på at bruge AI til at sortere de dårlige idéer fra, før der bygges noget stort.
-  en:
-    name: Vært
-    status: Prototype
-    summary: A prototype of a discreet Danish concierge — an attempt to use AI to kill the bad ideas before building anything big.
-
-- id: karpov-blog
-  status: live
-  anchor: karpov-blog
-  stack: [Hugo, GitHub Pages, GitHub Actions]
-  da:
-    name: Karpov Blog
-    status: Live
-    summary: Denne side. Teknisk blog og portfolio med automatiske tjek af sitemap, oversættelser og interne links i hver build.
-  en:
-    name: Karpov Blog
-    status: Live
-    summary: This site. A technical blog and portfolio with automated checks of sitemaps, translations and internal links on every build.

@@ -13,6 +13,14 @@
   {{- with .url }}{{ $href = . }}{{ end -}}
   {{- with .anchor }}{{ $href = printf "%s#%s" $portfolio . }}{{ end -}}
   <article class="project-card project-card--{{ .status }}">
+    {{- with $t.image }}
+    <figure class="project-shot">
+      <img src="{{ . | absURL }}" alt="{{ $t.imageAlt }}" width="960" height="600" loading="lazy" decoding="async">
+      {{- with $t.imageNote }}
+      <figcaption>{{ . }}</figcaption>
+      {{- end }}
+    </figure>
+    {{- end }}
     <p class="project-status">{{ $t.status }}</p>
     {{ printf "<%s class=\"project-name\">" $h | safeHTML }}
       {{- if $href }}<a href="{{ $href }}">{{ $t.name }}</a>{{ else }}{{ $t.name }}{{ end -}}
