@@ -54,6 +54,12 @@ Se [typiske opgaver og rammer](/freelance-konsulent/). Vil du se kode, så kig p
 
 Vintønden er en bar på Frederiksberg, som jeg løbende løser opgaver for. Jeg arbejder direkte i deres WordPress-site og tager backup før hver ændring.
 
+<figure class="shot-pair">
+  <a href="https://vintonden.dk/bar-copenhagen-frederiksberg/"><img src="/images/projects/vintonden-en.webp" alt="Vintøndens engelske side." width="960" height="600" loading="lazy"></a>
+  <a href="https://vintonden.dk/bar-copenhague-frederiksberg/"><img src="/images/projects/vintonden-es.webp" alt="Vintøndens spanske side." width="960" height="600" loading="lazy"></a>
+  <figcaption>De engelske og spanske sider, jeg har lavet. Klik for at se dem live.</figcaption>
+</figure>
+
 ### Mit bidrag
 
 - Rettede bordbookingen på hjemmesiden

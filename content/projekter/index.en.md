@@ -56,6 +56,12 @@ See [typical tasks and terms](/en/freelance-consultant/). If you want to see cod
 
 Vintønden is a bar in Frederiksberg that I do ongoing work for. I work directly in their WordPress site and take a backup before every change.
 
+<figure class="shot-pair">
+  <a href="https://vintonden.dk/bar-copenhagen-frederiksberg/"><img src="/images/projects/vintonden-en.webp" alt="Vintønden's English page." width="960" height="600" loading="lazy"></a>
+  <a href="https://vintonden.dk/bar-copenhague-frederiksberg/"><img src="/images/projects/vintonden-es.webp" alt="Vintønden's Spanish page." width="960" height="600" loading="lazy"></a>
+  <figcaption>The English and Spanish pages I built. Click to see them live.</figcaption>
+</figure>
+
 #### My contribution
 
 - Fixed the website's table-booking flow
